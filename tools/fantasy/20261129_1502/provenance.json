@@ -1,0 +1,99 @@
+{
+  "snapshot": "week12-sunday-1502",
+  "generated_at": "2026-11-29T15:02:00-06:00",
+  "timezone": "America/Chicago",
+  "week_confirmation": {
+    "source": "https://api.sleeper.app/v1/state/nfl",
+    "retrieved_at": "2026-11-29T15:01:12-06:00",
+    "week": 12,
+    "season": "2026",
+    "display_week": 12
+  },
+  "retrievals": [
+    {
+      "source": "sleeper_public_api",
+      "urls": [
+        "https://api.sleeper.app/v1/league/{id}/rosters",
+        "https://api.sleeper.app/v1/league/{id}/matchups/12",
+        "https://api.sleeper.app/v1/league/{id}",
+        "https://api.sleeper.app/v1/players/nfl"
+      ],
+      "league_ids": [
+        "1387915755609157632",
+        "1395822791856525312",
+        "1389357500502917120",
+        "1386111628138782720"
+      ],
+      "retrieved_at": "2026-11-29T15:01:12-06:00",
+      "note": "Sleeper starter slots derived by zipping starters array order with non-BN roster_positions order (standard Sleeper convention)."
+    },
+    {
+      "source": "espn_lm_api_reads_via_signed_in_cloud_browser",
+      "url_template": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/segments/0/leagues/{id}?view=mRoster&view=mTeam&view=mSettings&view=mScoreboard",
+      "league_ids": [
+        184489982,
+        1242450525,
+        416480692,
+        14911042
+      ],
+      "retrieved_at": "2026-11-29T15:01:40-06:00",
+      "site_outcome": "success/found recorded, lease released"
+    }
+  ],
+  "limitations": [
+    "Provider injury tags (Sleeper players endpoint, ESPN injuryStatus) lag official game-day reporting; treat as advisory only.",
+    "Sleeper public API exposes no live waiver/lock state; noon-game starters are locked by kickoff, which this snapshot post-dates.",
+    "ESPN unauthenticated API is not reachable from this network (AUTH_LEAGUE_NOT_VISIBLE); ESPN reads go through the signed-in browser session.",
+    "ESPN extract carries roster/settings views only; live matchup scores not included.",
+    "Timestamps are UTC-6 (CST) conversions of tool-called-at evidence."
+  ],
+  "known_official_corrections": [
+    {
+      "player": "Bhayshul Tuten",
+      "team": "JAX",
+      "provider_tag": "OUT (ESPN)",
+      "official": "Inactive, official Jaguars list; benched in Not a Dell (Gordon starting) since before noon lock.",
+      "official_source": "https://www.jaguars.com/news/in-and-out-2026-week-12-hainsey-active-washington-and-tuten-inactive-for-titans-vs-jaguars"
+    },
+    {
+      "player": "Caleb Williams",
+      "team": "CHI",
+      "provider_tag": "QUESTIONABLE (ESPN)",
+      "official": "Stale tag - CHI played Thursday (final).",
+      "official_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=12"
+    },
+    {
+      "player": "Christian Watson",
+      "team": "GB",
+      "provider_tag": "QUESTIONABLE (ESPN) / Out (Sleeper)",
+      "official": "Stale tag - GB played Wednesday (final).",
+      "official_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=12"
+    },
+    {
+      "player": "Saquon Barkley",
+      "team": "PHI",
+      "provider_tag": "Questionable (Sleeper)",
+      "official": "Stale tag - PHI played Thursday (final).",
+      "official_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=12"
+    },
+    {
+      "player": "Tee Higgins",
+      "team": "CIN",
+      "provider_tag": "not rostered in any of the 8 leagues",
+      "official": "Inactive (surprise), official Bengals list.",
+      "official_source": "https://www.bengals.com/news/bengals-saints-inactives-week-12-2026"
+    }
+  ],
+  "afternoon_official_verification": {
+    "completed_at": "2026-11-29T15:00:00-06:00",
+    "result": "All Garrett 3:05/3:25 PM CT starters and TD-exposure players verified ACTIVE against owning-team official inactive lists. Notable non-scope facts: Drake Maye out (DeVito starts NE), Justin Herbert out (Uiagalelei starts LAC), Brock Purdy out (Mac Jones starts SF), Carson Beck out (Josh Johnson starts ARI), Mike Evans active (SF), Emanuel Wilson surprise healthy scratch (SEA).",
+    "owning_sources": [
+      "https://www.patriots.com/news/week-12-inactives-patriots-at-chargers",
+      "https://www.chargers.com/news/patriots-justin-herbert-inactives-week-12-2026",
+      "https://www.commanders.com/news/inactives-commanders-vs-cardinals-week-12",
+      "https://www.azcardinals.com/news/kedon-slovis-debuts-as-cardinals-qb2-as-inactives-announced",
+      "https://www.seahawks.com/news/seahawks-at-49ers-week-12-inactives",
+      "https://www.49ers.com/news/greenlaw-returns-evans-active-vs-seahawks-inactives-week-12-seavssf"
+    ]
+  }
+}

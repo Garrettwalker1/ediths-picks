@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T01:13:46.927Z",
+  "checked_at": "2026-11-29T02:21:56.343Z",
   "state": "IL",
   "scope": "NFL/CFB game sides, moneylines and totals only. Public signed-out Illinois; not Tennessee. Player-price coverage is partial and reported separately. Model/sealed evaluation references unchanged.",
   "nfl": {
@@ -4234,20 +4234,20 @@
       "under_price": -115,
       "kickoff": "2026-11-29T02:00Z",
       "event_id": "401856873",
-      "frozen": false,
+      "frozen": true,
       "display": "Arizona -9.5 \u00b7 O/U 53.5"
     },
     "401856874": {
       "away": "Baylor",
       "home": "Houston",
-      "captured_at": "2026-11-29T01:13:46.927Z",
+      "captured_at": "2026-11-29T02:21:56.343Z",
       "state": "IL",
       "provider": "FanDuel",
       "source_url": "https://sportsbook.fanduel.com/football/ncaa-football-games/baylor-@-houston-36349275",
       "kickoff_text": "8:30PM CT",
       "away_line": 3.5,
       "away_price": -114,
-      "away_ml": 132,
+      "away_ml": 134,
       "total": 56.5,
       "over_price": -112,
       "home_line": -3.5,
@@ -4272,13 +4272,13 @@
       "parsed": 0
     },
     "CFB": {
-      "matched": 2,
-      "missing": 4,
-      "frozen": 21,
-      "unrestorable_started": 26,
+      "matched": 1,
+      "missing": 3,
+      "frozen": 22,
+      "unrestorable_started": 27,
       "prior_slate_frozen_preserved": 133,
-      "returned": 2,
-      "parsed": 2
+      "returned": 1,
+      "parsed": 1
     }
   }
 }

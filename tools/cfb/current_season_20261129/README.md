@@ -1,0 +1,1 @@
+Nov29 daily:891verified finals,53new summaries,2137training rows,9future forecasts. Provider week14has10slots; one unresolved TBDopponent withheld.19actual rosters nonempty2026,oneTBDplaceholder empty retained separately.0issued primary reports,9secondary pending pages,11unmatched includingTBD. All20slots unknown, no health clearance. No numerical injury effects.

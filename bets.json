@@ -1,7 +1,7 @@
 {
   "unit_definition": "1 unit = $10.00 (effective 2026-09-21; already-settled history retains recorded $5-era units)",
   "unit_value_usd": 10,
-  "updated_at": "2026-11-28T15:21:14.014164+00:00",
+  "updated_at": "2026-11-29T06:39:50.565644+00:00",
   "bets": [
     {
       "bet_id": "us-tn:01m26teetbf3tbchq6gnwnkm2d",
@@ -18435,8 +18435,8 @@
       "book": "FanDuel",
       "state": "TN",
       "stake_type": "cash",
-      "status": "pending",
-      "result": "pending",
+      "status": "settled",
+      "result": "loss",
       "stake_units": null,
       "stake_display": "usd",
       "stake_units_note": "Exact dollar stake shown; no explicit unit count supplied.",
@@ -18482,8 +18482,12 @@
           "team_id": "213",
           "line": null,
           "price": -275,
-          "hit": null,
-          "result": "pending"
+          "hit": true,
+          "result": "win",
+          "graded_at": "2026-11-29T06:39:50.565644+00:00",
+          "grading_source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401858539",
+          "final_score": "MD 26; PSU 27",
+          "grading_note": "Complete final score checked against exact receipt line; overtime included."
         },
         {
           "event_id": "401858316",
@@ -18495,8 +18499,12 @@
           "team_id": "2567",
           "line": null,
           "price": -275,
-          "hit": null,
-          "result": "pending"
+          "hit": false,
+          "result": "loss",
+          "graded_at": "2026-11-29T06:39:50.565644+00:00",
+          "grading_source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401858316",
+          "final_score": "STAN 35; SMU 34",
+          "grading_note": "Complete final score checked against exact receipt line; overtime included."
         },
         {
           "event_id": "401856874",
@@ -18508,15 +18516,33 @@
           "team_id": "248",
           "line": null,
           "price": -166,
-          "hit": null,
-          "result": "pending"
+          "hit": true,
+          "result": "win",
+          "graded_at": "2026-11-29T06:39:50.565644+00:00",
+          "grading_source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401856874",
+          "final_score": "HOU 30; BAY 27",
+          "grading_note": "Complete final score checked against exact receipt line; overtime included."
         }
       ],
       "notes": "Exact placed receipt odds and payout retained without recalculation. Separate from IL reference build and VOLS post. No new wager/cashout executed. Rewards pending are not a profit boost.",
       "reference_difference": "Placed3leg+197 not reference+201; SMU-275 not-265. Below prior+200recommendation floor; log actual ticket unchanged.",
       "schedule_source_urls": [
         "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261128&limit=400&groups=80"
-      ]
+      ],
+      "actual_payout_usd": 0.0,
+      "net_usd": -10,
+      "net_units": null,
+      "settled_at": "2026-11-29T06:39:50.565644+00:00",
+      "grading": {
+        "graded_at": "2026-11-29T06:39:50.565644+00:00",
+        "source_urls": [
+          "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401858539",
+          "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401858316",
+          "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401856874"
+        ],
+        "detail": "Standard sporting-result settlement; exact receipt stakes and lines retained. No executed cashout or void reported. All remaining legs will still be graded.",
+        "unfinished_event_ids": []
+      }
     },
     {
       "bet_id": "us-tn:01m8hbsz9aen6b4e8rnj5jgtjc",
@@ -18526,8 +18552,8 @@
       "book": "FanDuel",
       "state": "TN",
       "stake_type": "cash",
-      "status": "pending",
-      "result": "pending",
+      "status": "settled",
+      "result": "loss",
       "stake_units": null,
       "stake_display": "usd",
       "stake_units_note": "Exact dollar stake shown; no explicit unit count supplied.",
@@ -18574,8 +18600,12 @@
           "team_id": "97",
           "line": null,
           "price": -150,
-          "hit": null,
-          "result": "pending"
+          "hit": false,
+          "result": "loss",
+          "graded_at": "2026-11-29T06:39:50.565644+00:00",
+          "grading_source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401856761",
+          "final_score": "UK 24; LOU 21",
+          "grading_note": "Complete final score checked against exact receipt line; overtime included."
         },
         {
           "event_id": "401856878",
@@ -18587,8 +18617,12 @@
           "team_id": "66",
           "line": -3.5,
           "price": -120,
-          "hit": null,
-          "result": "pending"
+          "hit": true,
+          "result": "win",
+          "graded_at": "2026-11-29T06:39:50.565644+00:00",
+          "grading_source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401856878",
+          "final_score": "ISU 38; KSU 20",
+          "grading_note": "Complete final score checked against exact receipt line; overtime included."
         },
         {
           "event_id": "401856877",
@@ -18600,8 +18634,12 @@
           "team_id": "197",
           "line": -6.5,
           "price": -105,
-          "hit": null,
-          "result": "pending"
+          "hit": false,
+          "result": "loss",
+          "graded_at": "2026-11-29T06:39:50.565644+00:00",
+          "grading_source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401856877",
+          "final_score": "OKST 49; KU 47",
+          "grading_note": "Complete final score checked against exact receipt line; overtime included."
         },
         {
           "event_id": "401856873",
@@ -18613,15 +18651,34 @@
           "team_id": "12",
           "line": -8.5,
           "price": -110,
-          "hit": null,
-          "result": "pending"
+          "hit": true,
+          "result": "win",
+          "graded_at": "2026-11-29T06:39:50.565644+00:00",
+          "grading_source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401856873",
+          "final_score": "ARIZ 42; ASU 21",
+          "grading_note": "Complete final score checked against exact receipt line; overtime included."
         }
       ],
       "notes": "Exact placed receipt odds and payout retained without recalculation. Separate from IL reference build and VOLS post. No new wager/cashout executed. Rewards pending are not a profit boost.",
       "reference_difference": "Placed4leg+1038 not reference+1023; OklahomaState-105 not-108. Exact receipt payout113.89 authoritative.",
       "schedule_source_urls": [
         "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261128&limit=400&groups=80"
-      ]
+      ],
+      "actual_payout_usd": 0.0,
+      "net_usd": -10,
+      "net_units": null,
+      "settled_at": "2026-11-29T06:39:50.565644+00:00",
+      "grading": {
+        "graded_at": "2026-11-29T06:39:50.565644+00:00",
+        "source_urls": [
+          "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401856761",
+          "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401856878",
+          "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401856877",
+          "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=401856873"
+        ],
+        "detail": "Standard sporting-result settlement; exact receipt stakes and lines retained. No executed cashout or void reported. All remaining legs will still be graded.",
+        "unfinished_event_ids": []
+      }
     }
   ]
 }

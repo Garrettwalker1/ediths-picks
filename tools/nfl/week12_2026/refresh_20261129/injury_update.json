@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T15:55:40.218789+00:00",
+  "updated_at": "2026-11-29T16:58:58.444442+00:00",
   "season": 2026,
   "week": 12,
   "kind": "Limited injury participation update; teammate and QB numerical response unfinished",
@@ -55,16 +55,16 @@
       "kickoff": "2026-11-29T18:00Z",
       "raw_primary": 0.5651712722356868,
       "raw_baseline": 0.404,
-      "designation": null,
-      "formal_status_url": null,
+      "designation": "ACTIVE",
+      "formal_status_url": "https://www.bengals.com/news/bengals-saints-inactives-week-12-2026",
       "current_roster_tags": [],
       "current_roster_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/cin/roster",
       "expected_participation": null,
       "adjusted_td_probability": null,
       "adjustment_kind": "unavailable",
       "ir_tag": false,
-      "checked_at": "2026-11-29T15:55:40.218789+00:00",
-      "note": "Not named in the checked formal report. This is not game-day clearance; no injury-adjusted percentage is available."
+      "checked_at": "2026-11-29T16:58:58.444442+00:00",
+      "note": "Not on official game-day inactive list. Higgins is inactive and Iosivas returns; raw rate unchanged. No automatic teammate uplift and no supported numerical injury adjustment."
     },
     {
       "player": "Bucky Irving",
@@ -180,16 +180,16 @@
       "kickoff": "2026-11-29T18:00Z",
       "raw_primary": 0.4879207894896042,
       "raw_baseline": 0.41,
-      "designation": null,
-      "formal_status_url": null,
+      "designation": "ACTIVE",
+      "formal_status_url": "https://www.bengals.com/news/bengals-saints-inactives-week-12-2026",
       "current_roster_tags": [],
       "current_roster_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/cin/roster",
       "expected_participation": null,
       "adjusted_td_probability": null,
       "adjustment_kind": "unavailable",
       "ir_tag": false,
-      "checked_at": "2026-11-29T15:55:40.218789+00:00",
-      "note": "Not named in the checked formal report. This is not game-day clearance; no injury-adjusted percentage is available."
+      "checked_at": "2026-11-29T16:58:58.444442+00:00",
+      "note": "Not on official game-day inactive list. Higgins is inactive and Iosivas returns; raw rate unchanged. No automatic teammate uplift and no supported numerical injury adjustment."
     },
     {
       "player": "Jonathan Taylor",
@@ -305,8 +305,8 @@
       "kickoff": "2026-11-29T18:00Z",
       "raw_primary": 0.4058865724547401,
       "raw_baseline": 0.494,
-      "designation": "QUESTIONABLE",
-      "formal_status_url": "https://www.nfl.com/news/nfl-week-12-injury-report-2026-season",
+      "designation": "OUT",
+      "formal_status_url": "https://www.bengals.com/news/bengals-saints-inactives-week-12-2026",
       "current_roster_tags": [
         {
           "status": "Questionable",
@@ -314,12 +314,12 @@
         }
       ],
       "current_roster_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/cin/roster",
-      "expected_participation": null,
-      "adjusted_td_probability": null,
-      "adjustment_kind": "unavailable",
+      "expected_participation": 0,
+      "adjusted_td_probability": 0,
+      "adjustment_kind": "confirmed_nonparticipation",
       "ir_tag": false,
-      "checked_at": "2026-11-29T15:55:40.218789+00:00",
-      "note": "Formal QUESTIONABLE: no supported play probability or workload assumption."
+      "checked_at": "2026-11-29T16:58:58.444442+00:00",
+      "note": "Official game-day inactive. Expected participation zero; removed from current rankings. Original raw forecast retained, no teammate TD chance transfer or bet settlement assumption."
     },
     {
       "player": "Woody Marks",
@@ -623,7 +623,7 @@
       "adjusted_td_probability": null,
       "adjustment_kind": "unavailable",
       "ir_tag": false,
-      "checked_at": "2026-11-29T15:55:40.218789+00:00",
+      "checked_at": "2026-11-29T16:58:58.444442+00:00",
       "note": "Not named in the checked formal report. This is not game-day clearance; no injury-adjusted percentage is available."
     },
     {
@@ -853,7 +853,7 @@
       "adjusted_td_probability": null,
       "adjustment_kind": "unavailable",
       "ir_tag": false,
-      "checked_at": "2026-11-29T15:55:40.218789+00:00",
+      "checked_at": "2026-11-29T16:58:58.444442+00:00",
       "note": "Not named in the checked formal report. This is not game-day clearance; no injury-adjusted percentage is available."
     },
     {
@@ -1943,7 +1943,7 @@
       "adjusted_td_probability": null,
       "adjustment_kind": "unavailable",
       "ir_tag": false,
-      "checked_at": "2026-11-29T15:55:40.218789+00:00",
+      "checked_at": "2026-11-29T16:58:58.444442+00:00",
       "note": "Not named in the checked formal report. This is not game-day clearance; no injury-adjusted percentage is available."
     },
     {
@@ -4268,7 +4268,7 @@
       "adjusted_td_probability": null,
       "adjustment_kind": "unavailable",
       "ir_tag": false,
-      "checked_at": "2026-11-29T15:55:40.218789+00:00",
+      "checked_at": "2026-11-29T16:58:58.444442+00:00",
       "note": "Not named in the checked formal report. This is not game-day clearance; no injury-adjusted percentage is available."
     },
     {
@@ -4280,16 +4280,16 @@
       "kickoff": "2026-11-29T18:00Z",
       "raw_primary": null,
       "raw_baseline": 0.201,
-      "designation": null,
-      "formal_status_url": null,
+      "designation": "ACTIVE",
+      "formal_status_url": "https://www.bengals.com/news/bengals-saints-inactives-week-12-2026",
       "current_roster_tags": [],
       "current_roster_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/cin/roster",
       "expected_participation": null,
       "adjusted_td_probability": null,
       "adjustment_kind": "unavailable",
       "ir_tag": false,
-      "checked_at": "2026-11-29T15:55:40.218789+00:00",
-      "note": "Not named in the checked formal report. This is not game-day clearance; no injury-adjusted percentage is available."
+      "checked_at": "2026-11-29T16:58:58.444442+00:00",
+      "note": "Not on official game-day inactive list. Higgins is inactive and Iosivas returns; raw rate unchanged. No automatic teammate uplift and no supported numerical injury adjustment."
     },
     {
       "player": "Jack Endries",
@@ -4308,7 +4308,7 @@
       "adjusted_td_probability": null,
       "adjustment_kind": "unavailable",
       "ir_tag": false,
-      "checked_at": "2026-11-29T15:55:40.218789+00:00",
+      "checked_at": "2026-11-29T16:58:58.444442+00:00",
       "note": "Not named in the checked formal report. This is not game-day clearance; no injury-adjusted percentage is available."
     },
     {
@@ -4328,7 +4328,7 @@
       "adjusted_td_probability": null,
       "adjustment_kind": "unavailable",
       "ir_tag": false,
-      "checked_at": "2026-11-29T15:55:40.218789+00:00",
+      "checked_at": "2026-11-29T16:58:58.444442+00:00",
       "note": "Not named in the checked formal report. This is not game-day clearance; no injury-adjusted percentage is available."
     },
     {
@@ -4348,7 +4348,7 @@
       "adjusted_td_probability": null,
       "adjustment_kind": "unavailable",
       "ir_tag": false,
-      "checked_at": "2026-11-29T15:55:40.218789+00:00",
+      "checked_at": "2026-11-29T16:58:58.444442+00:00",
       "note": "Not named in the checked formal report. This is not game-day clearance; no injury-adjusted percentage is available."
     },
     {
@@ -4360,8 +4360,8 @@
       "kickoff": "2026-11-29T18:00Z",
       "raw_primary": null,
       "raw_baseline": 0.147,
-      "designation": "QUESTIONABLE",
-      "formal_status_url": "https://www.nfl.com/news/nfl-week-12-injury-report-2026-season",
+      "designation": "ACTIVE",
+      "formal_status_url": "https://www.bengals.com/news/pregame-quick-hits-jamarr-chase-bengals-seek-to-weather-saints-without-tee-higgins",
       "current_roster_tags": [
         {
           "status": "Questionable",
@@ -4373,8 +4373,8 @@
       "adjusted_td_probability": null,
       "adjustment_kind": "unavailable",
       "ir_tag": false,
-      "checked_at": "2026-11-29T15:55:40.218789+00:00",
-      "note": "Formal QUESTIONABLE: no supported play probability or workload assumption."
+      "checked_at": "2026-11-29T16:58:58.444442+00:00",
+      "note": "Owning team confirms active after IR activation. Workload/role and injury-adjusted probability remain unknown; no normal-workload assumption."
     },
     {
       "player": "Dohnte Meyers",
@@ -4393,7 +4393,7 @@
       "adjusted_td_probability": null,
       "adjustment_kind": "unavailable",
       "ir_tag": false,
-      "checked_at": "2026-11-29T15:55:40.218789+00:00",
+      "checked_at": "2026-11-29T16:58:58.444442+00:00",
       "note": "Not named in the checked formal report. This is not game-day clearance; no injury-adjusted percentage is available."
     },
     {
@@ -4413,7 +4413,7 @@
       "adjusted_td_probability": null,
       "adjustment_kind": "unavailable",
       "ir_tag": false,
-      "checked_at": "2026-11-29T15:55:40.218789+00:00",
+      "checked_at": "2026-11-29T16:58:58.444442+00:00",
       "note": "Not named in the checked formal report. This is not game-day clearance; no injury-adjusted percentage is available."
     },
     {
@@ -4433,7 +4433,7 @@
       "adjusted_td_probability": null,
       "adjustment_kind": "unavailable",
       "ir_tag": false,
-      "checked_at": "2026-11-29T15:55:40.218789+00:00",
+      "checked_at": "2026-11-29T16:58:58.444442+00:00",
       "note": "Not named in the checked formal report. This is not game-day clearance; no injury-adjusted percentage is available."
     },
     {
@@ -4458,7 +4458,7 @@
       "adjusted_td_probability": null,
       "adjustment_kind": "unavailable",
       "ir_tag": true,
-      "checked_at": "2026-11-29T15:55:40.218789+00:00",
+      "checked_at": "2026-11-29T16:58:58.444442+00:00",
       "note": "Not named in the checked formal report. This is not game-day clearance; no injury-adjusted percentage is available."
     },
     {
@@ -4483,7 +4483,7 @@
       "adjusted_td_probability": null,
       "adjustment_kind": "unavailable",
       "ir_tag": true,
-      "checked_at": "2026-11-29T15:55:40.218789+00:00",
+      "checked_at": "2026-11-29T16:58:58.444442+00:00",
       "note": "Not named in the checked formal report. This is not game-day clearance; no injury-adjusted percentage is available."
     },
     {
@@ -9323,24 +9323,28 @@
     },
     {
       "team": "CIN",
-      "formal_out_players": [],
-      "quarterback_out": [],
-      "uncertain_skill_players": [
-        "Tee Higgins",
-        "Andrei Iosivas"
+      "formal_out_players": [
+        "Tee Higgins"
       ],
+      "quarterback_out": [],
+      "uncertain_skill_players": [],
       "historical_shares_of_out_rankable_players": {
-        "targets_share": 0.0,
+        "targets_share": 0.20485175202156333,
         "carries_share": 0.0,
-        "target_rz_share": 0.0,
+        "target_rz_share": 0.14545454545454545,
         "carry_rz_share": 0.0,
-        "target_gl_share": 0.0,
+        "target_gl_share": 0.06666666666666667,
         "carry_gl_share": 0.0
       },
       "share_missing_players": [],
       "adjusted_probability": null,
       "share_note": "Observed season-to-date shares in frozen model inputs for rankable Out players only. Not next-game vacated volume, an allocation, or a TD-probability transfer. Prior absences already affect these inputs.",
-      "numerical_dependency": "No fitted player-specific successor expectation, play probability, QB-to-TD mapping or baseline-mixture alignment. Other OL/defensive injuries are listed separately in report; no numerical effect."
+      "numerical_dependency": "No fitted player-specific successor expectation, play probability, QB-to-TD mapping or baseline-mixture alignment. Other OL/defensive injuries are listed separately in report; no numerical effect.",
+      "current_role_note": "Higgins inactive; Iosivas active after IR. New role split unresolved. Burrow loses a receiving option, Chase may face added coverage, Brown is not a direct replacement. No numerical redistribution.",
+      "source_urls": [
+        "https://www.bengals.com/news/bengals-saints-inactives-week-12-2026",
+        "https://www.bengals.com/news/pregame-quick-hits-jamarr-chase-bengals-seek-to-weather-saints-without-tee-higgins"
+      ]
     },
     {
       "team": "CLE",
@@ -10918,6 +10922,18 @@
       "path": "tools/nfl/week12_2026/injury_update_20261128/sources/owning-lac.html.gz",
       "observed_at": "2026-11-29T05:36:08.287933+00:00",
       "sha256": "97ec97362c9f46b8f6e4fbadd5d44a4494318f0d699dafd0ef1a52621e4b26b2"
+    },
+    {
+      "url": "https://www.bengals.com/news/bengals-saints-inactives-week-12-2026",
+      "path": "tools/nfl/week12_2026/refresh_20261129/sources/bengals-gameday-0.html.gz",
+      "observed_at": "2026-11-29T16:58:58.444442+00:00",
+      "sha256": "3fd10e597dfad3be8ee44600eeea43c90b73c59422fa2ee3f9848eade258603e"
+    },
+    {
+      "url": "https://www.bengals.com/news/pregame-quick-hits-jamarr-chase-bengals-seek-to-weather-saints-without-tee-higgins",
+      "path": "tools/nfl/week12_2026/refresh_20261129/sources/bengals-gameday-1.html.gz",
+      "observed_at": "2026-11-29T16:58:58.444442+00:00",
+      "sha256": "0c6fe7aebb9b2fc9ad3f1e3910cffda87e5b14692f338f34684813c7af3ad6c2"
     }
   ]
 }

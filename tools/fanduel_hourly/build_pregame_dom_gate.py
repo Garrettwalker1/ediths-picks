@@ -24,6 +24,14 @@ def build(repo):
    rec={'event_id':str(row['event_id']),'kickoff':row['kickoff'],'frozen':False,'conflict':False}
    if route in routes and routes[route]!=rec:rec['conflict']=True;conflicts.append(str(row['event_id']))
    routes[route]=rec
+ # Current NFL metadata bindings are revalidated against the current model slate.
+ for metadata_path in sorted((repo/'tools/fanduel_hourly/nfl_route_bindings').glob('*/metadata.json')):
+  from bind_current_nfl_routes import bind as bind_nfl
+  for row in bind_nfl(repo,json.loads(metadata_path.read_text()))['accepted']:
+   route='/'+'/'.join(row['url'].split('/')[3:]).split('?')[0].rstrip('/')
+   rec={'event_id':str(row['event_id']),'kickoff':row['kickoff'],'frozen':False,'conflict':False,'book_kickoff':row['book_kickoff']}
+   if route in routes and routes[route].get('event_id')!=rec['event_id']:rec['conflict']=True;conflicts.append(str(row['event_id']))
+   routes[route]=rec
  return routes,conflicts
 JS=r'''
 const rows=[],excluded=[];

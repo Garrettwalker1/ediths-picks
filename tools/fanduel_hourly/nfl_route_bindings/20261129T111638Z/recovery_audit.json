@@ -1,0 +1,14 @@
+{
+  "defect": "Reused pre-read NFL route gate contained only older frozen routes; current Week12 pairings rejected before price read. Earlier wrong-model-week explanation was incorrect.",
+  "substantiated_empty_capture_interval": {
+    "first": "2026-11-26T21:32:08.476Z",
+    "last": "2026-11-29T10:09:37.851Z",
+    "count": 56
+  },
+  "restored_capture": "2026-11-29T11:17:05.796Z",
+  "restored_nfl": 11,
+  "missing_nfl": 0,
+  "cutoff_rule": "Book displayed times are60seconds later than independent schedule; eligibility uses earlier cutoff, both clocks retained.",
+  "preservation": "Earlier captures and29NFL/156CFBfrozenrows remain unchanged. No contemporaneous quote backfill.",
+  "tests": "46tests including6newcurrentroutepass/wrongteam/wrongdate/reversepair/startedcutoff/wrongweek checks."
+}

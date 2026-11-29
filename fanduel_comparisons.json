@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T02:21:56.343Z",
+  "checked_at": "2026-11-29T03:28:13.077Z",
   "state": "IL",
   "scope": "NFL/CFB game sides, moneylines and totals only. Public signed-out Illinois; not Tennessee. Player-price coverage is partial and reported separately. Model/sealed evaluation references unchanged.",
   "nfl": {
@@ -4257,7 +4257,7 @@
       "under_price": -108,
       "kickoff": "2026-11-29T02:30Z",
       "event_id": "401856874",
-      "frozen": false,
+      "frozen": true,
       "display": "Houston -3.5 \u00b7 O/U 56.5"
     }
   },
@@ -4272,13 +4272,13 @@
       "parsed": 0
     },
     "CFB": {
-      "matched": 1,
-      "missing": 3,
-      "frozen": 22,
-      "unrestorable_started": 27,
+      "matched": 0,
+      "missing": 1,
+      "frozen": 23,
+      "unrestorable_started": 29,
       "prior_slate_frozen_preserved": 133,
-      "returned": 1,
-      "parsed": 1
+      "returned": 0,
+      "parsed": 0
     }
   }
 }

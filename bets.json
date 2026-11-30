@@ -1,7 +1,7 @@
 {
   "unit_definition": "1 unit = $10.00 (effective 2026-09-21; already-settled history retains recorded $5-era units)",
   "unit_value_usd": 10,
-  "updated_at": "2026-11-29T16:19:33.477420+00:00",
+  "updated_at": "2026-11-30T04:52:05.371036+00:00",
   "bets": [
     {
       "bet_id": "us-tn:01m26teetbf3tbchq6gnwnkm2d",
@@ -18688,8 +18688,8 @@
       "book": "FanDuel",
       "state": "TN",
       "stake_type": "cash",
-      "status": "open",
-      "result": "pending",
+      "status": "settled",
+      "result": "loss",
       "stake_usd": 10,
       "stake_units": null,
       "stake_display": "usd",
@@ -18737,9 +18737,14 @@
           "gsis_id": "00-0036554",
           "line": 0.5,
           "price": 115,
-          "hit": null,
-          "result": "pending",
-          "price_note": "Exact placed receipt leg price."
+          "hit": false,
+          "result": "loss",
+          "price_note": "Exact placed receipt leg price.",
+          "graded_at": "2026-11-30T04:52:05.371036+00:00",
+          "grading_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873085",
+          "actual_touchdowns": 0,
+          "final_score": "HOU 26; BAL 23",
+          "grading_note": "Final boxscore matched exact athlete/team ID; own rushing/receiving/return TD only, passing TD excluded. Complete scoring-play list cross-checked; no player recovery/return TD omitted."
         },
         {
           "event_id": "401873088",
@@ -18753,9 +18758,14 @@
           "gsis_id": "00-0037838",
           "line": 0.5,
           "price": 185,
-          "hit": null,
-          "result": "pending",
-          "price_note": "Exact placed receipt leg price."
+          "hit": false,
+          "result": "loss",
+          "price_note": "Exact placed receipt leg price.",
+          "graded_at": "2026-11-30T04:52:05.371036+00:00",
+          "grading_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873088",
+          "actual_touchdowns": 0,
+          "final_score": "IND 30; NYG 34",
+          "grading_note": "Final boxscore matched exact athlete/team ID; own rushing/receiving/return TD only, passing TD excluded. Complete scoring-play list cross-checked; no player recovery/return TD omitted."
         },
         {
           "event_id": "401873087",
@@ -18769,9 +18779,14 @@
           "gsis_id": "00-0036900",
           "line": 0.5,
           "price": -130,
-          "hit": null,
-          "result": "pending",
-          "price_note": "Exact placed receipt leg price."
+          "hit": false,
+          "result": "loss",
+          "price_note": "Exact placed receipt leg price.",
+          "graded_at": "2026-11-30T04:52:05.371036+00:00",
+          "grading_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873087",
+          "actual_touchdowns": 0,
+          "final_score": "CIN 19; NO 9",
+          "grading_note": "Final boxscore matched exact athlete/team ID; own rushing/receiving/return TD only, passing TD excluded. Complete scoring-play list cross-checked; no player recovery/return TD omitted."
         },
         {
           "event_id": "401873091",
@@ -18785,15 +18800,35 @@
           "gsis_id": "00-0033280",
           "line": 0.5,
           "price": -150,
-          "hit": null,
-          "result": "pending",
-          "price_note": "Exact placed receipt leg price."
+          "hit": true,
+          "result": "win",
+          "price_note": "Exact placed receipt leg price.",
+          "graded_at": "2026-11-30T04:52:05.371036+00:00",
+          "grading_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873091",
+          "actual_touchdowns": 1,
+          "final_score": "SF 20; SEA 17",
+          "grading_note": "Final boxscore matched exact athlete/team ID; own rushing/receiving/return TD only, passing TD excluded. Complete scoring-play list cross-checked; no player recovery/return TD omitted."
         }
       ],
       "schedule_source_urls": [
         "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=12"
       ],
-      "notes": "Actual TN placed ticket, not IL reference or group picks. Exact displayed combined price and payout retained, no recalculation. Cashout button is an offer, no cashout executed. No new wager placed. Rewards points pending are not a profit boost."
+      "notes": "Actual TN placed ticket, not IL reference or group picks. Exact displayed combined price and payout retained, no recalculation. Cashout button is an offer, no cashout executed. No new wager placed. Rewards points pending are not a profit boost.",
+      "actual_payout_usd": 0.0,
+      "net_usd": -10,
+      "net_units": null,
+      "settled_at": "2026-11-30T04:52:05.371036+00:00",
+      "grading": {
+        "graded_at": "2026-11-30T04:52:05.371036+00:00",
+        "source_urls": [
+          "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873085",
+          "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873088",
+          "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873087",
+          "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873091"
+        ],
+        "detail": "Sporting-result loss confirmed from final boxscores and scoring plays; not a bookmaker account settlement receipt. No cashout or protection reported. Any unfinished Monday leg will still be graded.",
+        "unfinished_event_ids": []
+      }
     },
     {
       "bet_id": "us-tn:01m8m05fd4fnd99r1shkt2sww0",
@@ -18803,8 +18838,8 @@
       "book": "FanDuel",
       "state": "TN",
       "stake_type": "cash",
-      "status": "open",
-      "result": "pending",
+      "status": "settled",
+      "result": "loss",
       "stake_usd": 10,
       "stake_units": null,
       "stake_display": "usd",
@@ -18852,9 +18887,14 @@
           "gsis_id": "00-0035261",
           "line": 0.5,
           "price": 139,
-          "hit": null,
-          "result": "pending",
-          "price_note": "Displayed leg price on 30% profit-boosted receipt, may reflect boost allocation, not an unboosted market quote."
+          "hit": false,
+          "result": "loss",
+          "price_note": "Displayed leg price on 30% profit-boosted receipt, may reflect boost allocation, not an unboosted market quote.",
+          "graded_at": "2026-11-30T04:52:05.371036+00:00",
+          "grading_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873090",
+          "actual_touchdowns": 0,
+          "final_score": "JAX 37; TEN 20",
+          "grading_note": "Final boxscore matched exact athlete/team ID; own rushing/receiving/return TD only, passing TD excluded. Complete scoring-play list cross-checked; no player recovery/return TD omitted."
         },
         {
           "event_id": "401873087",
@@ -18868,9 +18908,14 @@
           "gsis_id": "00-0036900",
           "line": 0.5,
           "price": -114,
-          "hit": null,
-          "result": "pending",
-          "price_note": "Displayed leg price on 30% profit-boosted receipt, may reflect boost allocation, not an unboosted market quote."
+          "hit": false,
+          "result": "loss",
+          "price_note": "Displayed leg price on 30% profit-boosted receipt, may reflect boost allocation, not an unboosted market quote.",
+          "graded_at": "2026-11-30T04:52:05.371036+00:00",
+          "grading_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873087",
+          "actual_touchdowns": 0,
+          "final_score": "CIN 19; NO 9",
+          "grading_note": "Final boxscore matched exact athlete/team ID; own rushing/receiving/return TD only, passing TD excluded. Complete scoring-play list cross-checked; no player recovery/return TD omitted."
         },
         {
           "event_id": "401873091",
@@ -18884,9 +18929,14 @@
           "gsis_id": "00-0038543",
           "line": 0.5,
           "price": 134,
-          "hit": null,
-          "result": "pending",
-          "price_note": "Displayed leg price on 30% profit-boosted receipt, may reflect boost allocation, not an unboosted market quote."
+          "hit": true,
+          "result": "win",
+          "price_note": "Displayed leg price on 30% profit-boosted receipt, may reflect boost allocation, not an unboosted market quote.",
+          "graded_at": "2026-11-30T04:52:05.371036+00:00",
+          "grading_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873091",
+          "actual_touchdowns": 1,
+          "final_score": "SF 20; SEA 17",
+          "grading_note": "Final boxscore matched exact athlete/team ID; own rushing/receiving/return TD only, passing TD excluded. Complete scoring-play list cross-checked; no player recovery/return TD omitted."
         },
         {
           "event_id": "401873094",
@@ -18908,7 +18958,24 @@
       "schedule_source_urls": [
         "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=12"
       ],
-      "notes": "Actual TN placed ticket, not IL reference or group picks. Exact displayed combined price and payout retained, no recalculation. Cashout button is an offer, no cashout executed. No new wager placed. 30% profit boost recorded separately; displayed leg prices are not unboosted quotes."
+      "notes": "Actual TN placed ticket, not IL reference or group picks. Exact displayed combined price and payout retained, no recalculation. Cashout button is an offer, no cashout executed. No new wager placed. 30% profit boost recorded separately; displayed leg prices are not unboosted quotes.",
+      "actual_payout_usd": 0.0,
+      "net_usd": -10,
+      "net_units": null,
+      "settled_at": "2026-11-30T04:52:05.371036+00:00",
+      "grading": {
+        "graded_at": "2026-11-30T04:52:05.371036+00:00",
+        "source_urls": [
+          "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873090",
+          "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873087",
+          "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873091",
+          "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873094"
+        ],
+        "detail": "Sporting-result loss confirmed from final boxscores and scoring plays; not a bookmaker account settlement receipt. No cashout or protection reported. Any unfinished Monday leg will still be graded.",
+        "unfinished_event_ids": [
+          "401873094"
+        ]
+      }
     },
     {
       "bet_id": "us-tn:01m8m1earpfh3vzx4h6ec3x3mz",
@@ -18918,8 +18985,8 @@
       "book": "FanDuel",
       "state": "TN",
       "stake_type": "cash",
-      "status": "open",
-      "result": "pending",
+      "status": "settled",
+      "result": "loss",
       "stake_usd": 10,
       "stake_units": null,
       "stake_display": "usd",
@@ -18966,9 +19033,14 @@
           "gsis_id": "00-0038597",
           "line": 0.5,
           "price": -105,
-          "hit": null,
-          "result": "pending",
-          "price_note": "Exact placed receipt leg price."
+          "hit": false,
+          "result": "loss",
+          "price_note": "Exact placed receipt leg price.",
+          "graded_at": "2026-11-30T04:52:05.371036+00:00",
+          "grading_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873087",
+          "actual_touchdowns": 0,
+          "final_score": "CIN 19; NO 9",
+          "grading_note": "Final boxscore matched exact athlete/team ID; own rushing/receiving/return TD only, passing TD excluded. Complete scoring-play list cross-checked; no player recovery/return TD omitted."
         },
         {
           "event_id": "401873084",
@@ -18982,9 +19054,14 @@
           "gsis_id": "00-0038542",
           "line": 0.5,
           "price": -120,
-          "hit": null,
-          "result": "pending",
-          "price_note": "Exact placed receipt leg price."
+          "hit": true,
+          "result": "win",
+          "price_note": "Exact placed receipt leg price.",
+          "graded_at": "2026-11-30T04:52:05.371036+00:00",
+          "grading_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873084",
+          "actual_touchdowns": 1,
+          "final_score": "MIN 28; ATL 14",
+          "grading_note": "Final boxscore matched exact athlete/team ID; own rushing/receiving/return TD only, passing TD excluded. Complete scoring-play list cross-checked; no player recovery/return TD omitted."
         },
         {
           "event_id": "401873091",
@@ -18998,15 +19075,34 @@
           "gsis_id": "00-0033280",
           "line": 0.5,
           "price": -135,
-          "hit": null,
-          "result": "pending",
-          "price_note": "Exact placed receipt leg price."
+          "hit": true,
+          "result": "win",
+          "price_note": "Exact placed receipt leg price.",
+          "graded_at": "2026-11-30T04:52:05.371036+00:00",
+          "grading_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873091",
+          "actual_touchdowns": 1,
+          "final_score": "SF 20; SEA 17",
+          "grading_note": "Final boxscore matched exact athlete/team ID; own rushing/receiving/return TD only, passing TD excluded. Complete scoring-play list cross-checked; no player recovery/return TD omitted."
         }
       ],
       "schedule_source_urls": [
         "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=12"
       ],
-      "notes": "Actual TN placed ticket, not IL reference or group picks. Exact displayed combined price and payout retained, no recalculation. Cashout button is an offer, no cashout executed. No new wager placed. Rewards points pending are not a profit boost."
+      "notes": "Actual TN placed ticket, not IL reference or group picks. Exact displayed combined price and payout retained, no recalculation. Cashout button is an offer, no cashout executed. No new wager placed. Rewards points pending are not a profit boost.",
+      "actual_payout_usd": 0.0,
+      "net_usd": -10,
+      "net_units": null,
+      "settled_at": "2026-11-30T04:52:05.371036+00:00",
+      "grading": {
+        "graded_at": "2026-11-30T04:52:05.371036+00:00",
+        "source_urls": [
+          "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873087",
+          "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873084",
+          "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873091"
+        ],
+        "detail": "Sporting-result loss confirmed from final boxscores and scoring plays; not a bookmaker account settlement receipt. No cashout or protection reported. Any unfinished Monday leg will still be graded.",
+        "unfinished_event_ids": []
+      }
     },
     {
       "bet_id": "us-tn:01m8m1f75hegkr08arsknn4z56",
@@ -19016,8 +19112,8 @@
       "book": "FanDuel",
       "state": "TN",
       "stake_type": "cash",
-      "status": "open",
-      "result": "pending",
+      "status": "settled",
+      "result": "loss",
       "stake_usd": 10,
       "stake_units": null,
       "stake_display": "usd",
@@ -19064,9 +19160,14 @@
           "gsis_id": "00-0040198",
           "line": 0.5,
           "price": 105,
-          "hit": null,
-          "result": "pending",
-          "price_note": "Exact placed receipt leg price."
+          "hit": false,
+          "result": "loss",
+          "price_note": "Exact placed receipt leg price.",
+          "graded_at": "2026-11-30T04:52:05.371036+00:00",
+          "grading_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873089",
+          "actual_touchdowns": 0,
+          "final_score": "MIA 12; NYJ 23",
+          "grading_note": "Final boxscore matched exact athlete/team ID; own rushing/receiving/return TD only, passing TD excluded. Complete scoring-play list cross-checked; no player recovery/return TD omitted."
         },
         {
           "event_id": "401873085",
@@ -19080,9 +19181,14 @@
           "gsis_id": "00-0040583",
           "line": 0.5,
           "price": 220,
-          "hit": null,
-          "result": "pending",
-          "price_note": "Exact placed receipt leg price."
+          "hit": false,
+          "result": "loss",
+          "price_note": "Exact placed receipt leg price.",
+          "graded_at": "2026-11-30T04:52:05.371036+00:00",
+          "grading_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873085",
+          "actual_touchdowns": 0,
+          "final_score": "HOU 26; BAL 23",
+          "grading_note": "Final boxscore matched exact athlete/team ID; own rushing/receiving/return TD only, passing TD excluded. Complete scoring-play list cross-checked; no player recovery/return TD omitted."
         },
         {
           "event_id": "401873093",
@@ -19096,15 +19202,34 @@
           "gsis_id": "00-0036875",
           "line": 0.5,
           "price": 110,
-          "hit": null,
-          "result": "pending",
-          "price_note": "Exact placed receipt leg price."
+          "hit": true,
+          "result": "win",
+          "price_note": "Exact placed receipt leg price.",
+          "graded_at": "2026-11-30T04:52:05.371036+00:00",
+          "grading_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873093",
+          "actual_touchdowns": 4,
+          "final_score": "LAC 10; NE 35",
+          "grading_note": "Final boxscore matched exact athlete/team ID; own rushing/receiving/return TD only, passing TD excluded. Complete scoring-play list cross-checked; no player recovery/return TD omitted."
         }
       ],
       "schedule_source_urls": [
         "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=12"
       ],
-      "notes": "Actual TN placed ticket, not IL reference or group picks. Exact displayed combined price and payout retained, no recalculation. Cashout button is an offer, no cashout executed. No new wager placed. Rewards points pending are not a profit boost."
+      "notes": "Actual TN placed ticket, not IL reference or group picks. Exact displayed combined price and payout retained, no recalculation. Cashout button is an offer, no cashout executed. No new wager placed. Rewards points pending are not a profit boost.",
+      "actual_payout_usd": 0.0,
+      "net_usd": -10,
+      "net_units": null,
+      "settled_at": "2026-11-30T04:52:05.371036+00:00",
+      "grading": {
+        "graded_at": "2026-11-30T04:52:05.371036+00:00",
+        "source_urls": [
+          "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873089",
+          "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873085",
+          "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873093"
+        ],
+        "detail": "Sporting-result loss confirmed from final boxscores and scoring plays; not a bookmaker account settlement receipt. No cashout or protection reported. Any unfinished Monday leg will still be graded.",
+        "unfinished_event_ids": []
+      }
     },
     {
       "bet_id": "us-tn:01m8m1fypzft1an2xwg4a0ebxs",
@@ -19114,8 +19239,8 @@
       "book": "FanDuel",
       "state": "TN",
       "stake_type": "cash",
-      "status": "open",
-      "result": "pending",
+      "status": "settled",
+      "result": "loss",
       "stake_usd": 10,
       "stake_units": null,
       "stake_display": "usd",
@@ -19163,9 +19288,14 @@
           "gsis_id": "00-0039337",
           "line": 0.5,
           "price": 150,
-          "hit": null,
-          "result": "pending",
-          "price_note": "Exact placed receipt leg price."
+          "hit": false,
+          "result": "loss",
+          "price_note": "Exact placed receipt leg price.",
+          "graded_at": "2026-11-30T04:52:05.371036+00:00",
+          "grading_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873088",
+          "actual_touchdowns": 0,
+          "final_score": "IND 30; NYG 34",
+          "grading_note": "Final boxscore matched exact athlete/team ID; own rushing/receiving/return TD only, passing TD excluded. Complete scoring-play list cross-checked; no player recovery/return TD omitted."
         },
         {
           "event_id": "401873091",
@@ -19179,9 +19309,14 @@
           "gsis_id": "00-0038543",
           "line": 0.5,
           "price": 120,
-          "hit": null,
-          "result": "pending",
-          "price_note": "Exact placed receipt leg price."
+          "hit": true,
+          "result": "win",
+          "price_note": "Exact placed receipt leg price.",
+          "graded_at": "2026-11-30T04:52:05.371036+00:00",
+          "grading_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873091",
+          "actual_touchdowns": 1,
+          "final_score": "SF 20; SEA 17",
+          "grading_note": "Final boxscore matched exact athlete/team ID; own rushing/receiving/return TD only, passing TD excluded. Complete scoring-play list cross-checked; no player recovery/return TD omitted."
         },
         {
           "event_id": "401873092",
@@ -19195,9 +19330,14 @@
           "gsis_id": "00-0037744",
           "line": 0.5,
           "price": 200,
-          "hit": null,
-          "result": "pending",
-          "price_note": "Exact placed receipt leg price."
+          "hit": true,
+          "result": "win",
+          "price_note": "Exact placed receipt leg price.",
+          "graded_at": "2026-11-30T04:52:05.371036+00:00",
+          "grading_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873092",
+          "actual_touchdowns": 1,
+          "final_score": "ARI 17; WSH 27",
+          "grading_note": "Final boxscore matched exact athlete/team ID; own rushing/receiving/return TD only, passing TD excluded. Complete scoring-play list cross-checked; no player recovery/return TD omitted."
         },
         {
           "event_id": "401873086",
@@ -19211,15 +19351,35 @@
           "gsis_id": "00-0040784",
           "line": 0.5,
           "price": 115,
-          "hit": null,
-          "result": "pending",
-          "price_note": "Exact placed receipt leg price."
+          "hit": false,
+          "result": "loss",
+          "price_note": "Exact placed receipt leg price.",
+          "graded_at": "2026-11-30T04:52:05.371036+00:00",
+          "grading_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873086",
+          "actual_touchdowns": 0,
+          "final_score": "CLE 13; LV 16",
+          "grading_note": "Final boxscore matched exact athlete/team ID; own rushing/receiving/return TD only, passing TD excluded. Complete scoring-play list cross-checked; no player recovery/return TD omitted."
         }
       ],
       "schedule_source_urls": [
         "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=12"
       ],
-      "notes": "Actual TN placed ticket, not IL reference or group picks. Exact displayed combined price and payout retained, no recalculation. Cashout button is an offer, no cashout executed. No new wager placed. Rewards points pending are not a profit boost."
+      "notes": "Actual TN placed ticket, not IL reference or group picks. Exact displayed combined price and payout retained, no recalculation. Cashout button is an offer, no cashout executed. No new wager placed. Rewards points pending are not a profit boost.",
+      "actual_payout_usd": 0.0,
+      "net_usd": -10,
+      "net_units": null,
+      "settled_at": "2026-11-30T04:52:05.371036+00:00",
+      "grading": {
+        "graded_at": "2026-11-30T04:52:05.371036+00:00",
+        "source_urls": [
+          "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873088",
+          "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873091",
+          "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873092",
+          "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873086"
+        ],
+        "detail": "Sporting-result loss confirmed from final boxscores and scoring plays; not a bookmaker account settlement receipt. No cashout or protection reported. Any unfinished Monday leg will still be graded.",
+        "unfinished_event_ids": []
+      }
     }
   ]
 }

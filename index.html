@@ -36,7 +36,7 @@
 <div class="power-toolbar"><div class="power-toggle" aria-label="Rating view"><button id="powerFull" class="active" aria-pressed="true">Season resume</button><button id="powerNoAp" aria-pressed="false">AP research fit</button></div><span class="power-note">Updated Nov 29, 7:16 AM CT: 891 completed 2026 games, 53 new finals. 75% opponent-adjusted W/L, 25% scoring/yardage composite. Head-to-head near-ties; November 22 AP display-only. Not a betting edge.</span></div>
 <p class="power-note" id="powerLabel">138 FBS teams ranked; showing 25. Bars share a fixed 0 to +20 rating scale.</p>
 <div class="power-list" role="table" aria-label="CFB model Top 25"><div class="power-head" role="row"><span role="columnheader">Rank</span><span role="columnheader">Team / record</span><span role="columnheader">Rating · scale</span><span role="columnheader">Compared with AP</span><span role="columnheader" id="powerCompareHead">AP-fit rank</span></div><div id="cfbPowerBody" role="rowgroup"></div></div>
-<p class="power-footer">AP comparison uses the verified November 22 ESPN AP poll, last updated 4:11 PM CT. Resume ranks use 891 completed summaries, checked November 29; ratings refreshed. Arrows compare rank with AP, not change over time. Ratings are not calibrated winning margins.</p>
+<p class="power-footer">AP comparison uses the verified November 29 ESPN AP poll, last updated 4:14 PM CT. Resume ranks use 891 completed summaries, checked November 29; ratings refreshed. Arrows compare rank with AP, not change over time. Ratings are not calibrated winning margins.</p>
 <details class="power-method"><summary>How this ranking works</summary>
 <p><strong>This season only.</strong> Every completed 2026 FBS-involving final through Nov 29 (891 games) feeds the ranking. No preseason talent composite, returning-production, portal, draft-loss or AP-poll inputs are used, and no prior-season results carry in.</p>
 <p><strong>Results first.</strong> Wins and losses drive 75% of the rating through an opponent-adjusted (Colley) win-loss system: beating a strong team counts more than beating a weak one, losing to a weak team costs more than losing to a strong one, and strength of schedule comes out of the results themselves rather than being assumed. Scoring and yardage performance (each opponent-adjusted, equally weighted) supplies the remaining 25%, weighted so underlying stats support and separate similar resumes rather than drive the ranking.</p>
@@ -44,7 +44,7 @@
 <p><strong>Scale and context.</strong> The number is an unvalidated resume rating scale, not a calibrated expected margin. Records and the AP poll (source dated Nov 16) are context, not inputs; arrows show rank difference from AP, not movement over time. Injuries are not modeled. Week 11 research forecasts use an unchanged-spec no-AP refit after Week 10. Prior forecasts stay preserved. This Top 25 answers a different question - who has the best season resume so far. The earlier fixed-coefficient ranking and the AP research fit remain as labeled reference columns.</p>
 </details>
 <p class="power-footer">Measurement only - these rankings are not picks or a validated betting edge.</p>
-<div class="power-links"><a href="tools/cfb/week_daily_20261129/power_ratings.json">Full ratings &amp; method</a><a href="https://www.espn.com/college-football/standings/_/view/fbs">ESPN records</a><a href="tools/cfb/week9_20261026/week9_sealed_research.json">Week 9 sealed predictions</a></div>
+<div class="power-links"><a href="tools/cfb/ap_context_20261129_evening/power_ratings.json">Full ratings &amp; method</a><a href="https://www.espn.com/college-football/standings/_/view/fbs">ESPN records</a><a href="tools/cfb/week9_20261026/week9_sealed_research.json">Week 9 sealed predictions</a></div>
 </section>
 <section id="cbbtab" hidden aria-labelledby="cbb-title"><div class="cfb-eyebrow">College basketball · Experimental seventh issue</div><h2 id="cbb-title">Basketball forecasts for Nov 29</h2><p class="sub">A working scoring baseline and an opponent-adjusted efficiency candidate. Unvalidated, not a finished March Madness model.</p><div class="cfb-caution">44 of 50 concrete Nov 29 games have forecasts; 6 withheld for missing prior form. No win probabilities, betting edge or demonstrated accuracy.</div><div id="cbbIssue">Loading issued forecasts...</div><details class="cfb-method"><summary>How these versions work</summary><p>v0 shrinks each team's prior points scored and allowed toward the pooled mean with five fixed game-equivalents, then cross-averages offense and opponent defense. v1 estimates possessions as FGA minus offensive rebounds plus total turnovers plus 0.475 free-throw attempts, fits additive offense/defense effects with fixed ridge penalty 5, and uses overtime-normalized, shrunk pace. No home-court adjustment. Sparse and disconnected schedule support limits both versions.</p><p>Inputs: 533 complete current-season Division I vs Division I games, 363 teams, from the short preserved results window through Nov 28. This is not full-season coverage. The new ordinary run excluded 13 out-of-directory summary versions; earlier exclusions remain archived. The team directory is the dated Nov 23 capture. Twenty-one synthetic tests check mechanics, not predictive quality.</p><p>Today's future slate and 100 team appearances were requested with current-season roster capture. One roster (team 2382) returned 404; no roster features were invented. One statistics request (team 134948) also returned 404. Nov23, Nov24, Nov25, Nov26, Nov27 and Nov28 issued forecasts stay archived unchanged. Player production is context only, not a numerical talent or rotation adjustment. Recruiting talent priors, confirmed availability and injury effects are unfinished. Empty injury fields never mean healthy. The frozen expanded-feature evaluation remains private and is not adopted on this board.</p><p>The issued v0 and v1 files stay separate and frozen. Later results will be graded only against forecasts issued before games, with simple and available selection-time market comparisons. No retrospective replacement and no closing-price claim. Current markets are not model inputs.</p></details><details class="cfb-method"><summary>Missing coverage</summary><div id="cbbMissing"></div></details><div id="cbbForecastCards"></div></section><section id="cfbtab" hidden>
 <div class="cfb-eyebrow">College football · New current-season version</div><h2 class="cfb-title">Current predictions</h2><p class="cfb-intro">Daily refresh checked Nov 29: schedule strength, record strength and current-season player production. No preseason talent profiles or prior-season stats. Accuracy unvalidated.</p><div class="cfb-caution">Current model uses realized this-season FBS-vs-FBS player/team stats. Available-roster and numerical injury adjustments are still incomplete. These are not injury-adjusted spreads. No model totals or calibrated betting edge.</div><section id="cfbEfficiency" aria-label="Offensive and defensive efficiency rankings"></section><div id="cfbCurrentSeason">Loading current-season forecasts...</div><details class="cfb-w7"><summary>Original Week 11 forecasts, sealed Nov 8 (old version)</summary><div class="cfb-eyebrow">College football · Week 11 research</div><h2 class="cfb-title">The game board</h2><p class="cfb-intro">67 pregame research forecasts, sealed Nov 8 after all Week 10 finals. No calibrated betting edge.</p><div class="cfb-caution">Research only. No numerical injury/QB adjustment or model totals. Separate WX UNPROVEN overlay uses city forecasts and a failed-validation candidate, not a bet signal. Book lines are dated comparisons, never model inputs.</div><details class="cfb-method"><summary>Coverage repair, chronology and limits</summary><p>The unchanged-spec no-AP Ridge model was refit on 3,815 rows: 2022 817, 2023 811, 2024 813, 2025 812, 2026 562. All 685 completed 2026 FBS-involving summaries feed current team features (1,370 team-game rows); FBS-vs-FBS and complete-feature filters determine training eligibility. Every Week 11 game was still pregame at seal time.</p><p>The current-data loader includes the compressed summaries recovered Saturday. This repairs coverage, not a new tuned specification, and does not replace earlier sealed predictions. The Nov 5 exact-replay discrepancy (up to 0.043688 points) remains unresolved. AP is not loaded or consumed. Neutral-site status is displayed but is not a fitted input in this unchanged specification.</p><p>Margins round to half points. No calibrated win, ATS or joint probabilities, numerical injury/QB/weather effects, or proven exact-price betting value.</p></details><div id="cfbWeek11">Loading Week 11...</div></details><details class="cfb-w7"><summary>Week 10 sealed board and dated research (historical)</summary><div class="cfb-eyebrow">College football · Week 10</div><h2 class="cfb-title">The game board</h2><p class="cfb-intro">Sealed model margins and dated book comparisons, organized by kickoff.</p><div class="cfb-status-brief">Stats-only research · Injury/QB adjustments and model totals unavailable. No proven betting edge.</div><details class="cfb-method"><summary>Model notes, limitations and Nov 5 refresh</summary><p>Refit Nov 1 on completed Week 9 finals. Week 10 uses the unchanged no-AP reference, refit on 622 completed 2026 FBS-involving games plus historical training rows. 62 FBS-vs-FBS forecasts are sealed before kickoff. Predictions use half or whole points; exact margins remain in the details. No calibrated win probabilities or proven betting edge.</p><p>Current Week 10 injury/QB reports remain unverified; injury adjustments and model totals are null. Separate Nov3 WX UNPROVEN overlay uses city forecasts with the failed-validation weather candidate, not a bet signal. Sealed baseline unchanged. AP stays research-only. Book numbers are frozen selection-time comparisons, never inputs.</p><a href="tools/cfb/week10_20261101/weekend_refresh_20261105.json">Nov 5 current-data weekend refresh</a><p>The Nov 5 file is an unsealed companion with midweek finals added and books recaptured. The cards below remain the original sealed forecasts.</p></details><div id="cfbWeek10">Loading Week 10...</div></details><details class="cfb-w7"><summary>Week 10 board and grading (historical)</summary><p>Week 9 final: model 39/56 winners versus selection-time book favorites 44/56; selection-time model-dog bucket 0/5. No verified closing-time classification. AP forward comparison did not pass adoption. <a href="tools/cfb/week10_20261101/week9_ap_forward_comparison.json">Paired forward audit</a></p><div id="cfbWeek9"><p class="muted">Loading Week 9...</p></div></details><details class="cfb-w7"><summary>Weeks 7-8 boards, grading and learning audit (historical)</summary><h3>Week 8 - final, graded Oct 25</h3><div id="cfbWeek8"><p class="muted">Loading Week 8...</p></div><h3>Week 7 - final, graded Oct 18</h3><div id="cfbInline"><p class="muted">Loading the current CFB board...</p></div></details><details class="cfb-legacy"><summary>Backtests and earlier boards</summary>
@@ -92,8 +92,8 @@ loadModelTracking();loadGameComparisons();loadPlayerPropComparisons();loadTDMark
   "source_cutoff_utc": "2026-11-29T13:14:21.821327+00:00",
   "ap_available": true,
   "records_as_of": "2026-11-29",
-  "ap_date": "2026-11-22T08:00Z",
-  "ap_last_updated": "2026-11-22T22:11Z",
+  "ap_date": "2026-11-29T08:00Z",
+  "ap_last_updated": "2026-11-29T22:14Z",
   "home_field_points": 3.1,
   "h2h_threshold_rating_points": 1.5,
   "h2h_constraints_applied": 39,
@@ -1099,7 +1099,7 @@ loadModelTracking();loadGameComparisons();loadPlayerPropComparisons();loadTDMark
       "rank": 6,
       "base_rank": 6,
       "record": "11-1",
-      "ap_rank": 8,
+      "ap_rank": 7,
       "games_used": 12,
       "resume_wl_rating": 0.9271193372654183,
       "points_rating": 24.48032098495119,
@@ -1116,7 +1116,7 @@ loadModelTracking();loadGameComparisons();loadPlayerPropComparisons();loadTDMark
       "rank": 7,
       "base_rank": 7,
       "record": "10-2",
-      "ap_rank": 7,
+      "ap_rank": 6,
       "games_used": 12,
       "resume_wl_rating": 0.9269570838948787,
       "points_rating": 26.165801200893007,
@@ -1133,7 +1133,7 @@ loadModelTracking();loadGameComparisons();loadPlayerPropComparisons();loadTDMark
       "rank": 8,
       "base_rank": 8,
       "record": "11-1",
-      "ap_rank": 9,
+      "ap_rank": 8,
       "games_used": 12,
       "resume_wl_rating": 0.9480795143027324,
       "points_rating": 18.93128297243731,
@@ -1150,7 +1150,7 @@ loadModelTracking();loadGameComparisons();loadPlayerPropComparisons();loadTDMark
       "rank": 9,
       "base_rank": 9,
       "record": "10-2",
-      "ap_rank": 11,
+      "ap_rank": 9,
       "games_used": 12,
       "resume_wl_rating": 0.9206863571962383,
       "points_rating": 17.710311107678564,
@@ -1167,7 +1167,7 @@ loadModelTracking();loadGameComparisons();loadPlayerPropComparisons();loadTDMark
       "rank": 10,
       "base_rank": 10,
       "record": "9-3",
-      "ap_rank": 6,
+      "ap_rank": 13,
       "games_used": 12,
       "resume_wl_rating": 0.8734083596785754,
       "points_rating": 28.411365493525246,
@@ -1184,7 +1184,7 @@ loadModelTracking();loadGameComparisons();loadPlayerPropComparisons();loadTDMark
       "rank": 11,
       "base_rank": 11,
       "record": "10-2",
-      "ap_rank": 12,
+      "ap_rank": 10,
       "games_used": 12,
       "resume_wl_rating": 0.8769975698114253,
       "points_rating": 18.52451592404242,
@@ -1201,7 +1201,7 @@ loadModelTracking();loadGameComparisons();loadPlayerPropComparisons();loadTDMark
       "rank": 12,
       "base_rank": 12,
       "record": "10-2",
-      "ap_rank": 13,
+      "ap_rank": 11,
       "games_used": 12,
       "resume_wl_rating": 0.8819302998719515,
       "points_rating": 19.774845458535488,
@@ -1218,7 +1218,7 @@ loadModelTracking();loadGameComparisons();loadPlayerPropComparisons();loadTDMark
       "rank": 13,
       "base_rank": 15,
       "record": "9-3",
-      "ap_rank": 17,
+      "ap_rank": 16,
       "games_used": 12,
       "resume_wl_rating": 0.8565405075501665,
       "points_rating": 13.502243004494465,
@@ -1235,7 +1235,7 @@ loadModelTracking();loadGameComparisons();loadPlayerPropComparisons();loadTDMark
       "rank": 14,
       "base_rank": 20,
       "record": "8-4",
-      "ap_rank": 14,
+      "ap_rank": 21,
       "games_used": 12,
       "resume_wl_rating": 0.8109321180780776,
       "points_rating": 19.600621863301434,
@@ -1252,7 +1252,7 @@ loadModelTracking();loadGameComparisons();loadPlayerPropComparisons();loadTDMark
       "rank": 15,
       "base_rank": 14,
       "record": "9-3",
-      "ap_rank": 15,
+      "ap_rank": 12,
       "games_used": 12,
       "resume_wl_rating": 0.8569734738560538,
       "points_rating": 15.623368068043112,
@@ -1269,7 +1269,7 @@ loadModelTracking();loadGameComparisons();loadPlayerPropComparisons();loadTDMark
       "rank": 16,
       "base_rank": 13,
       "record": "10-2",
-      "ap_rank": 10,
+      "ap_rank": 15,
       "games_used": 12,
       "resume_wl_rating": 0.8790245609779966,
       "points_rating": 14.029205982949806,
@@ -1286,7 +1286,7 @@ loadModelTracking();loadGameComparisons();loadPlayerPropComparisons();loadTDMark
       "rank": 17,
       "base_rank": 18,
       "record": "8-4",
-      "ap_rank": 25,
+      "ap_rank": 20,
       "games_used": 12,
       "resume_wl_rating": 0.7907810114374845,
       "points_rating": 24.135452276471064,
@@ -1303,7 +1303,7 @@ loadModelTracking();loadGameComparisons();loadPlayerPropComparisons();loadTDMark
       "rank": 18,
       "base_rank": 21,
       "record": "8-4",
-      "ap_rank": 23,
+      "ap_rank": 24,
       "games_used": 12,
       "resume_wl_rating": 0.8095495803872748,
       "points_rating": 21.723811582456044,
@@ -1354,7 +1354,7 @@ loadModelTracking();loadGameComparisons();loadPlayerPropComparisons();loadTDMark
       "rank": 21,
       "base_rank": 19,
       "record": "8-4",
-      "ap_rank": 19,
+      "ap_rank": 17,
       "games_used": 12,
       "resume_wl_rating": 0.828411975893292,
       "points_rating": 17.260950423097285,
@@ -1371,7 +1371,7 @@ loadModelTracking();loadGameComparisons();loadPlayerPropComparisons();loadTDMark
       "rank": 22,
       "base_rank": 16,
       "record": "8-4",
-      "ap_rank": 20,
+      "ap_rank": 18,
       "games_used": 12,
       "resume_wl_rating": 0.8475424518978013,
       "points_rating": 18.049092990559828,
@@ -1388,7 +1388,7 @@ loadModelTracking();loadGameComparisons();loadPlayerPropComparisons();loadTDMark
       "rank": 23,
       "base_rank": 23,
       "record": "9-3",
-      "ap_rank": 16,
+      "ap_rank": 14,
       "games_used": 12,
       "resume_wl_rating": 0.8128866864391926,
       "points_rating": 16.15836033012659,
@@ -1405,7 +1405,7 @@ loadModelTracking();loadGameComparisons();loadPlayerPropComparisons();loadTDMark
       "rank": 24,
       "base_rank": 24,
       "record": "8-4",
-      "ap_rank": null,
+      "ap_rank": 25,
       "games_used": 12,
       "resume_wl_rating": 0.8056215129523614,
       "points_rating": 17.847591284213287,
@@ -1422,7 +1422,7 @@ loadModelTracking();loadGameComparisons();loadPlayerPropComparisons();loadTDMark
       "rank": 25,
       "base_rank": 25,
       "record": "10-2",
-      "ap_rank": 22,
+      "ap_rank": 23,
       "games_used": 12,
       "resume_wl_rating": 0.8281687986825856,
       "points_rating": 9.915486059617445,
@@ -1456,7 +1456,7 @@ loadModelTracking();loadGameComparisons();loadPlayerPropComparisons();loadTDMark
       "rank": 27,
       "base_rank": 27,
       "record": "8-4",
-      "ap_rank": 18,
+      "ap_rank": null,
       "games_used": 12,
       "resume_wl_rating": 0.7578228937292679,
       "points_rating": 15.860865734489751,
@@ -1507,7 +1507,7 @@ loadModelTracking();loadGameComparisons();loadPlayerPropComparisons();loadTDMark
       "rank": 30,
       "base_rank": 30,
       "record": "7-5",
-      "ap_rank": 24,
+      "ap_rank": null,
       "games_used": 12,
       "resume_wl_rating": 0.7314919330800719,
       "points_rating": 17.690552796273614,
@@ -1524,7 +1524,7 @@ loadModelTracking();loadGameComparisons();loadPlayerPropComparisons();loadTDMark
       "rank": 31,
       "base_rank": 31,
       "record": "8-4",
-      "ap_rank": null,
+      "ap_rank": 19,
       "games_used": 12,
       "resume_wl_rating": 0.7646495087366467,
       "points_rating": 10.306388630913064,
@@ -1558,7 +1558,7 @@ loadModelTracking();loadGameComparisons();loadPlayerPropComparisons();loadTDMark
       "rank": 33,
       "base_rank": 33,
       "record": "11-1",
-      "ap_rank": 21,
+      "ap_rank": 22,
       "games_used": 12,
       "resume_wl_rating": 0.7610613053917283,
       "points_rating": 6.013386922391712,
@@ -3354,7 +3354,10 @@ loadModelTracking();loadGameComparisons();loadPlayerPropComparisons();loadTDMark
       "fixed_reference_rating": -18.36349019344526,
       "fixed_reference_rank": 136
     }
-  ]
+  ],
+  "ap_context_received_at": "2026-11-30T03:29:05.488625+00:00",
+  "ap_context_source": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings?season=2026&seasontype=2&week=14",
+  "ap_context_only": "Nov29APdisplaycomparisononly;morningmodelratingsandforecastsunchanged"
 }</script>
 <script>
 const cfbPower=JSON.parse(document.getElementById('cfb-power-data').textContent);
@@ -3364,7 +3367,7 @@ const fmt=v=>(v>=0?'+':'')+v.toFixed(1);
 const leader=rows[0];
 document.getElementById('powerLeader').textContent=leader.team;
 document.getElementById('powerLeaderRating').textContent=fmt(noAp?leader.ap_model_rating:leader.rating);
-document.getElementById('powerLeaderLabel').textContent=noAp?'No. 1 · Archived Oct 26 AP fit':'No. 1 · Season resume, Nov 24';
+document.getElementById('powerLeaderLabel').textContent=noAp?'No. 1 · Archived Oct 26 AP fit':'No. 1 · Season resume, Nov 29';
 document.getElementById('powerLeaderMeta').textContent=leader.record+' record · AP '+(cfbPower.ap_available===false?'unavailable':(leader.ap_rank??'NR'));
 document.getElementById('cfbPowerBody').innerHTML=rows.map(r=>{
 const rank=noAp?r.ap_model_rank:r.rank,v=noAp?r.ap_model_rating:r.rating,delta=r.ap_rank===null?null:r.ap_rank-rank;

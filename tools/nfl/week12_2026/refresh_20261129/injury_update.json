@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T16:58:58.444442+00:00",
+  "updated_at": "2026-11-30T00:10:39.160776+00:00",
   "season": 2026,
   "week": 12,
   "kind": "Limited injury participation update; teammate and QB numerical response unfinished",
@@ -351,15 +351,15 @@
       "raw_primary": 0.3979931156608624,
       "raw_baseline": 0.325,
       "designation": null,
-      "formal_status_url": null,
+      "formal_status_url": "https://www.raiders.com/news/las-vegas-raiders-week-12-inactives-vs-cleveland-browns",
       "current_roster_tags": [],
       "current_roster_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/lv/roster",
       "expected_participation": null,
       "adjusted_td_probability": null,
       "adjustment_kind": "unavailable",
       "ir_tag": false,
-      "checked_at": "2026-11-29T15:55:40.218789+00:00",
-      "note": "Not named in the checked formal report. This is not game-day clearance; no injury-adjusted percentage is available."
+      "checked_at": "2026-11-30T00:10:39.160776+00:00",
+      "note": "Not listed among official game-day inactives. Brock Bowers is inactive; successor workload and numerical TD effect are not modeled. Active listing is not a workload guarantee."
     },
     {
       "player": "Ollie Gordon II",
@@ -431,15 +431,15 @@
       "raw_primary": 0.36506600853652565,
       "raw_baseline": 0.315,
       "designation": null,
-      "formal_status_url": null,
+      "formal_status_url": "https://www.clevelandbrowns.com/news/browns-announce-inactives-for-week-12-vs-the-raiders",
       "current_roster_tags": [],
       "current_roster_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/cle/roster",
       "expected_participation": null,
       "adjusted_td_probability": null,
       "adjustment_kind": "unavailable",
       "ir_tag": false,
-      "checked_at": "2026-11-29T15:55:40.218789+00:00",
-      "note": "Not named in the checked formal report. This is not game-day clearance; no injury-adjusted percentage is available."
+      "checked_at": "2026-11-30T00:10:39.160776+00:00",
+      "note": "Not listed among official game-day inactives. Denzel Boston is inactive; successor workload and numerical TD effect are not modeled. Active listing is not a workload guarantee."
     },
     {
       "player": "Breece Hall",
@@ -735,8 +735,8 @@
       "kickoff": "2026-11-30T01:20Z",
       "raw_primary": 0.30410373919516703,
       "raw_baseline": 0.462,
-      "designation": "QUESTIONABLE",
-      "formal_status_url": "https://www.nfl.com/news/nfl-week-12-injury-report-2026-season",
+      "designation": "OUT",
+      "formal_status_url": "https://www.raiders.com/news/las-vegas-raiders-week-12-inactives-vs-cleveland-browns",
       "current_roster_tags": [
         {
           "status": "Questionable",
@@ -744,12 +744,12 @@
         }
       ],
       "current_roster_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/lv/roster",
-      "expected_participation": null,
-      "adjusted_td_probability": null,
-      "adjustment_kind": "unavailable",
+      "expected_participation": 0,
+      "adjusted_td_probability": 0,
+      "adjustment_kind": "confirmed_nonparticipation",
       "ir_tag": false,
-      "checked_at": "2026-11-29T15:55:40.218789+00:00",
-      "note": "Formal QUESTIONABLE: no supported play probability or workload assumption."
+      "checked_at": "2026-11-30T00:10:39.160776+00:00",
+      "note": "Official game-day inactive. Expected participation zero; removed from current rankings. Original raw forecast retained, no teammate TD chance transfer or bet settlement assumption."
     },
     {
       "player": "Harold Fannin Jr.",
@@ -761,15 +761,15 @@
       "raw_primary": 0.2963414035866351,
       "raw_baseline": 0.351,
       "designation": null,
-      "formal_status_url": null,
+      "formal_status_url": "https://www.clevelandbrowns.com/news/browns-announce-inactives-for-week-12-vs-the-raiders",
       "current_roster_tags": [],
       "current_roster_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/cle/roster",
       "expected_participation": null,
       "adjusted_td_probability": null,
       "adjustment_kind": "unavailable",
       "ir_tag": false,
-      "checked_at": "2026-11-29T15:55:40.218789+00:00",
-      "note": "Not named in the checked formal report. This is not game-day clearance; no injury-adjusted percentage is available."
+      "checked_at": "2026-11-30T00:10:39.160776+00:00",
+      "note": "Not listed among official game-day inactives. Denzel Boston is inactive; successor workload and numerical TD effect are not modeled. Active listing is not a workload guarantee."
     },
     {
       "player": "Michael Wilson",
@@ -1340,8 +1340,8 @@
       "kickoff": "2026-11-30T01:20Z",
       "raw_primary": 0.23045338129443402,
       "raw_baseline": 0.234,
-      "designation": "QUESTIONABLE",
-      "formal_status_url": "https://www.nfl.com/news/nfl-week-12-injury-report-2026-season",
+      "designation": "OUT",
+      "formal_status_url": "https://www.clevelandbrowns.com/news/browns-announce-inactives-for-week-12-vs-the-raiders",
       "current_roster_tags": [
         {
           "status": "Questionable",
@@ -1349,12 +1349,12 @@
         }
       ],
       "current_roster_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/cle/roster",
-      "expected_participation": null,
-      "adjusted_td_probability": null,
-      "adjustment_kind": "unavailable",
+      "expected_participation": 0,
+      "adjusted_td_probability": 0,
+      "adjustment_kind": "confirmed_nonparticipation",
       "ir_tag": false,
-      "checked_at": "2026-11-29T15:55:40.218789+00:00",
-      "note": "Formal QUESTIONABLE: no supported play probability or workload assumption."
+      "checked_at": "2026-11-30T00:10:39.160776+00:00",
+      "note": "Official game-day inactive. Expected participation zero; removed from current rankings. Original raw forecast retained, no teammate TD chance transfer or bet settlement assumption."
     },
     {
       "player": "TreVeyon Henderson",
@@ -8667,11 +8667,11 @@
       "note": "Formal QUESTIONABLE: no supported play probability or workload assumption."
     },
     {
-      "player": "Greg Desrosiers Jr.",
+      "player": "Chris Manhertz",
       "player_id": null,
       "team": "NYG",
       "opp": "IND",
-      "position": "RB",
+      "position": "TE",
       "kickoff": "2026-11-29T18:00Z",
       "raw_primary": null,
       "raw_baseline": null,
@@ -9348,23 +9348,25 @@
     },
     {
       "team": "CLE",
-      "formal_out_players": [],
-      "quarterback_out": [],
-      "uncertain_skill_players": [
+      "formal_out_players": [
         "Denzel Boston"
       ],
+      "quarterback_out": [],
+      "uncertain_skill_players": [],
       "historical_shares_of_out_rankable_players": {
-        "targets_share": 0.0,
+        "targets_share": 0.19745222929936307,
         "carries_share": 0.0,
-        "target_rz_share": 0.0,
+        "target_rz_share": 0.37037037037037035,
         "carry_rz_share": 0.0,
-        "target_gl_share": 0.0,
+        "target_gl_share": 0.3333333333333333,
         "carry_gl_share": 0.0
       },
       "share_missing_players": [],
       "adjusted_probability": null,
       "share_note": "Observed season-to-date shares in frozen model inputs for rankable Out players only. Not next-game vacated volume, an allocation, or a TD-probability transfer. Prior absences already affect these inputs.",
-      "numerical_dependency": "No fitted player-specific successor expectation, play probability, QB-to-TD mapping or baseline-mixture alignment. Other OL/defensive injuries are listed separately in report; no numerical effect."
+      "numerical_dependency": "No fitted player-specific successor expectation, play probability, QB-to-TD mapping or baseline-mixture alignment. Other OL/defensive injuries are listed separately in report; no numerical effect.",
+      "gameday_status_url": "https://www.clevelandbrowns.com/news/browns-announce-inactives-for-week-12-vs-the-raiders",
+      "gameday_checked_at": "2026-11-30T00:10:39.160776+00:00"
     },
     {
       "team": "HOU",
@@ -9461,23 +9463,25 @@
     },
     {
       "team": "LV",
-      "formal_out_players": [],
-      "quarterback_out": [],
-      "uncertain_skill_players": [
+      "formal_out_players": [
         "Brock Bowers"
       ],
+      "quarterback_out": [],
+      "uncertain_skill_players": [],
       "historical_shares_of_out_rankable_players": {
-        "targets_share": 0.0,
-        "carries_share": 0.0,
-        "target_rz_share": 0.0,
+        "targets_share": 0.19137466307277629,
+        "carries_share": 0.0037735849056603774,
+        "target_rz_share": 0.2037037037037037,
         "carry_rz_share": 0.0,
-        "target_gl_share": 0.0,
+        "target_gl_share": 0.2857142857142857,
         "carry_gl_share": 0.0
       },
       "share_missing_players": [],
       "adjusted_probability": null,
       "share_note": "Observed season-to-date shares in frozen model inputs for rankable Out players only. Not next-game vacated volume, an allocation, or a TD-probability transfer. Prior absences already affect these inputs.",
-      "numerical_dependency": "No fitted player-specific successor expectation, play probability, QB-to-TD mapping or baseline-mixture alignment. Other OL/defensive injuries are listed separately in report; no numerical effect."
+      "numerical_dependency": "No fitted player-specific successor expectation, play probability, QB-to-TD mapping or baseline-mixture alignment. Other OL/defensive injuries are listed separately in report; no numerical effect.",
+      "gameday_status_url": "https://www.raiders.com/news/las-vegas-raiders-week-12-inactives-vs-cleveland-browns",
+      "gameday_checked_at": "2026-11-30T00:10:39.160776+00:00"
     },
     {
       "team": "MIA",
@@ -10934,6 +10938,20 @@
       "path": "tools/nfl/week12_2026/refresh_20261129/sources/bengals-gameday-1.html.gz",
       "observed_at": "2026-11-29T16:58:58.444442+00:00",
       "sha256": "0c6fe7aebb9b2fc9ad3f1e3910cffda87e5b14692f338f34684813c7af3ad6c2"
+    },
+    {
+      "team": "LV",
+      "url": "https://www.raiders.com/news/las-vegas-raiders-week-12-inactives-vs-cleveland-browns",
+      "observed_at": "2026-11-30T00:10:03.746406+00:00",
+      "path": "tools/nfl/week12_2026/refresh_20261129/sources/gameday-LV-1809.html.gz",
+      "sha256": "6965830c315dea68006bb2e5ea5a53844ccfed4f8fefefc45f1dba10e5d3d3ee"
+    },
+    {
+      "team": "CLE",
+      "url": "https://www.clevelandbrowns.com/news/browns-announce-inactives-for-week-12-vs-the-raiders",
+      "observed_at": "2026-11-30T00:10:04.079100+00:00",
+      "path": "tools/nfl/week12_2026/refresh_20261129/sources/gameday-CLE-1809.html.gz",
+      "sha256": "0e8fb963f2cc911bd1991f86aa83ef008291d1f41863d94cf7dd3e9d1f0c59f3"
     }
   ]
 }

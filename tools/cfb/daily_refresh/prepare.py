@@ -8,6 +8,11 @@ from zoneinfo import ZoneInfo
 R=pathlib.Path(__file__).resolve().parents[3];day=datetime.datetime.now(ZoneInfo('America/Chicago')).date();tag=day.strftime('%Y%m%d');release=json.load(open(R/'cfb_current_release.json'));old=R/release['forecast_path'];oldp=old.parent
 P=R/f'tools/cfb/current_season_{tag}';W=R/f'tools/cfb/week_daily_{tag}'
 if P.exists():raise SystemExit('Dated release already exists; inspect it, never overwrite or silently reissue.')
+# Regression guard (Nov30): an evening AP-context refresh once overwrote its dir without
+# the daily companion files and the flow crashed mid-run. Fail fast before doing any work.
+for ctx in sorted((R/'tools/cfb').glob('ap_context_*_evening')):
+ missing_companions=[n for n in ('fixed_reference_ratings.json','fbs_members.json','performance_top25.py') if not (ctx/n).exists()]
+ if missing_companions:raise SystemExit(f'{ctx.name} missing daily companion files {missing_companions}; restore them from the matching week_daily dir first.')
 P.mkdir();W.mkdir();(W/'sources').mkdir();(W/'boxscores').mkdir();(P/'sources').mkdir();manifest=[]
 def fetch(url,path):
  start=datetime.datetime.now(datetime.timezone.utc).isoformat();raw=urllib.request.urlopen(url,timeout=30).read();path.write_bytes(raw);manifest.append(dict(url=url,requested_at=start,received_at=datetime.datetime.now(datetime.timezone.utc).isoformat(),sha256=hashlib.sha256(raw).hexdigest(),file=str(path.relative_to(R))));return json.loads(raw)

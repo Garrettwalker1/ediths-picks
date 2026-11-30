@@ -33,6 +33,10 @@ class Contracts(unittest.TestCase):
      raw=json.load(gzip.open(P/team['raw_source_path'],'rt'));r=raw[team['report_id']];self.assertEqual(r['footer']['date'],datetime.datetime.fromisoformat(g['date'].replace('Z','+00:00')).astimezone(ZoneInfo('America/Chicago')).date().isoformat());self.assertEqual({alias[norm(t['teamName'])]for t in r['games']},{g['home'],g['away']});t=next(x for x in r['games']if alias[norm(x['teamName'])]==team['team']);self.assertEqual({(x['name'],x['status'])for x in t['rows']if x['status']not in ['Available','Exempt']},{(x['player'],x['status'])for x in team['rows']})
  def test_07_pick_policy_only(self):
   d=json.load(open(R/'tools/cfb/team_pick_policy.json'));self.assertEqual(len(d['eligible_team_ids']),67);self.assertNotIn('source_user_message',d);teams=d['eligible_team_ids'];self.assertTrue(all(x['conference']in d['conferences']for x in teams.values()));self.assertFalse(any(x['team']=='Notre Dame Fighting Irish'for x in teams.values()));self.assertTrue(all(g['home']!='TBD'and g['away']!='TBD'for g in json.load(open(P/'current_forecasts.json'))['games']))
+ def test_09_ap_context_companions(self):
+  # Regression (Nov30): evening AP-context refresh must keep daily companion files.
+  for ctx in sorted((R/'tools/cfb').glob('ap_context_*_evening')):
+   for n in ['fixed_reference_ratings.json','fbs_members.json','performance_top25.py']:self.assertTrue((ctx/n).exists(),f'{ctx.name}/{n}')
  def test_08_live_view_config(self):
   s=(R/'cfb-inline.js').read_text();self.assertIn('cfb_current_release.json',s);self.assertIn('Secondary republication, not primary-verified',s);self.assertIn('No numerical injury/replacement adjustment',s);s=(R/'index.html').read_text();self.assertNotIn('Current AP comparison unavailable',s);self.assertIn('891 completed',s);self.assertIn(release['rankings_path'],s)
 if __name__=='__main__':unittest.main()

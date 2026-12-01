@@ -1,0 +1,1 @@
+Dec1 daily: 891 verified finals, 0 new summaries (no games completed since the Nov30 check), 2137 training rows, 10 future forecasts (championship week, unchanged slate). 20 current rosters nonempty 2026. 0 issued primary reports, 16 secondary pages, 4 official pending; all 20 teams lack current designations and remain unknown, not healthy. No numerical injury effects.

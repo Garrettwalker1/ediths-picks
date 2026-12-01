@@ -1,0 +1,700 @@
+{
+ "version": "NFL-QB-swap-currentseason-v1-REVIEW-DRAFT",
+ "cutoff": "2026-12-01",
+ "spec": {
+  "quality": "same-season prior passing EPA/dropback (dropbacks=attempts+sacks, all passers with epa, incl 0.47% non-QB-position dropbacks) shrunk to same-season league mean before cutoff",
+  "k_dropbacks": 275.7025921693572,
+  "s2": 2.823423192356507,
+  "tau2": 0.010240829330404513,
+  "k_source": "variance components from 2020..2025 within-season data (seasons < 2026)",
+  "beta_pts_per_epa_db": 12.87,
+  "beta_coefficient_ci95": [
+   -6.68,
+   32.04
+  ],
+  "ci_caveat": "Coefficient-only bootstrap interval. Partial uncertainty: excludes uncertainty in starter quality (posterior_sd), embedded-proxy error, role/starter uncertainty and selection/confounding. Not a full predictive interval.",
+  "beta_basis": "all rows 2021..11/30/2026 with date<cutoff, chronological core residuals, bootstrap 2000 draws seed per-index",
+  "prior_dominated_rule": "shrink weight on data <0.5 (prior outweighs data), structural not tuned"
+ },
+ "limits": [
+  "QB passing only",
+  "association not causal",
+  "embedded QB is EPA proxy not core conventional-rate input",
+  "non-QB, CFB null",
+  "recheck roles at deployment"
+ ],
+ "games": [
+  {
+   "game_id": "2026_13_KC_LA",
+   "home": "LA",
+   "away": "KC",
+   "core_raw_margin_home": -0.06153107193685159,
+   "home_side": {
+    "team": "LA",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "away_side": {
+    "team": "KC",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_13_DET_ATL",
+   "home": "ATL",
+   "away": "DET",
+   "core_raw_margin_home": -7.079621022293233,
+   "home_side": {
+    "team": "ATL",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "away_side": {
+    "team": "DET",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_13_JAX_CHI",
+   "home": "CHI",
+   "away": "JAX",
+   "core_raw_margin_home": -0.2600630678442797,
+   "home_side": {
+    "team": "CHI",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "away_side": {
+    "team": "JAX",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_13_CIN_CLE",
+   "home": "CLE",
+   "away": "CIN",
+   "core_raw_margin_home": -6.203200750594133,
+   "home_side": {
+    "team": "CLE",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "away_side": {
+    "team": "CIN",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_13_GB_NO",
+   "home": "NO",
+   "away": "GB",
+   "core_raw_margin_home": -1.8011835331873618,
+   "home_side": {
+    "team": "NO",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "away_side": {
+    "team": "GB",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_13_SF_NYG",
+   "home": "NYG",
+   "away": "SF",
+   "core_raw_margin_home": -6.05028522265272,
+   "home_side": {
+    "team": "NYG",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "away_side": {
+    "team": "SF",
+    "status": "informational_prior_dominated_no_adjustment",
+    "starter": "Mac Jones",
+    "role_status": "conditional_current_roster_not_week13_starter_confirmation",
+    "role_evidence": "Current owning-team roster identity and completed Week12 player production checked. Linked source establishes he started the prior game (vs Seahawks) with Purdy out; it does not establish Week13 starter or availability clearance. Scenario conditional on this player starting; opponent unchanged baseline production is an assumption, not healthy clearance.",
+    "role_urls": [
+     "https://www.nfl.com/news/brock-purdy-ankle-out-49ers-seahawks-mac-jones-start"
+    ],
+    "season_dropbacks": 37,
+    "shrink_weight_on_data": 0.118,
+    "prior_dominated": true,
+    "posterior_sd_epa_per_db": 0.095,
+    "starter_q": 0.0315,
+    "embedded_proxy_q": 0.1725,
+    "embedded_qbs_per_history_game_name_dropbacks": [
+     [
+      "Brock Purdy",
+      42
+     ],
+     [
+      "Mac Jones",
+      36
+     ],
+     [
+      "Brock Purdy",
+      34
+     ],
+     [
+      "Brock Purdy",
+      33
+     ],
+     [
+      "Brock Purdy",
+      32
+     ],
+     [
+      "Brock Purdy",
+      31
+     ],
+     [
+      "Brock Purdy",
+      30
+     ],
+     [
+      "Brock Purdy",
+      27
+     ],
+     [
+      "Brock Purdy",
+      26
+     ],
+     [
+      "Brock Purdy",
+      22
+     ],
+     [
+      "Mac Jones",
+      1
+     ]
+    ],
+    "delta_epa_per_db": -0.1411,
+    "unilateral_team_swing_pts": -1.82,
+    "unilateral_team_swing_pts_raw": -1.8164740486692825,
+    "unilateral_swing_coefficient_only_ci95": [
+     -4.52,
+     0.94
+    ]
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_13_LAC_TB",
+   "home": "TB",
+   "away": "LAC",
+   "core_raw_margin_home": 8.561084047746407,
+   "home_side": {
+    "team": "TB",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "away_side": {
+    "team": "LAC",
+    "status": "informational_prior_dominated_no_adjustment",
+    "starter": "DJ Uiagalelei",
+    "role_status": "conditional_current_roster_not_week13_starter_confirmation",
+    "role_evidence": "Current owning-team roster identity and completed Week12 player production checked. Linked official source gives current Herbert concussion updates but does not name a Week13 starter; it establishes injury context only, not Week13 starter or availability clearance. Scenario conditional on this player starting; opponent unchanged baseline production is an assumption, not healthy clearance.",
+    "role_urls": [
+     "https://www.chargers.com/news/injury-update-justin-herbert-kimani-vidal-omarion-hampton-fantasy-week-13"
+    ],
+    "season_dropbacks": 43,
+    "shrink_weight_on_data": 0.135,
+    "prior_dominated": true,
+    "posterior_sd_epa_per_db": 0.0941,
+    "starter_q": -0.0045,
+    "embedded_proxy_q": -0.0629,
+    "embedded_qbs_per_history_game_name_dropbacks": [
+     [
+      "Justin Herbert",
+      41
+     ],
+     [
+      "Justin Herbert",
+      36
+     ],
+     [
+      "DJ Uiagalelei",
+      36
+     ],
+     [
+      "Justin Herbert",
+      35
+     ],
+     [
+      "Justin Herbert",
+      34
+     ],
+     [
+      "Justin Herbert",
+      31
+     ],
+     [
+      "Justin Herbert",
+      30
+     ],
+     [
+      "Justin Herbert",
+      29
+     ],
+     [
+      "Justin Herbert",
+      27
+     ],
+     [
+      "Justin Herbert",
+      20
+     ],
+     [
+      "DJ Uiagalelei",
+      7
+     ],
+     [
+      "Tre Harris",
+      1
+     ]
+    ],
+    "delta_epa_per_db": 0.0584,
+    "unilateral_team_swing_pts": 0.75,
+    "unilateral_team_swing_pts_raw": 0.7517304175448414,
+    "unilateral_swing_coefficient_only_ci95": [
+     -0.39,
+     1.87
+    ]
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_13_WAS_TEN",
+   "home": "TEN",
+   "away": "WAS",
+   "core_raw_margin_home": -5.099864460348331,
+   "home_side": {
+    "team": "TEN",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "away_side": {
+    "team": "WAS",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_13_PHI_ARI",
+   "home": "ARI",
+   "away": "PHI",
+   "core_raw_margin_home": 0.7470096159365935,
+   "home_side": {
+    "team": "ARI",
+    "status": "informational_prior_dominated_no_adjustment",
+    "starter": "Josh Johnson",
+    "role_status": "conditional_current_roster_not_week13_starter_confirmation",
+    "role_evidence": "Current owning-team roster identity and completed Week12 player production checked. Linked report says Beck (back spasms) misses a second straight game and Johnson starts again; it is a media report, not team-issued Week13 starter or availability clearance. Scenario conditional on this player starting; opponent unchanged baseline production is an assumption, not healthy clearance.",
+    "role_urls": [
+     "https://apnews.com/article/cardinals-carson-beck-injured-b1cb45e4678a0651ad1f7dc8e09398d1"
+    ],
+    "season_dropbacks": 50,
+    "shrink_weight_on_data": 0.154,
+    "prior_dominated": true,
+    "posterior_sd_epa_per_db": 0.0931,
+    "starter_q": -0.0158,
+    "embedded_proxy_q": 0.0047,
+    "embedded_qbs_per_history_game_name_dropbacks": [
+     [
+      "Jacoby Brissett",
+      54
+     ],
+     [
+      "Jacoby Brissett",
+      52
+     ],
+     [
+      "Jacoby Brissett",
+      51
+     ],
+     [
+      "Jacoby Brissett",
+      38
+     ],
+     [
+      "Jacoby Brissett",
+      37
+     ],
+     [
+      "Jacoby Brissett",
+      35
+     ],
+     [
+      "Josh Johnson",
+      34
+     ],
+     [
+      "Gardner Minshew",
+      33
+     ],
+     [
+      "Jacoby Brissett",
+      30
+     ],
+     [
+      "Jacoby Brissett",
+      27
+     ],
+     [
+      "Gardner Minshew",
+      24
+     ],
+     [
+      "Carson Beck",
+      23
+     ],
+     [
+      "Josh Johnson",
+      16
+     ],
+     [
+      "Kedon Slovis",
+      12
+     ],
+     [
+      "Michael Wilson",
+      1
+     ]
+    ],
+    "delta_epa_per_db": -0.0204,
+    "unilateral_team_swing_pts": -0.26,
+    "unilateral_team_swing_pts_raw": -0.2632308133298018,
+    "unilateral_swing_coefficient_only_ci95": [
+     -0.66,
+     0.14
+    ]
+   },
+   "away_side": {
+    "team": "PHI",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_13_MIA_DEN",
+   "home": "DEN",
+   "away": "MIA",
+   "core_raw_margin_home": 7.914314691148684,
+   "home_side": {
+    "team": "DEN",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "away_side": {
+    "team": "MIA",
+    "status": "informational_prior_dominated_no_adjustment",
+    "starter": "Kyle McCord",
+    "role_status": "conditional_current_roster_not_week13_starter_confirmation",
+    "role_evidence": "Current owning-team roster identity and completed Week12 player production checked. Linked official source establishes older role only, not Week13 starter or availability clearance. Scenario conditional on this player starting; opponent unchanged baseline production is an assumption, not healthy clearance.",
+    "role_urls": [
+     "https://www.miamidolphins.com/news/game-recap-dolphins-fall-to-colts-24-22"
+    ],
+    "season_dropbacks": 115,
+    "shrink_weight_on_data": 0.294,
+    "prior_dominated": true,
+    "posterior_sd_epa_per_db": 0.085,
+    "starter_q": -0.0699,
+    "embedded_proxy_q": -0.035,
+    "embedded_qbs_per_history_game_name_dropbacks": [
+     [
+      "Kyle McCord",
+      45
+     ],
+     [
+      "Malik Willis",
+      37
+     ],
+     [
+      "Malik Willis",
+      36
+     ],
+     [
+      "Kyle McCord",
+      35
+     ],
+     [
+      "Malik Willis",
+      32
+     ],
+     [
+      "Malik Willis",
+      30
+     ],
+     [
+      "Malik Willis",
+      28
+     ],
+     [
+      "Malik Willis",
+      27
+     ],
+     [
+      "Malik Willis",
+      23
+     ],
+     [
+      "Malik Willis",
+      19
+     ],
+     [
+      "Malik Washington",
+      1
+     ],
+     [
+      "Bradley Pinion",
+      1
+     ]
+    ],
+    "delta_epa_per_db": -0.0348,
+    "unilateral_team_swing_pts": -0.45,
+    "unilateral_team_swing_pts_raw": -0.44824719505956645,
+    "unilateral_swing_coefficient_only_ci95": [
+     -1.12,
+     0.23
+    ]
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_13_CAR_MIN",
+   "home": "MIN",
+   "away": "CAR",
+   "core_raw_margin_home": 4.49628066108182,
+   "home_side": {
+    "team": "MIN",
+    "status": "conditional_scenario_unilateral",
+    "starter": "Kirk Cousins",
+    "role_status": "conditional_current_roster_not_week13_starter_confirmation",
+    "role_evidence": "Current owning-team roster identity and completed Week12 player production checked. Linked official source establishes older role only, not Week13 starter or availability clearance. Scenario conditional on this player starting; opponent unchanged baseline production is an assumption, not healthy clearance.",
+    "role_urls": [
+     "https://www.vikings.com/news/kirk-cousins-starting-packers-week-10-game-2026"
+    ],
+    "season_dropbacks": 429,
+    "shrink_weight_on_data": 0.609,
+    "prior_dominated": false,
+    "posterior_sd_epa_per_db": 0.0633,
+    "starter_q": 0.0869,
+    "embedded_proxy_q": 0.0254,
+    "embedded_qbs_per_history_game_name_dropbacks": [
+     [
+      "Kyler Murray",
+      41
+     ],
+     [
+      "Kirk Cousins",
+      39
+     ],
+     [
+      "Kirk Cousins",
+      34
+     ],
+     [
+      "Kyler Murray",
+      32
+     ],
+     [
+      "Kirk Cousins",
+      30
+     ],
+     [
+      "Kyler Murray",
+      27
+     ],
+     [
+      "Carson Wentz",
+      26
+     ],
+     [
+      "Carson Wentz",
+      23
+     ],
+     [
+      "Carson Wentz",
+      22
+     ],
+     [
+      "Max Brosmer",
+      8
+     ],
+     [
+      "Kyler Murray",
+      5
+     ],
+     [
+      "Carson Wentz",
+      5
+     ]
+    ],
+    "delta_epa_per_db": 0.0615,
+    "unilateral_team_swing_pts": 0.79,
+    "unilateral_team_swing_pts_raw": 0.7911863852589089,
+    "unilateral_swing_coefficient_only_ci95": [
+     -0.41,
+     1.97
+    ]
+   },
+   "away_side": {
+    "team": "CAR",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_13_BUF_NE",
+   "home": "NE",
+   "away": "BUF",
+   "core_raw_margin_home": -3.599556568012825,
+   "home_side": {
+    "team": "NE",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "away_side": {
+    "team": "BUF",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_13_HOU_PIT",
+   "home": "PIT",
+   "away": "HOU",
+   "core_raw_margin_home": 2.5239308159231335,
+   "home_side": {
+    "team": "PIT",
+    "status": "informational_prior_dominated_no_adjustment",
+    "starter": "Mason Rudolph",
+    "role_status": "conditional_current_roster_not_week13_starter_confirmation",
+    "role_evidence": "Current owning-team roster identity and completed Week12 player production checked. Linked official source discusses Rudolph's opportunity with Rodgers benched; it establishes role context only, not Week13 starter or availability clearance. Scenario conditional on this player starting; opponent unchanged baseline production is an assumption, not healthy clearance.",
+    "role_urls": [
+     "https://www.steelers.com/news/rudolph-ready-to-roll-with-another-opportunity"
+    ],
+    "season_dropbacks": 20,
+    "shrink_weight_on_data": 0.068,
+    "prior_dominated": true,
+    "posterior_sd_epa_per_db": 0.0977,
+    "starter_q": 0.0283,
+    "embedded_proxy_q": -0.0158,
+    "embedded_qbs_per_history_game_name_dropbacks": [
+     [
+      "Aaron Rodgers",
+      54
+     ],
+     [
+      "Aaron Rodgers",
+      49
+     ],
+     [
+      "Aaron Rodgers",
+      45
+     ],
+     [
+      "Aaron Rodgers",
+      43
+     ],
+     [
+      "Aaron Rodgers",
+      42
+     ],
+     [
+      "Aaron Rodgers",
+      36
+     ],
+     [
+      "Aaron Rodgers",
+      33
+     ],
+     [
+      "Aaron Rodgers",
+      32
+     ],
+     [
+      "Aaron Rodgers",
+      26
+     ],
+     [
+      "Mason Rudolph",
+      16
+     ],
+     [
+      "Mason Rudolph",
+      3
+     ],
+     [
+      "Mason Rudolph",
+      1
+     ],
+     [
+      "Cameron Johnston",
+      1
+     ]
+    ],
+    "delta_epa_per_db": 0.0441,
+    "unilateral_team_swing_pts": 0.57,
+    "unilateral_team_swing_pts_raw": 0.5681153682453979,
+    "unilateral_swing_coefficient_only_ci95": [
+     -0.29,
+     1.41
+    ]
+   },
+   "away_side": {
+    "team": "HOU",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_13_DAL_SEA",
+   "home": "SEA",
+   "away": "DAL",
+   "core_raw_margin_home": 5.337112692261503,
+   "home_side": {
+    "team": "SEA",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "away_side": {
+    "team": "DAL",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+# Week13 partial QB passing scenarios, Dec1
+
+Same established experimental method refit to new baseline/strictly earlier rows, not new validation. 1250 chronological residual rows; beta 12.87, coefficient-only 95% [-6.68, 32.04], prior 275.703 dropbacks. MIN Cousins 429 same-season dropbacks (data weight 60.9%) supports an explicit conditional start scenario only, +0.79 pts unilateral team swing, CAR@MIN display 5.5 vs baseline 4.5. Opponent unchanged embedded-production is an assumption, not verified health. SF Jones 37, LAC Uiagalelei 43, ARI Johnson 50, MIA McCord 115 and PIT Rudolph 20 same-season dropbacks are prior-dominated; numerical replacement effects withheld. Current team rosters verified; linked sources do not establish Week13 clearance. No QB rushing, nonQB or CFB correction and no stacking.
+
+Run build_cs.py, deploy_cs.py --cutoff 2026-12-01 --season 2026, apply_scenarios.py, verify_integration.py. Exact label (QB injury flag) preserved. Baseline remains beside scenario. Full-game injury effects null on 14 games.

@@ -1,0 +1,82 @@
+[
+  {
+    "event_id": "401873096",
+    "url": "https://api.open-meteo.com/v1/forecast?latitude=33.96168&longitude=-118.35313&hourly=temperature_2m%2Cprecipitation_probability%2Cprecipitation%2Cwind_speed_10m%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=UTC",
+    "file": "401873096_forecast.json",
+    "received_at": "2026-12-01T15:08:59.993842+00:00",
+    "sha256": "f35fbcea4ea7e44579c093a7ca111a3ebc4e5f510eb8f37672af67b9397bd88f",
+    "route": "direct open-meteo read"
+  },
+  {
+    "event_id": "401873100",
+    "url": "https://api.open-meteo.com/v1/forecast?latitude=41.85003&longitude=-87.65005&hourly=temperature_2m%2Cprecipitation_probability%2Cprecipitation%2Cwind_speed_10m%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=UTC",
+    "file": "401873100_forecast.json",
+    "received_at": "2026-12-01T15:08:59.993842+00:00",
+    "sha256": "a141a1834caaf37a644d40d8000345bbebd33e832fccecbeda9f892cb55ff265",
+    "route": "direct open-meteo read"
+  },
+  {
+    "event_id": "401873097",
+    "url": "https://api.open-meteo.com/v1/forecast?latitude=41.4995&longitude=-81.69541&hourly=temperature_2m%2Cprecipitation_probability%2Cprecipitation%2Cwind_speed_10m%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=UTC",
+    "file": "401873097_forecast.json",
+    "received_at": "2026-12-01T15:08:59.993842+00:00",
+    "sha256": "fc6361fa90e91e08553736c765992cb3211699dc313c0df83de1d32d9baeabfe",
+    "route": "direct open-meteo read"
+  },
+  {
+    "event_id": "401873102",
+    "url": "https://api.open-meteo.com/v1/forecast?latitude=36.16589&longitude=-86.78444&hourly=temperature_2m%2Cprecipitation_probability%2Cprecipitation%2Cwind_speed_10m%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=UTC",
+    "file": "401873102_forecast.json",
+    "received_at": "2026-12-01T15:08:59.993842+00:00",
+    "sha256": "dc2096ca559cacef8dc6a432363efbc865dcf3e7157ab6db7582c7203af2a5be",
+    "route": "direct open-meteo read"
+  },
+  {
+    "event_id": "401873095",
+    "url": "https://api.open-meteo.com/v1/forecast?latitude=40.83399&longitude=-74.09709&hourly=temperature_2m%2Cprecipitation_probability%2Cprecipitation%2Cwind_speed_10m%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=UTC",
+    "file": "401873095_forecast.json",
+    "received_at": "2026-12-01T15:08:59.993842+00:00",
+    "sha256": "91be6104e1d18f5cf9bd7bd4ccb5afa99f4eb599dc7018ba9e7086ad65e49d6a",
+    "route": "direct open-meteo read"
+  },
+  {
+    "event_id": "401873101",
+    "url": "https://api.open-meteo.com/v1/forecast?latitude=27.94752&longitude=-82.45843&hourly=temperature_2m%2Cprecipitation_probability%2Cprecipitation%2Cwind_speed_10m%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=UTC",
+    "file": "401873101_forecast.json",
+    "received_at": "2026-12-01T15:08:59.993842+00:00",
+    "sha256": "65584619e938fc2f946b84e545107d0153a678527ac960822f42bb8a0bf2121e",
+    "route": "direct open-meteo read"
+  },
+  {
+    "event_id": "401873103",
+    "url": "https://api.open-meteo.com/v1/forecast?latitude=39.73915&longitude=-104.9847&hourly=temperature_2m%2Cprecipitation_probability%2Cprecipitation%2Cwind_speed_10m%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=UTC",
+    "file": "401873103_forecast.json",
+    "received_at": "2026-12-01T15:08:59.993842+00:00",
+    "sha256": "22b52347c5c3ef2c55fc76a592a0c4884de37ea895aab8ee5e416e150c1add7d",
+    "route": "direct open-meteo read"
+  },
+  {
+    "event_id": "401873105",
+    "url": "https://api.open-meteo.com/v1/forecast?latitude=42.06538&longitude=-71.24783&hourly=temperature_2m%2Cprecipitation_probability%2Cprecipitation%2Cwind_speed_10m%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=UTC",
+    "file": "401873105_forecast.json",
+    "received_at": "2026-12-01T15:08:59.993842+00:00",
+    "sha256": "5da88c49d18d01d056d6b6a389949887542c190ae3e8b08a61283f4a4acfc006",
+    "route": "direct open-meteo read"
+  },
+  {
+    "event_id": "401873107",
+    "url": "https://api.open-meteo.com/v1/forecast?latitude=40.44062&longitude=-79.99589&hourly=temperature_2m%2Cprecipitation_probability%2Cprecipitation%2Cwind_speed_10m%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=UTC",
+    "file": "401873107_forecast.json",
+    "received_at": "2026-12-01T15:08:59.993842+00:00",
+    "sha256": "4d09d4b64dc442bb4ee54b463e10b5c9a2c3980aa17e782cefc5ee1c7f215847",
+    "route": "direct open-meteo read"
+  },
+  {
+    "event_id": "401873108",
+    "url": "https://api.open-meteo.com/v1/forecast?latitude=47.60621&longitude=-122.33207&hourly=temperature_2m%2Cprecipitation_probability%2Cprecipitation%2Cwind_speed_10m%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=UTC&forecast_days=16",
+    "file": "401873108_forecast.json",
+    "received_at": "2026-12-01T15:09:34.941227+00:00",
+    "sha256": "75108bde9dcd5696753e16f4002135ff21442589d800ca66ab7b3ab1895fb807",
+    "route": "direct open-meteo read"
+  }
+]

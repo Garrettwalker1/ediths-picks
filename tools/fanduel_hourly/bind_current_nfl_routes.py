@@ -7,10 +7,10 @@ import datetime,json,pathlib
 from update import match
 D=lambda s:datetime.datetime.fromisoformat(s.replace('Z','+00:00'))
 def bind(repo,metadata):
- r=pathlib.Path(repo);j=json.loads((r/'tools/nfl/current_season_20261124/sources/week12.json').read_text());games=[]
+ r=pathlib.Path(repo);j=json.loads((r/'tools/nfl/current_season_20261201/sources/week13.json').read_text());games=[]
  for e in j['events']:
   c=e['competitions'][0]['competitors'];a=next(x for x in c if x['homeAway']=='away');h=next(x for x in c if x['homeAway']=='home');games.append(dict(away=a['team']['displayName'],home=h['team']['displayName'],event_id=e['id'],kickoff=e['date']))
- active=json.loads((r/'tools/nfl/current_season_20261124/current_forecasts.json').read_text())['games'];assert {str(g['event_id'])for g in active}=={str(g['event_id'])for g in games}
+ active=json.loads((r/'tools/nfl/current_season_20261201/current_forecasts.json').read_text())['games'];assert {str(g['event_id'])for g in active}=={str(g['event_id'])for g in games}
  accepted=[];rejected=[]
  for q in metadata['items']:
   found=[g for g in games if match(q['away'],g['away'])and match(q['home'],g['home'])]

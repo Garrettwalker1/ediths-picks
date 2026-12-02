@@ -1,0 +1,155 @@
+[
+  {
+    "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261202&groups=80&limit=400",
+    "requested_at": "2026-12-02T13:14:45.906022+00:00",
+    "received_at": "2026-12-02T13:14:46.012524+00:00",
+    "sha256": "8b12babd213d7e8120be2545d206c9dfb38bf4b1fca6a3ba3eff5b491d8a2680",
+    "file": "tools/cfb/week_daily_20261202/sources/date-probe.json",
+    "storage_path": "tools/cfb/week_daily_20261202/sources/date-probe.json.gz",
+    "stored_sha256": "7ffb6d0f8f9d0a6486f874ba05898aebb7406327a2e664acd1a3e3fe95338855"
+  },
+  {
+    "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?year=2026&seasontype=2&week=1&groups=80&limit=400",
+    "requested_at": "2026-12-02T13:14:46.012669+00:00",
+    "received_at": "2026-12-02T13:14:46.168352+00:00",
+    "sha256": "e7d15e9f48ead94c1b3ca26c05d827434819ed85e997785ce942fe444badaa7f",
+    "file": "tools/cfb/week_daily_20261202/sources/week1.json",
+    "storage_path": "tools/cfb/week_daily_20261202/sources/week1.json.gz",
+    "stored_sha256": "8dc88d4cfa8e9410079ad8622caa1577ab3b2bea99c32e97db173755a9203e0e"
+  },
+  {
+    "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?year=2026&seasontype=2&week=2&groups=80&limit=400",
+    "requested_at": "2026-12-02T13:14:46.214591+00:00",
+    "received_at": "2026-12-02T13:14:46.339015+00:00",
+    "sha256": "7245a213b82d03e2b326374ced420a5d668139a0418abfe569cf8d898c0b63fc",
+    "file": "tools/cfb/week_daily_20261202/sources/week2.json",
+    "storage_path": "tools/cfb/week_daily_20261202/sources/week2.json.gz",
+    "stored_sha256": "9306b1291dddd5608782db8eafe9a2d3805af044f0ec559a5b3cf32e568fb11c"
+  },
+  {
+    "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?year=2026&seasontype=2&week=3&groups=80&limit=400",
+    "requested_at": "2026-12-02T13:14:46.375285+00:00",
+    "received_at": "2026-12-02T13:14:46.537279+00:00",
+    "sha256": "f5903308212af4c879699e22c413bbc60c6762419bed8122ec52c9d06cb4854f",
+    "file": "tools/cfb/week_daily_20261202/sources/week3.json",
+    "storage_path": "tools/cfb/week_daily_20261202/sources/week3.json.gz",
+    "stored_sha256": "a4a850524672cb83dd46e896d6b4ca7f03535e31fa11341430ca532b6a7fb354"
+  },
+  {
+    "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?year=2026&seasontype=2&week=4&groups=80&limit=400",
+    "requested_at": "2026-12-02T13:14:46.548615+00:00",
+    "received_at": "2026-12-02T13:14:46.679972+00:00",
+    "sha256": "45054b24a7e9b4d01938ae5cdc639a3a0bc7cad2a0a78b49d057b2281bd4a977",
+    "file": "tools/cfb/week_daily_20261202/sources/week4.json",
+    "storage_path": "tools/cfb/week_daily_20261202/sources/week4.json.gz",
+    "stored_sha256": "421e2a618a277a455725f25a1acf9099653b537496948be7541e0c225fa813c9"
+  },
+  {
+    "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?year=2026&seasontype=2&week=5&groups=80&limit=400",
+    "requested_at": "2026-12-02T13:14:46.701253+00:00",
+    "received_at": "2026-12-02T13:14:46.827890+00:00",
+    "sha256": "2f30a75cdfa302bbc4d83a16ea4231ccf5d164a6f4851486c8d278ba65fb8515",
+    "file": "tools/cfb/week_daily_20261202/sources/week5.json",
+    "storage_path": "tools/cfb/week_daily_20261202/sources/week5.json.gz",
+    "stored_sha256": "44f1558f18ab6686b6ae6e97d830b8ed592a67db6a5ac56215f6fd6baf98f624"
+  },
+  {
+    "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?year=2026&seasontype=2&week=6&groups=80&limit=400",
+    "requested_at": "2026-12-02T13:14:46.852359+00:00",
+    "received_at": "2026-12-02T13:14:46.971293+00:00",
+    "sha256": "207c9f89344e5aca20140a5fba183339812b853b831741b8f6c589e5f17ff0da",
+    "file": "tools/cfb/week_daily_20261202/sources/week6.json",
+    "storage_path": "tools/cfb/week_daily_20261202/sources/week6.json.gz",
+    "stored_sha256": "131385e6302a9c3c4d1377fef3f8d7229d7537ad47bc3681d5496187b87b12a5"
+  },
+  {
+    "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?year=2026&seasontype=2&week=7&groups=80&limit=400",
+    "requested_at": "2026-12-02T13:14:46.980959+00:00",
+    "received_at": "2026-12-02T13:14:47.105513+00:00",
+    "sha256": "6ca6e7602bff74804fceed2e8401d439b16d20e0b20ec43850e722850feac924",
+    "file": "tools/cfb/week_daily_20261202/sources/week7.json",
+    "storage_path": "tools/cfb/week_daily_20261202/sources/week7.json.gz",
+    "stored_sha256": "967b33430dbe287186b1283e3f9356463df2342881b2a02b5c6c6def76d19d80"
+  },
+  {
+    "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?year=2026&seasontype=2&week=8&groups=80&limit=400",
+    "requested_at": "2026-12-02T13:14:47.125671+00:00",
+    "received_at": "2026-12-02T13:14:47.298119+00:00",
+    "sha256": "9c04b48ea869869d26211b12ccb37b116b85052243e91470a9d8e8ae90b7cf2e",
+    "file": "tools/cfb/week_daily_20261202/sources/week8.json",
+    "storage_path": "tools/cfb/week_daily_20261202/sources/week8.json.gz",
+    "stored_sha256": "04a1611519ca8840b5bac814b2bc8e4f01d8b368fe55cee3389d2b23cda3c864"
+  },
+  {
+    "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?year=2026&seasontype=2&week=9&groups=80&limit=400",
+    "requested_at": "2026-12-02T13:14:47.306563+00:00",
+    "received_at": "2026-12-02T13:14:47.438480+00:00",
+    "sha256": "fb81a5d7127531777df9afee1de676f98abc5217b88f5ad554d0d344c541fe2f",
+    "file": "tools/cfb/week_daily_20261202/sources/week9.json",
+    "storage_path": "tools/cfb/week_daily_20261202/sources/week9.json.gz",
+    "stored_sha256": "783ae11bfb04cecbfa66de120a23a4a64e4e6c4a7030a026bead06a274fbe453"
+  },
+  {
+    "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?year=2026&seasontype=2&week=10&groups=80&limit=400",
+    "requested_at": "2026-12-02T13:14:47.447260+00:00",
+    "received_at": "2026-12-02T13:14:47.599132+00:00",
+    "sha256": "99f5e16163435beea0f5fa7e04040bb8e24637d462ff5c219ef35d689b90eee6",
+    "file": "tools/cfb/week_daily_20261202/sources/week10.json",
+    "storage_path": "tools/cfb/week_daily_20261202/sources/week10.json.gz",
+    "stored_sha256": "c5bee60f97f5a936f6c8b949d54400aecea25a1b2ef58c82cf4314fa39330e42"
+  },
+  {
+    "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?year=2026&seasontype=2&week=11&groups=80&limit=400",
+    "requested_at": "2026-12-02T13:14:47.609562+00:00",
+    "received_at": "2026-12-02T13:14:47.728912+00:00",
+    "sha256": "8c19b678387728372fa6d0f5de3d099c0b0efd6836ffb961b07918a4bc10c745",
+    "file": "tools/cfb/week_daily_20261202/sources/week11.json",
+    "storage_path": "tools/cfb/week_daily_20261202/sources/week11.json.gz",
+    "stored_sha256": "d424acd1f701d8c4498174e6ec88f80d59d0f80ea36e323248fe00718fd7ecce"
+  },
+  {
+    "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?year=2026&seasontype=2&week=12&groups=80&limit=400",
+    "requested_at": "2026-12-02T13:14:47.740412+00:00",
+    "received_at": "2026-12-02T13:14:47.874674+00:00",
+    "sha256": "c7a3f6006a9bd737804e5ded3feb5fc3706aa7cb2250858ceb1fd25474a4a855",
+    "file": "tools/cfb/week_daily_20261202/sources/week12.json",
+    "storage_path": "tools/cfb/week_daily_20261202/sources/week12.json.gz",
+    "stored_sha256": "92ebc92194e3b1e0ae4df31be32925074927bd63eccc24585fbf149af5f360dd"
+  },
+  {
+    "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?year=2026&seasontype=2&week=13&groups=80&limit=400",
+    "requested_at": "2026-12-02T13:14:47.886174+00:00",
+    "received_at": "2026-12-02T13:14:48.011360+00:00",
+    "sha256": "6728b9caca504e11ac922139eb4e9e43401379815e9fd2abc377e61efe566dc9",
+    "file": "tools/cfb/week_daily_20261202/sources/week13.json",
+    "storage_path": "tools/cfb/week_daily_20261202/sources/week13.json.gz",
+    "stored_sha256": "1a9af9c3d0aa2a24f0fdf1b0ec316b8fe21385c94f07a93602346dd7fc319cf6"
+  },
+  {
+    "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?year=2026&seasontype=2&week=14&groups=80&limit=400",
+    "requested_at": "2026-12-02T13:14:48.053278+00:00",
+    "received_at": "2026-12-02T13:14:48.174930+00:00",
+    "sha256": "80f9d76a95fe4c15ff9517be562d4a697e328fd3cfa8388717057c0da1dc0b27",
+    "file": "tools/cfb/week_daily_20261202/sources/week14.json",
+    "storage_path": "tools/cfb/week_daily_20261202/sources/week14.json.gz",
+    "stored_sha256": "071360f393c9bd0b99d53051771af9f4b6d80a56bf626d06ec34915f04e29329"
+  },
+  {
+    "url": "https://site.api.espn.com/apis/v2/sports/football/college-football/standings?season=2026&type=0&level=3",
+    "requested_at": "2026-12-02T13:14:48.184174+00:00",
+    "received_at": "2026-12-02T13:14:48.426587+00:00",
+    "sha256": "3553e2ba4e738ee3bdb3336f2d495125572e071ee22c5a3dee6226843316946e",
+    "file": "tools/cfb/week_daily_20261202/sources/standings.json",
+    "storage_path": "tools/cfb/week_daily_20261202/sources/standings.json.gz",
+    "stored_sha256": "17d74d3f8478df06e45c1665bff6b66b6b49e3a282d3b3bde589145fbdf9fd62"
+  },
+  {
+    "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings?season=2026&seasontype=2&week=14",
+    "requested_at": "2026-12-02T13:14:48.468392+00:00",
+    "received_at": "2026-12-02T13:14:50.026157+00:00",
+    "sha256": "df1da150f189aa04fd313509fca26ddac0b1a12b0b4f1fbd8b4b9788d6744860",
+    "file": "tools/cfb/week_daily_20261202/sources/ap_rankings.json",
+    "storage_path": "tools/cfb/week_daily_20261202/sources/ap_rankings.json.gz",
+    "stored_sha256": "8cb9433cf907aaf5f1d1f5fb8b1312022d1b79c0dbcf64c83d41121edb6b8afc"
+  }
+]

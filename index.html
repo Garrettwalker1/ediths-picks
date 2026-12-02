@@ -3367,7 +3367,7 @@ const fmt=v=>(v>=0?'+':'')+v.toFixed(1);
 const leader=rows[0];
 document.getElementById('powerLeader').textContent=leader.team;
 document.getElementById('powerLeaderRating').textContent=fmt(noAp?leader.ap_model_rating:leader.rating);
-document.getElementById('powerLeaderLabel').textContent=noAp?'No. 1 · Archived Oct 26 AP fit':'No. 1 · Season resume, Dec 1';
+document.getElementById('powerLeaderLabel').textContent=noAp?'No. 1 · Archived Oct 26 AP fit':'No. 1 · Season resume, Dec 2';
 document.getElementById('powerLeaderMeta').textContent=leader.record+' record · AP '+(cfbPower.ap_available===false?'unavailable':(leader.ap_rank??'NR'));
 document.getElementById('cfbPowerBody').innerHTML=rows.map(r=>{
 const rank=noAp?r.ap_model_rank:r.rank,v=noAp?r.ap_model_rating:r.rating,delta=r.ap_rank===null?null:r.ap_rank-rank;

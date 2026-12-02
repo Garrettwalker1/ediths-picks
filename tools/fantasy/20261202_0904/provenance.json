@@ -1,0 +1,84 @@
+{
+  "snapshot": "week13-wednesday-0904",
+  "generated_at": "2026-12-02T09:04:00-06:00",
+  "timezone": "America/Chicago",
+  "week_confirmation": {
+    "source": "https://api.sleeper.app/v1/state/nfl",
+    "retrieved_at": "2026-12-02T09:02:20-06:00",
+    "week": 13,
+    "season": "2026",
+    "display_week": 13,
+    "note": "ESPN matchupPeriodId also reads 13 on all four leagues."
+  },
+  "retrievals": [
+    {
+      "source": "sleeper_public_api",
+      "urls": [
+        "https://api.sleeper.app/v1/league/{id}/rosters",
+        "https://api.sleeper.app/v1/league/{id}/matchups/13",
+        "https://api.sleeper.app/v1/league/{id}",
+        "https://api.sleeper.app/v1/players/nfl"
+      ],
+      "league_ids": [
+        "1387915755609157632",
+        "1395822791856525312",
+        "1389357500502917120",
+        "1386111628138782720"
+      ],
+      "retrieved_at": "2026-12-02T09:02:20-06:00",
+      "note": "Sleeper starter slots derived by zipping starters array order with non-BN roster_positions order."
+    },
+    {
+      "source": "espn_lm_api_reads_via_signed_in_cloud_browser",
+      "url_template": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/segments/0/leagues/{id}?view=mRoster&view=mTeam&view=mSettings&view=mScoreboard",
+      "league_ids": [
+        184489982,
+        1242450525,
+        416480692,
+        14911042
+      ],
+      "retrieved_at": "2026-12-02T09:03:27-06:00"
+    }
+  ],
+  "limitations": [
+    "Provider injury tags (Sleeper players endpoint, ESPN injuryStatus) lag official reporting; week-13 practice/injury reports are not yet published at snapshot time (Wednesday 9:04 AM CT), so current tags are week-12 carryovers.",
+    "Sleeper public API exposes no live waiver/lock state.",
+    "ESPN unauthenticated API is not reachable from this network (AUTH_LEAGUE_NOT_VISIBLE); ESPN reads go through the signed-in browser session.",
+    "ESPN extract carries roster/settings views only; matchup scores not included.",
+    "Timestamps are UTC-6 (CST) conversions of tool-called-at evidence."
+  ],
+  "known_official_corrections": [
+    {
+      "player": "Bhayshul Tuten",
+      "team": "JAX",
+      "provider_tag": "QUESTIONABLE (ESPN)",
+      "official": "Was OUT week 12 (foot/ankle), official Jaguars list. Week-13 status pending this week's practice reports. WATCH ITEM: he is currently in O'Brien's week-13 starting lineup.",
+      "official_source": "https://www.jaguars.com/news/in-and-out-2026-week-12-hainsey-active-washington-and-tuten-inactive-for-titans-vs-jaguars"
+    },
+    {
+      "player": "Caleb Williams",
+      "team": "CHI",
+      "provider_tag": "QUESTIONABLE (ESPN)",
+      "official": "Week-12 carryover tag; played Thursday Nov 26 (final). Week-13 report pending."
+    },
+    {
+      "player": "Christian Watson",
+      "team": "GB",
+      "provider_tag": "QUESTIONABLE (ESPN+Sleeper)",
+      "official": "Week-12 carryover tag; played Wednesday Nov 25 (final). Week-13 report pending."
+    },
+    {
+      "player": "Saquon Barkley",
+      "team": "PHI",
+      "provider_tag": "Questionable (Sleeper)",
+      "official": "Week-12 carryover tag; played Thursday Nov 26 (final). Week-13 report pending."
+    },
+    {
+      "player": "Joe Burrow",
+      "team": "CIN",
+      "provider_tag": "Questionable (Sleeper)",
+      "official": "Week-12 carryover tag; played Sunday Nov 29 (final). Week-13 report pending."
+    }
+  ],
+  "week12_official_verification_recap": "All four week-12 windows (noon, afternoon, SNF, MNF) were verified at owning-team sources; zero Garrett-scope players were inactive. URLs in prior snapshots."
+}

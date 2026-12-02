@@ -1,78 +1,68 @@
 {
-  "updated_at": "2026-11-29T18:31:00-06:00",
-  "refresh_note": "Eight-league Week12 own-roster snapshot Nov29 6:31PM CT. Sleeper6:29:53PM; ESPN6:30:14PM. Sunday owning-team inactive checks complete, MondayCAR-TB still pending. Burrow Questionable tag is stale after noon game; raw provider tags retained with corrections. ESPN live scores unavailable, not zero. No lineup writes. Historical starter sameness checked only for Horndogs/Not a Dell18:08vs18:30, not asserted for other six. Shared-player feed retains its own timestamp.",
+  "updated_at": "2026-12-02T09:04:00-06:00",
+  "refresh_note": "Eight-league Week13 own-roster snapshot Dec2 9:04AM CT. Sleeper 9:02:20AM; ESPN 9:03:27AM via signed-in browser. Week-13 practice/injury reports not yet published; provider tags are week-12 carryovers on players who already completed week-12 games. Bhayshul Tuten (JAX) carries an ESPN QUESTIONABLE tag while listed in a week-13 starting lineup after being officially OUT week 12; status unverified until week-13 reports, Sunday sweep will verify. Week-13 bye status not yet verified. ESPN matchup scores unavailable. No lineup writes. Shared-player feed retains its own timestamp.",
   "providers": [
     {
       "name": "Sleeper",
       "status": "rosters_matchups_provider_tags",
-      "observed_at": "2026-11-29T18:29:53-06:00"
+      "observed_at": "2026-12-02T09:02:20-06:00"
     },
     {
       "name": "ESPN",
       "status": "rosters_and_provider_tags_only",
-      "observed_at": "2026-11-29T18:30:14-06:00"
+      "observed_at": "2026-12-02T09:03:27-06:00"
     }
   ],
   "injury_check": {
-    "status": "partial",
-    "checked_at": "2026-11-29T18:08:00-06:00",
-    "source": "Owning-team official inactive lists plus advisory provider tags",
-    "coverage": "Sunday starters checked. Jeanty/Fannin/Judkins not inactive; no workload guarantee. Monday CAR-TB pending. Bowers/Boston inactive, no numerical uplift. ESPN matchup scores unavailable.",
+    "status": "carryover_tags_only",
+    "checked_at": "2026-12-02T09:04:00-06:00",
+    "source": "Advisory provider roster tags; week-13 practice/injury reports not yet published",
+    "source_url": "https://www.jaguars.com/news/in-and-out-2026-week-12-hainsey-active-washington-and-tuten-inactive-for-titans-vs-jaguars",
     "source_urls": [
-      "https://www.raiders.com/news/las-vegas-raiders-week-12-inactives-vs-cleveland-browns",
-      "https://www.clevelandbrowns.com/news/browns-announce-inactives-for-week-12-vs-the-raiders"
-    ]
+      "https://www.jaguars.com/news/in-and-out-2026-week-12-hainsey-active-washington-and-tuten-inactive-for-titans-vs-jaguars"
+    ],
+    "coverage": "Week-12 carryover tags on players who already played week-12 games. WATCH: Bhayshul Tuten (JAX) QUESTIONABLE tag in a week-13 starting lineup after official OUT week 12; unverified until week-13 practice reports. Owning-team official checks resume for week-13 game windows."
   },
   "bye_verification": {
-    "verified_at": "2026-11-25T15:02:27+00:00",
-    "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=12&year=2026&limit=40",
-    "event_count": 16,
-    "unique_teams": 32,
-    "absent_teams": [],
-    "note": "Week opens Wednesday Nov 25 7:00 PM CT (GB@LAR); Thanksgiving tripleheader Nov 26; Black Friday game Nov 27 2:00 PM CT; MNF Nov 30 7:15 PM CT. All local times computed from source event times."
+    "verified_at": null,
+    "note": "Week-13 bye status not yet verified at Wednesday 9:04AM CT snapshot; week-12 verification (Nov25) showed all 32 teams in action. Week-13 check pending before kickoff.",
+    "prior_week": {
+      "verified_at": "2026-11-25T15:02:27+00:00",
+      "week": 12,
+      "absent_teams": []
+    }
   },
   "known_official_corrections": [
     {
       "player": "Bhayshul Tuten",
       "team": "JAX",
-      "provider_tag": "OUT (ESPN)",
-      "official": "Inactive, official Jaguars list; benched in Not a Dell (Gordon starting) since before noon lock.",
+      "provider_tag": "QUESTIONABLE (ESPN)",
+      "official": "Was OUT week 12 (foot/ankle), official Jaguars list. Week-13 status pending this week's practice reports. WATCH ITEM: he is currently in O'Brien's week-13 starting lineup.",
       "official_source": "https://www.jaguars.com/news/in-and-out-2026-week-12-hainsey-active-washington-and-tuten-inactive-for-titans-vs-jaguars"
     },
     {
       "player": "Caleb Williams",
       "team": "CHI",
       "provider_tag": "QUESTIONABLE (ESPN)",
-      "official": "Stale tag - CHI played Thursday (final).",
-      "official_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=12"
+      "official": "Week-12 carryover tag; played Thursday Nov 26 (final). Week-13 report pending."
     },
     {
       "player": "Christian Watson",
       "team": "GB",
-      "provider_tag": "QUESTIONABLE (ESPN) / Out (Sleeper)",
-      "official": "Stale tag - GB played Wednesday (final).",
-      "official_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=12"
+      "provider_tag": "QUESTIONABLE (ESPN+Sleeper)",
+      "official": "Week-12 carryover tag; played Wednesday Nov 25 (final). Week-13 report pending."
     },
     {
       "player": "Saquon Barkley",
       "team": "PHI",
       "provider_tag": "Questionable (Sleeper)",
-      "official": "Stale tag - PHI played Thursday (final).",
-      "official_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=12"
+      "official": "Week-12 carryover tag; played Thursday Nov 26 (final). Week-13 report pending."
     },
     {
       "player": "Joe Burrow",
       "team": "CIN",
       "provider_tag": "Questionable (Sleeper)",
-      "official": "Stale tag - CIN played noon CT today; Burrow active and started.",
-      "official_source": "https://www.bengals.com/news/bengals-saints-inactives-week-12-2026"
-    },
-    {
-      "player": "Tee Higgins",
-      "team": "CIN",
-      "provider_tag": "not rostered in any of the 8 leagues",
-      "official": "Inactive (surprise), official Bengals list.",
-      "official_source": "https://www.bengals.com/news/bengals-saints-inactives-week-12-2026"
+      "official": "Week-12 carryover tag; played Sunday Nov 29 (final). Week-13 report pending."
     }
   ],
   "leagues": [
@@ -87,8 +77,8 @@
       },
       "status": "roster snapshot",
       "season": "2026",
-      "week": 12,
-      "observed_at": "2026-11-29T18:29:53-06:00",
+      "week": 13,
+      "observed_at": "2026-12-02T09:02:20-06:00",
       "source": "Sleeper",
       "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
       "players": [
@@ -103,13 +93,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "6813",
@@ -122,13 +112,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "13337",
@@ -141,13 +131,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "10229",
@@ -160,13 +150,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "12526",
@@ -179,13 +169,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "12506",
@@ -198,13 +188,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "13281",
@@ -217,13 +207,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "13345",
@@ -236,13 +226,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "11533",
@@ -255,13 +245,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "SEA",
@@ -274,13 +264,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "10213",
@@ -293,13 +283,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "11576",
@@ -312,13 +302,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "11625",
@@ -330,13 +320,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false,
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null,
           "provider_team_id": null
         },
         {
@@ -350,13 +340,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": "IR",
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "8210",
@@ -369,13 +359,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "8408",
@@ -388,28 +378,28 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         }
       ],
-      "roster_note": "Current source snapshot; no lineup writes by this publication. Provider tags advisory. Sunday owning-team inactive checks complete; Monday CAR-TB check pending.",
+      "roster_note": "Current source snapshot; no lineup writes by this publication. Provider tags are advisory week-12 carryovers; week-13 practice/injury reports not yet published at snapshot time.",
       "matchup": {
-        "week": 12,
-        "opponent_roster_id": 3,
-        "opponent": "Opponent roster #3 (name unavailable)",
-        "score": 99.5,
-        "opponent_score": 103.84,
+        "week": 13,
+        "opponent_roster_id": 8,
+        "opponent": "Opponent roster #8 (name unavailable)",
+        "score": null,
+        "opponent_score": null,
         "projected": null,
         "opponent_projected": null,
-        "state": "live",
+        "state": "upcoming",
         "source": "Sleeper",
-        "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/matchups/12",
-        "observed_at": "2026-11-29T18:29:53-06:00",
+        "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/matchups/13",
+        "observed_at": "2026-12-02T09:02:20-06:00",
         "provider_updated_at": null
       }
     },
@@ -424,8 +414,8 @@
       },
       "status": "roster snapshot",
       "season": "2026",
-      "week": 12,
-      "observed_at": "2026-11-29T18:29:53-06:00",
+      "week": 13,
+      "observed_at": "2026-12-02T09:02:20-06:00",
       "source": "Sleeper",
       "source_url": "https://api.sleeper.app/v1/league/1395822791856525312/rosters",
       "players": [
@@ -440,13 +430,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1395822791856525312/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "11576",
@@ -459,13 +449,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1395822791856525312/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "7021",
@@ -478,13 +468,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1395822791856525312/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "12526",
@@ -497,13 +487,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1395822791856525312/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "12514",
@@ -516,13 +506,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1395822791856525312/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "10859",
@@ -535,13 +525,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1395822791856525312/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4866",
@@ -554,13 +544,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1395822791856525312/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": "Questionable",
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false,
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null,
           "official_status": "Stale tag - PHI played Thursday (final).",
           "official_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=12",
           "injury_detail": "Stale tag - PHI played Thursday (final)."
@@ -576,13 +566,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1395822791856525312/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "11533",
@@ -595,13 +585,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1395822791856525312/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "CIN",
@@ -614,13 +604,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1395822791856525312/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "11624",
@@ -633,13 +623,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1395822791856525312/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "13286",
@@ -652,13 +642,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1395822791856525312/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "5022",
@@ -671,13 +661,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1395822791856525312/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "5947",
@@ -690,13 +680,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1395822791856525312/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "SEA",
@@ -709,28 +699,28 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1395822791856525312/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         }
       ],
-      "roster_note": "Current source snapshot; no lineup writes by this publication. Provider tags advisory. Sunday owning-team inactive checks complete; Monday CAR-TB check pending.",
+      "roster_note": "Current source snapshot; no lineup writes by this publication. Provider tags are advisory week-12 carryovers; week-13 practice/injury reports not yet published at snapshot time.",
       "matchup": {
-        "week": 12,
-        "opponent_roster_id": 10,
-        "opponent": "Opponent roster #10 (name unavailable)",
-        "score": 88.04,
-        "opponent_score": 108.0,
+        "week": 13,
+        "opponent_roster_id": 4,
+        "opponent": "Opponent roster #4 (name unavailable)",
+        "score": null,
+        "opponent_score": null,
         "projected": null,
         "opponent_projected": null,
-        "state": "live",
+        "state": "upcoming",
         "source": "Sleeper",
-        "source_url": "https://api.sleeper.app/v1/league/1395822791856525312/matchups/12",
-        "observed_at": "2026-11-29T18:29:53-06:00",
+        "source_url": "https://api.sleeper.app/v1/league/1395822791856525312/matchups/13",
+        "observed_at": "2026-12-02T09:02:20-06:00",
         "provider_updated_at": null
       }
     },
@@ -745,8 +735,8 @@
       },
       "status": "roster snapshot",
       "season": "2026",
-      "week": 12,
-      "observed_at": "2026-11-29T18:29:53-06:00",
+      "week": 13,
+      "observed_at": "2026-12-02T09:02:20-06:00",
       "source": "Sleeper",
       "source_url": "https://api.sleeper.app/v1/league/1389357500502917120/rosters",
       "players": [
@@ -761,13 +751,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1389357500502917120/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4034",
@@ -780,13 +770,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1389357500502917120/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "13337",
@@ -799,13 +789,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1389357500502917120/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "10229",
@@ -818,13 +808,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1389357500502917120/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "8167",
@@ -837,13 +827,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1389357500502917120/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false,
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null,
           "official_status": "Stale tag - GB played Wednesday (final).",
           "official_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=12",
           "injury_detail": "Stale tag - GB played Wednesday (final)."
@@ -859,13 +849,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1389357500502917120/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "8131",
@@ -878,13 +868,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1389357500502917120/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "12501",
@@ -897,13 +887,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1389357500502917120/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "6528",
@@ -916,13 +906,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1389357500502917120/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "SEA",
@@ -935,13 +925,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1389357500502917120/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "10213",
@@ -954,13 +944,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1389357500502917120/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "12507",
@@ -973,13 +963,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1389357500502917120/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "12718",
@@ -991,13 +981,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1389357500502917120/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false,
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null,
           "provider_team_id": null
         },
         {
@@ -1011,13 +1001,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1389357500502917120/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": "IR",
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4881",
@@ -1030,13 +1020,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1389357500502917120/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": "IR",
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "9753",
@@ -1049,28 +1039,28 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1389357500502917120/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
-          "injury_status": "Questionable",
+          "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         }
       ],
-      "roster_note": "Current source snapshot; no lineup writes by this publication. Provider tags advisory. Sunday owning-team inactive checks complete; Monday CAR-TB check pending.",
+      "roster_note": "Current source snapshot; no lineup writes by this publication. Provider tags are advisory week-12 carryovers; week-13 practice/injury reports not yet published at snapshot time.",
       "matchup": {
-        "week": 12,
-        "opponent_roster_id": 7,
-        "opponent": "Opponent roster #7 (name unavailable)",
-        "score": 123.24,
-        "opponent_score": 111.04,
+        "week": 13,
+        "opponent_roster_id": 2,
+        "opponent": "Opponent roster #2 (name unavailable)",
+        "score": null,
+        "opponent_score": null,
         "projected": null,
         "opponent_projected": null,
-        "state": "live",
+        "state": "upcoming",
         "source": "Sleeper",
-        "source_url": "https://api.sleeper.app/v1/league/1389357500502917120/matchups/12",
-        "observed_at": "2026-11-29T18:29:53-06:00",
+        "source_url": "https://api.sleeper.app/v1/league/1389357500502917120/matchups/13",
+        "observed_at": "2026-12-02T09:02:20-06:00",
         "provider_updated_at": null
       }
     },
@@ -1085,8 +1075,8 @@
       },
       "status": "roster snapshot",
       "season": "2026",
-      "week": 12,
-      "observed_at": "2026-11-29T18:29:53-06:00",
+      "week": 13,
+      "observed_at": "2026-12-02T09:02:20-06:00",
       "source": "Sleeper",
       "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
       "players": [
@@ -1101,13 +1091,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": "Questionable",
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "6813",
@@ -1120,13 +1110,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "5892",
@@ -1139,13 +1129,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "12519",
@@ -1158,13 +1148,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "12501",
@@ -1177,13 +1167,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "8148",
@@ -1196,13 +1186,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4217",
@@ -1215,13 +1205,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "12512",
@@ -1234,13 +1224,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "6039",
@@ -1253,13 +1243,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "8259",
@@ -1272,13 +1262,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "SF",
@@ -1291,13 +1281,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "11575",
@@ -1310,13 +1300,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "11618",
@@ -1329,13 +1319,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": "IR",
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "11626",
@@ -1348,13 +1338,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "11627",
@@ -1367,13 +1357,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "11834",
@@ -1386,13 +1376,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "12470",
@@ -1405,13 +1395,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "12508",
@@ -1424,13 +1414,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": "IR",
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "12523",
@@ -1443,13 +1433,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "13330",
@@ -1462,13 +1452,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "13404",
@@ -1481,13 +1471,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
-          "injury_status": "Out",
+          "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "13833",
@@ -1500,13 +1490,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "2197",
@@ -1519,13 +1509,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "3271",
@@ -1538,13 +1528,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "5859",
@@ -1557,13 +1547,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": "IR",
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "6826",
@@ -1576,13 +1566,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": "IR",
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "7083",
@@ -1595,13 +1585,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": "IR",
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "8121",
@@ -1614,13 +1604,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": "IR",
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "9493",
@@ -1633,13 +1623,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": "IR",
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "9511",
@@ -1652,13 +1642,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "9753",
@@ -1671,13 +1661,13 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
-          "injury_status": "Questionable",
+          "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         },
         {
           "id": "WAS",
@@ -1690,28 +1680,28 @@
           "projected": null,
           "source": "Sleeper",
           "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
-          "observed_at": "2026-11-29T18:29:53-06:00",
+          "observed_at": "2026-12-02T09:02:20-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "Sleeper advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:29:53-06:00",
-          "bye_this_week": false
+          "injury_source": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:02:20-06:00",
+          "bye_this_week": null
         }
       ],
-      "roster_note": "Current source snapshot; no lineup writes by this publication. Provider tags advisory. Sunday owning-team inactive checks complete; Monday CAR-TB check pending.",
+      "roster_note": "Current source snapshot; no lineup writes by this publication. Provider tags are advisory week-12 carryovers; week-13 practice/injury reports not yet published at snapshot time.",
       "matchup": {
-        "week": 12,
-        "opponent_roster_id": 7,
-        "opponent": "Opponent roster #7 (name unavailable)",
-        "score": 121.29,
-        "opponent_score": 118.52,
+        "week": 13,
+        "opponent_roster_id": 6,
+        "opponent": "Opponent roster #6 (name unavailable)",
+        "score": null,
+        "opponent_score": null,
         "projected": null,
         "opponent_projected": null,
-        "state": "live",
+        "state": "upcoming",
         "source": "Sleeper",
-        "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/matchups/12",
-        "observed_at": "2026-11-29T18:29:53-06:00",
+        "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/matchups/13",
+        "observed_at": "2026-12-02T09:02:20-06:00",
         "provider_updated_at": null
       }
     },
@@ -1726,8 +1716,8 @@
       },
       "status": "roster snapshot",
       "season": "2026",
-      "week": 12,
-      "observed_at": "2026-11-29T18:30:14-06:00",
+      "week": 13,
+      "observed_at": "2026-12-02T09:03:27-06:00",
       "source": "ESPN",
       "source_url": "https://fantasy.espn.com/football/team?leagueId=184489982&teamId=1&seasonId=2026",
       "players": [
@@ -1742,13 +1732,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=184489982&teamId=1&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4379399",
@@ -1761,13 +1751,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=184489982&teamId=1&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4595348",
@@ -1780,13 +1770,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=184489982&teamId=1&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4431459",
@@ -1799,13 +1789,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=184489982&teamId=1&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4248528",
@@ -1818,13 +1808,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=184489982&teamId=1&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "QUESTIONABLE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false,
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null,
           "official_status": "Stale tag - GB played Wednesday (final).",
           "official_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=12",
           "injury_detail": "Stale tag - GB played Wednesday (final)."
@@ -1840,13 +1830,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=184489982&teamId=1&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "QUESTIONABLE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false,
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null,
           "official_status": "Stale tag - CHI played Thursday (final).",
           "official_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=12",
           "injury_detail": "Stale tag - CHI played Thursday (final)."
@@ -1862,13 +1852,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=184489982&teamId=1&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4689936",
@@ -1881,32 +1871,32 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=184489982&teamId=1&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
-          "id": "4429615",
-          "name": "Zay Flowers",
-          "position": "WR",
+          "id": "4879194",
+          "name": "Josh Cameron",
+          "position": null,
           "slot": "WR",
-          "nfl_team": "BAL",
-          "provider_team_id": 33,
+          "nfl_team": "JAX",
           "points": null,
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=184489982&teamId=1&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null,
+          "provider_team_id": null
         },
         {
           "id": "4685512",
@@ -1919,13 +1909,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=184489982&teamId=1&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "3042519",
@@ -1938,13 +1928,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=184489982&teamId=1&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4688813",
@@ -1957,13 +1947,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=184489982&teamId=1&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4575131",
@@ -1976,13 +1966,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=184489982&teamId=1&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4685720",
@@ -1995,51 +1985,51 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=184489982&teamId=1&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
-          "id": "4360438",
-          "name": "Brandon Aiyuk",
-          "position": null,
+          "id": "4429615",
+          "name": "Zay Flowers",
+          "position": "WR",
           "slot": "BENCH",
-          "nfl_team": 0,
+          "nfl_team": "BAL",
+          "provider_team_id": 33,
           "points": null,
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=184489982&teamId=1&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false,
-          "provider_team_id": null
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
-          "id": "4879194",
-          "name": "Josh Cameron",
-          "position": null,
+          "id": "4576297",
+          "name": "AJ Barner",
+          "position": "BENCH",
           "slot": "BENCH",
-          "nfl_team": "JAX",
+          "nfl_team": "SEA",
+          "provider_team_id": null,
           "points": null,
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=184489982&teamId=1&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false,
-          "provider_team_id": null
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4047646",
@@ -2052,13 +2042,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=184489982&teamId=1&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "INJURY_RESERVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4686468",
@@ -2071,16 +2061,16 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=184489982&teamId=1&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "OUT",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         }
       ],
-      "roster_note": "Current source snapshot; no lineup writes by this publication. Provider tags advisory. Sunday owning-team inactive checks complete; Monday CAR-TB check pending. ESPN matchup scores unavailable."
+      "roster_note": "Current source snapshot; no lineup writes by this publication. Provider tags are advisory week-12 carryovers; week-13 practice/injury reports not yet published at snapshot time. ESPN matchup scores unavailable."
     },
     {
       "id": "espn-1242450525",
@@ -2093,8 +2083,8 @@
       },
       "status": "roster snapshot",
       "season": "2026",
-      "week": 12,
-      "observed_at": "2026-11-29T18:30:14-06:00",
+      "week": 13,
+      "observed_at": "2026-12-02T09:03:27-06:00",
       "source": "ESPN",
       "source_url": "https://fantasy.espn.com/football/team?leagueId=1242450525&teamId=8&seasonId=2026",
       "players": [
@@ -2109,13 +2099,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=1242450525&teamId=8&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4361579",
@@ -2128,13 +2118,35 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=1242450525&teamId=8&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
+        },
+        {
+          "id": "4882093",
+          "name": "Bhayshul Tuten",
+          "position": "RB",
+          "slot": "FLEX",
+          "nfl_team": "JAX",
+          "provider_team_id": 30,
+          "points": null,
+          "projected": null,
+          "source": "ESPN",
+          "source_url": "https://fantasy.espn.com/football/team?leagueId=1242450525&teamId=8&seasonId=2026",
+          "observed_at": "2026-12-02T09:03:27-06:00",
+          "provider_updated_at": null,
+          "injury_status": "QUESTIONABLE",
+          "injury_checked": true,
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null,
+          "official_status": "Inactive, official Jaguars list; benched in Not a Dell (Gordon starting) since before noon lock.",
+          "official_source_url": "https://www.jaguars.com/news/in-and-out-2026-week-12-hainsey-active-washington-and-tuten-inactive-for-titans-vs-jaguars",
+          "injury_detail": "Inactive, official Jaguars list; benched in Not a Dell (Gordon starting) since before noon lock."
         },
         {
           "id": "4685278",
@@ -2147,13 +2159,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=1242450525&teamId=8&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4241416",
@@ -2166,13 +2178,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=1242450525&teamId=8&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4361050",
@@ -2185,13 +2197,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=1242450525&teamId=8&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "-16014",
@@ -2204,13 +2216,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=1242450525&teamId=8&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4036378",
@@ -2223,13 +2235,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=1242450525&teamId=8&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4567104",
@@ -2242,13 +2254,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=1242450525&teamId=8&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4702555",
@@ -2261,32 +2273,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=1242450525&teamId=8&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
-        },
-        {
-          "id": "4711533",
-          "name": "Ollie Gordon II",
-          "position": "RB",
-          "slot": "FLEX",
-          "nfl_team": "MIA",
-          "provider_team_id": 15,
-          "points": null,
-          "projected": null,
-          "source": "ESPN",
-          "source_url": "https://fantasy.espn.com/football/team?leagueId=1242450525&teamId=8&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
-          "provider_updated_at": null,
-          "injury_status": "ACTIVE",
-          "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4567750",
@@ -2299,35 +2292,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=1242450525&teamId=8&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
-        },
-        {
-          "id": "4882093",
-          "name": "Bhayshul Tuten",
-          "position": "RB",
-          "slot": "BENCH",
-          "nfl_team": "JAX",
-          "provider_team_id": 30,
-          "points": null,
-          "projected": null,
-          "source": "ESPN",
-          "source_url": "https://fantasy.espn.com/football/team?leagueId=1242450525&teamId=8&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
-          "provider_updated_at": null,
-          "injury_status": "OUT",
-          "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false,
-          "official_status": "Inactive, official Jaguars list; benched in Not a Dell (Gordon starting) since before noon lock.",
-          "official_source_url": "https://www.jaguars.com/news/in-and-out-2026-week-12-hainsey-active-washington-and-tuten-inactive-for-titans-vs-jaguars",
-          "injury_detail": "Inactive, official Jaguars list; benched in Not a Dell (Gordon starting) since before noon lock."
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4038815",
@@ -2340,13 +2311,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=1242450525&teamId=8&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4695883",
@@ -2359,13 +2330,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=1242450525&teamId=8&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4688813",
@@ -2378,13 +2349,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=1242450525&teamId=8&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4688380",
@@ -2397,13 +2368,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=1242450525&teamId=8&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4883647",
@@ -2416,13 +2387,32 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=1242450525&teamId=8&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
+        },
+        {
+          "id": "4711533",
+          "name": "Ollie Gordon II",
+          "position": "RB",
+          "slot": "BENCH",
+          "nfl_team": "MIA",
+          "provider_team_id": 15,
+          "points": null,
+          "projected": null,
+          "source": "ESPN",
+          "source_url": "https://fantasy.espn.com/football/team?leagueId=1242450525&teamId=8&seasonId=2026",
+          "observed_at": "2026-12-02T09:03:27-06:00",
+          "provider_updated_at": null,
+          "injury_status": "ACTIVE",
+          "injury_checked": true,
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4360438",
@@ -2434,17 +2424,17 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=1242450525&teamId=8&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false,
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null,
           "provider_team_id": null
         }
       ],
-      "roster_note": "Current source snapshot; no lineup writes by this publication. Provider tags advisory. Sunday owning-team inactive checks complete; Monday CAR-TB check pending. ESPN matchup scores unavailable."
+      "roster_note": "Current source snapshot; no lineup writes by this publication. Provider tags are advisory week-12 carryovers; week-13 practice/injury reports not yet published at snapshot time. ESPN matchup scores unavailable."
     },
     {
       "id": "espn-416480692",
@@ -2457,8 +2447,8 @@
       },
       "status": "roster snapshot",
       "season": "2026",
-      "week": 12,
-      "observed_at": "2026-11-29T18:30:14-06:00",
+      "week": 13,
+      "observed_at": "2026-12-02T09:03:27-06:00",
       "source": "ESPN",
       "source_url": "https://fantasy.espn.com/football/team?leagueId=416480692&teamId=7&seasonId=2026",
       "players": [
@@ -2473,13 +2463,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=416480692&teamId=7&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4890973",
@@ -2492,13 +2482,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=416480692&teamId=7&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4426354",
@@ -2511,13 +2501,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=416480692&teamId=7&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4361050",
@@ -2530,13 +2520,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=416480692&teamId=7&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4432577",
@@ -2549,13 +2539,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=416480692&teamId=7&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4571557",
@@ -2568,13 +2558,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=416480692&teamId=7&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4702555",
@@ -2587,13 +2577,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=416480692&teamId=7&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4832955",
@@ -2606,13 +2596,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=416480692&teamId=7&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "-16004",
@@ -2625,13 +2615,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=416480692&teamId=7&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4259545",
@@ -2644,13 +2634,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=416480692&teamId=7&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4685512",
@@ -2663,13 +2653,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=416480692&teamId=7&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4431299",
@@ -2682,13 +2672,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=416480692&teamId=7&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4569173",
@@ -2701,13 +2691,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=416480692&teamId=7&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4431611",
@@ -2720,13 +2710,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=416480692&teamId=7&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "QUESTIONABLE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false,
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null,
           "official_status": "Stale tag - CHI played Thursday (final).",
           "official_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=12",
           "injury_detail": "Stale tag - CHI played Thursday (final)."
@@ -2742,13 +2732,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=416480692&teamId=7&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4685247",
@@ -2761,13 +2751,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=416480692&teamId=7&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4575131",
@@ -2780,16 +2770,16 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=416480692&teamId=7&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         }
       ],
-      "roster_note": "Current source snapshot; no lineup writes by this publication. Provider tags advisory. Sunday owning-team inactive checks complete; Monday CAR-TB check pending. ESPN matchup scores unavailable."
+      "roster_note": "Current source snapshot; no lineup writes by this publication. Provider tags are advisory week-12 carryovers; week-13 practice/injury reports not yet published at snapshot time. ESPN matchup scores unavailable."
     },
     {
       "id": "espn-14911042",
@@ -2802,8 +2792,8 @@
       },
       "status": "roster snapshot",
       "season": "2026",
-      "week": 12,
-      "observed_at": "2026-11-29T18:30:14-06:00",
+      "week": 13,
+      "observed_at": "2026-12-02T09:03:27-06:00",
       "source": "ESPN",
       "source_url": "https://fantasy.espn.com/football/team?leagueId=14911042&teamId=10&seasonId=2026",
       "players": [
@@ -2818,13 +2808,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=14911042&teamId=10&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "5083076",
@@ -2837,13 +2827,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=14911042&teamId=10&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4431611",
@@ -2856,13 +2846,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=14911042&teamId=10&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "QUESTIONABLE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false,
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null,
           "official_status": "Stale tag - CHI played Thursday (final).",
           "official_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=12",
           "injury_detail": "Stale tag - CHI played Thursday (final)."
@@ -2878,13 +2868,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=14911042&teamId=10&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4688813",
@@ -2897,13 +2887,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=14911042&teamId=10&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4689936",
@@ -2916,13 +2906,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=14911042&teamId=10&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4711533",
@@ -2935,13 +2925,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=14911042&teamId=10&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4832955",
@@ -2954,13 +2944,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=14911042&teamId=10&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "-16025",
@@ -2973,13 +2963,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=14911042&teamId=10&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4685382",
@@ -2992,13 +2982,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=14911042&teamId=10&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4047646",
@@ -3011,13 +3001,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=14911042&teamId=10&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "INJURY_RESERVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4882093",
@@ -3030,13 +3020,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=14911042&teamId=10&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
-          "injury_status": "OUT",
+          "injury_status": "QUESTIONABLE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false,
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null,
           "official_status": "Inactive, official Jaguars list; benched in Not a Dell (Gordon starting) since before noon lock.",
           "official_source_url": "https://www.jaguars.com/news/in-and-out-2026-week-12-hainsey-active-washington-and-tuten-inactive-for-titans-vs-jaguars",
           "injury_detail": "Inactive, official Jaguars list; benched in Not a Dell (Gordon starting) since before noon lock."
@@ -3052,13 +3042,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=14911042&teamId=10&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": null,
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "3054850",
@@ -3071,13 +3061,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=14911042&teamId=10&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4429022",
@@ -3090,13 +3080,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=14911042&teamId=10&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
-          "injury_status": "OUT",
+          "injury_status": "QUESTIONABLE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4686728",
@@ -3109,13 +3099,13 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=14911042&teamId=10&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "ACTIVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         },
         {
           "id": "4569587",
@@ -3128,16 +3118,16 @@
           "projected": null,
           "source": "ESPN",
           "source_url": "https://fantasy.espn.com/football/team?leagueId=14911042&teamId=10&seasonId=2026",
-          "observed_at": "2026-11-29T18:30:14-06:00",
+          "observed_at": "2026-12-02T09:03:27-06:00",
           "provider_updated_at": null,
           "injury_status": "INJURY_RESERVE",
           "injury_checked": true,
-          "injury_source": "ESPN advisory roster tag, not official game clearance",
-          "injury_observed_at": "2026-11-29T18:30:14-06:00",
-          "bye_this_week": false
+          "injury_source": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+          "injury_observed_at": "2026-12-02T09:03:27-06:00",
+          "bye_this_week": null
         }
       ],
-      "roster_note": "Current source snapshot; no lineup writes by this publication. Provider tags advisory. Sunday owning-team inactive checks complete; Monday CAR-TB check pending. ESPN matchup scores unavailable."
+      "roster_note": "Current source snapshot; no lineup writes by this publication. Provider tags are advisory week-12 carryovers; week-13 practice/injury reports not yet published at snapshot time. ESPN matchup scores unavailable."
     }
   ]
 }

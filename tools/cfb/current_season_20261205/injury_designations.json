@@ -1,0 +1,498 @@
+{
+  "generated_at": "2026-12-05T13:15:39.954351+00:00",
+  "scope": "Current listed availability designations only, not injury severity, confirmed starters, replacement quality or an adjusted forecast. Secondary reports labeled; missing/unlisted never inferred healthy. Unofficial stale notes excluded.",
+  "games": [
+    {
+      "event_id": "401858318",
+      "date": "2026-12-05T17:00Z",
+      "home": "Miami Hurricanes",
+      "away": "Wake Forest Demon Deacons",
+      "teams": [
+        {
+          "team": "Wake Forest Demon Deacons",
+          "rows": [
+            {
+              "player": "RB #4 Ty Clark III",
+              "status": "Out",
+              "position": null
+            },
+            {
+              "player": "DB #6 Rushaun Tongue",
+              "status": "Out",
+              "position": null
+            },
+            {
+              "player": "DB #15 Devin Cook",
+              "status": "Out",
+              "position": null
+            },
+            {
+              "player": "OL #69 Dalton DeBoer",
+              "status": "Out",
+              "position": null
+            },
+            {
+              "player": "DL #71 Sydir Mitchell",
+              "status": "Out",
+              "position": null
+            },
+            {
+              "player": "OL #77 Dylan Durbin",
+              "status": "Out",
+              "position": null
+            },
+            {
+              "player": "TE #81 Landon Morris",
+              "status": "Out",
+              "position": null
+            }
+          ],
+          "evidence_level": "primary_conference_public_distributor",
+          "source_url": "https://theacc.com/sports/2025/8/28/availability-reporting-football.aspx",
+          "distributor_url": "https://app.hdintelligence.com/api/get-publish-public",
+          "public_read_parameters": {
+            "sport": "Football",
+            "organization": "ACC",
+            "conference": "ACC"
+          },
+          "report_id": "10003792",
+          "report_type": "Update 2",
+          "report_date": "2026-12-04",
+          "report_time": "20:00:00",
+          "report_timezone": "ET",
+          "checked_at": "2026-12-05T13:15:38.091098+00:00",
+          "coverage": "listed_designations_only",
+          "numeric_adjustment": null,
+          "explicit_available_count": 108,
+          "exempt_count_not_health_clearance": 3,
+          "raw_source_path": "sources/injuries/ACC-official-public.json.gz"
+        },
+        {
+          "team": "Miami Hurricanes",
+          "rows": [
+            {
+              "player": "WR #1 Malachi Toney",
+              "status": "Probable",
+              "position": null
+            },
+            {
+              "player": "WR #3 Joshua Moore",
+              "status": "Out",
+              "position": null
+            },
+            {
+              "player": "RB #6 CharMar Brown",
+              "status": "Out",
+              "position": null
+            },
+            {
+              "player": "TE #9 Elija Lofton",
+              "status": "Probable",
+              "position": null
+            },
+            {
+              "player": "DB #29 Romanas \"OJ\" Frederique Jr.",
+              "status": "Out",
+              "position": null
+            },
+            {
+              "player": "OL #79 Jackson Cantwell",
+              "status": "Questionable",
+              "position": null
+            },
+            {
+              "player": "TE #88 Luka Gilbert",
+              "status": "Out",
+              "position": null
+            }
+          ],
+          "evidence_level": "primary_conference_public_distributor",
+          "source_url": "https://theacc.com/sports/2025/8/28/availability-reporting-football.aspx",
+          "distributor_url": "https://app.hdintelligence.com/api/get-publish-public",
+          "public_read_parameters": {
+            "sport": "Football",
+            "organization": "ACC",
+            "conference": "ACC"
+          },
+          "report_id": "10003792",
+          "report_type": "Update 2",
+          "report_date": "2026-12-04",
+          "report_time": "20:00:00",
+          "report_timezone": "ET",
+          "checked_at": "2026-12-05T13:15:38.091098+00:00",
+          "coverage": "listed_designations_only",
+          "numeric_adjustment": null,
+          "explicit_available_count": 108,
+          "exempt_count_not_health_clearance": 0,
+          "raw_source_path": "sources/injuries/ACC-official-public.json.gz"
+        }
+      ],
+      "numeric_adjustment": null
+    },
+    {
+      "event_id": "401869536",
+      "date": "2026-12-05T17:00Z",
+      "home": "Buffalo Bulls",
+      "away": "Toledo Rockets",
+      "teams": [
+        {
+          "team": "Toledo Rockets",
+          "rows": [],
+          "evidence_level": "secondary_republication_unverified_against_primary",
+          "source_url": "https://kickoffstatus.com/games/2026-12-05-toledo-at-buffalo/",
+          "claimed_primary_url": "https://getsomemaction.com/sports/2026/7/28/FB_0728265050.aspx.aspx",
+          "report_posted_text": "Pending",
+          "site_updated_at": "2026-12-05T05:15:01-08:00",
+          "checked_at": "2026-12-05T13:15:39.832232+00:00",
+          "coverage": "no_current_listed_designations_not_health_clearance",
+          "numeric_adjustment": null,
+          "explicit_available_count": 0,
+          "exempt_count_not_health_clearance": 0
+        },
+        {
+          "team": "Buffalo Bulls",
+          "rows": [],
+          "evidence_level": "secondary_republication_unverified_against_primary",
+          "source_url": "https://kickoffstatus.com/games/2026-12-05-toledo-at-buffalo/",
+          "claimed_primary_url": "https://getsomemaction.com/sports/2026/7/28/FB_0728265050.aspx.aspx",
+          "report_posted_text": "Pending",
+          "site_updated_at": "2026-12-05T05:15:01-08:00",
+          "checked_at": "2026-12-05T13:15:39.832232+00:00",
+          "coverage": "no_current_listed_designations_not_health_clearance",
+          "numeric_adjustment": null,
+          "explicit_available_count": 0,
+          "exempt_count_not_health_clearance": 0
+        }
+      ],
+      "numeric_adjustment": null
+    },
+    {
+      "event_id": "401869545",
+      "date": "2026-12-05T21:00Z",
+      "home": "Georgia Bulldogs",
+      "away": "Texas Longhorns",
+      "teams": [
+        {
+          "team": "Texas Longhorns",
+          "rows": [
+            {
+              "player": "EDG #1 Colin Simmons",
+              "status": "Questionable",
+              "position": null
+            },
+            {
+              "player": "RB #2 Hollywood Smothers",
+              "status": "Out",
+              "position": null
+            },
+            {
+              "player": "DB #6 Kobe Black",
+              "status": "Out",
+              "position": null
+            },
+            {
+              "player": "EDG #19 Zina Umeozulu",
+              "status": "Probable",
+              "position": null
+            },
+            {
+              "player": "OL #73 Brandon Baker",
+              "status": "Questionable",
+              "position": null
+            },
+            {
+              "player": "OL #74 Trevor Goosby",
+              "status": "Out",
+              "position": null
+            },
+            {
+              "player": "OL #77 Andre Cojoe",
+              "status": "Questionable",
+              "position": null
+            },
+            {
+              "player": "TE #81 Nick Townsend",
+              "status": "Out",
+              "position": null
+            },
+            {
+              "player": "DL #93 Hero Kanu",
+              "status": "Out",
+              "position": null
+            }
+          ],
+          "evidence_level": "primary_conference_public_distributor",
+          "source_url": "https://www.secsports.com/fbreports",
+          "distributor_url": "https://app.hdintelligence.com/api/get-publish-public",
+          "public_read_parameters": {
+            "sport": "Football",
+            "organization": "SEC",
+            "conference": "SEC"
+          },
+          "report_id": "10003796",
+          "report_type": "Update 2",
+          "report_date": "2026-12-04",
+          "report_time": "19:10:00",
+          "report_timezone": "CT",
+          "checked_at": "2026-12-05T13:15:38.091098+00:00",
+          "coverage": "listed_designations_only",
+          "numeric_adjustment": null,
+          "explicit_available_count": 77,
+          "exempt_count_not_health_clearance": 25,
+          "raw_source_path": "sources/injuries/SEC-official-public.json.gz"
+        },
+        {
+          "team": "Georgia Bulldogs",
+          "rows": [
+            {
+              "player": "RB #3 Nate Frazier",
+              "status": "Questionable",
+              "position": null
+            },
+            {
+              "player": "WR #8 Landon Roldan",
+              "status": "Questionable",
+              "position": null
+            },
+            {
+              "player": "ILB #13 AJ Kruah",
+              "status": "Out",
+              "position": null
+            },
+            {
+              "player": "OLB #17 Amaris Williams",
+              "status": "Out",
+              "position": null
+            },
+            {
+              "player": "DB #31 Kyron Jones",
+              "status": "Out",
+              "position": null
+            },
+            {
+              "player": "OL #74 Drew Bobo",
+              "status": "Questionable",
+              "position": null
+            }
+          ],
+          "evidence_level": "primary_conference_public_distributor",
+          "source_url": "https://www.secsports.com/fbreports",
+          "distributor_url": "https://app.hdintelligence.com/api/get-publish-public",
+          "public_read_parameters": {
+            "sport": "Football",
+            "organization": "SEC",
+            "conference": "SEC"
+          },
+          "report_id": "10003796",
+          "report_type": "Update 2",
+          "report_date": "2026-12-04",
+          "report_time": "19:10:00",
+          "report_timezone": "CT",
+          "checked_at": "2026-12-05T13:15:38.091098+00:00",
+          "coverage": "listed_designations_only",
+          "numeric_adjustment": null,
+          "explicit_available_count": 116,
+          "exempt_count_not_health_clearance": 6,
+          "raw_source_path": "sources/injuries/SEC-official-public.json.gz"
+        }
+      ],
+      "numeric_adjustment": null
+    },
+    {
+      "event_id": "401869534",
+      "date": "2026-12-06T01:00Z",
+      "home": "Indiana Hoosiers",
+      "away": "UCLA Bruins",
+      "teams": [
+        {
+          "team": "UCLA Bruins",
+          "rows": [
+            {
+              "player": "Ashton Sanders #44",
+              "position": "DL",
+              "status": "Out"
+            },
+            {
+              "player": "Hall Schmidt #65",
+              "position": "OL",
+              "status": "Out"
+            },
+            {
+              "player": "Jalen Saint Paul #86",
+              "position": "WR",
+              "status": "Out"
+            },
+            {
+              "player": "Jonah Smith #24",
+              "position": "WR",
+              "status": "Out"
+            },
+            {
+              "player": "Mikey Matthews #7",
+              "position": "WR",
+              "status": "Out"
+            },
+            {
+              "player": "Nico Iamaleava #9",
+              "position": "QB",
+              "status": "Out"
+            },
+            {
+              "player": "Ryan McCulloch #19",
+              "position": "OLB",
+              "status": "Out"
+            },
+            {
+              "player": "Shane Rosenthal #20",
+              "position": "WR",
+              "status": "Out"
+            },
+            {
+              "player": "Jalen Woods #9",
+              "position": "LB",
+              "status": "Doubtful"
+            }
+          ],
+          "evidence_level": "secondary_republication_unverified_against_primary",
+          "source_url": "https://kickoffstatus.com/games/2026-12-05-indiana-at-ucla/",
+          "claimed_primary_url": "https://bigten.org/fb/availability-reports/",
+          "report_posted_text": "Update posted Fri Dec 4, 5:00 PM PT",
+          "site_updated_at": "2026-12-05T05:15:01-08:00",
+          "checked_at": "2026-12-05T13:15:39.914330+00:00",
+          "coverage": "listed_designations_only",
+          "numeric_adjustment": null,
+          "explicit_available_count": 0,
+          "exempt_count_not_health_clearance": 0
+        },
+        {
+          "team": "Indiana Hoosiers",
+          "rows": [
+            {
+              "player": "Bray Lynch #74",
+              "position": "OL",
+              "status": "Out"
+            },
+            {
+              "player": "Drew Clausen #49",
+              "position": "LS",
+              "status": "Out"
+            },
+            {
+              "player": "Joe Brunner #56",
+              "position": "OL",
+              "status": "Out"
+            },
+            {
+              "player": "A.J. Harris #4",
+              "position": "DB",
+              "status": "Doubtful"
+            },
+            {
+              "player": "Kellan Wyatt #18",
+              "position": "DL",
+              "status": "Probable"
+            }
+          ],
+          "evidence_level": "secondary_republication_unverified_against_primary",
+          "source_url": "https://kickoffstatus.com/games/2026-12-05-indiana-at-ucla/",
+          "claimed_primary_url": "https://bigten.org/fb/availability-reports/",
+          "report_posted_text": "Update posted Fri Dec 4, 5:00 PM PT",
+          "site_updated_at": "2026-12-05T05:15:01-08:00",
+          "checked_at": "2026-12-05T13:15:39.914330+00:00",
+          "coverage": "listed_designations_only",
+          "numeric_adjustment": null,
+          "explicit_available_count": 0,
+          "exempt_count_not_health_clearance": 0
+        }
+      ],
+      "numeric_adjustment": null
+    },
+    {
+      "event_id": "401869532",
+      "date": "2026-12-06T01:00Z",
+      "home": "UTSA Roadrunners",
+      "away": "North Texas Mean Green",
+      "teams": [
+        {
+          "team": "North Texas Mean Green",
+          "rows": [],
+          "evidence_level": "secondary_republication_unverified_against_primary",
+          "source_url": "https://kickoffstatus.com/games/2026-12-05-north-texas-at-utsa/",
+          "claimed_primary_url": "https://theamerican.org/sports/2026/8/6/football_player_availability.aspx",
+          "report_posted_text": "Pending",
+          "site_updated_at": "2026-12-05T05:15:01-08:00",
+          "checked_at": "2026-12-05T13:15:39.948496+00:00",
+          "coverage": "no_current_listed_designations_not_health_clearance",
+          "numeric_adjustment": null,
+          "explicit_available_count": 0,
+          "exempt_count_not_health_clearance": 0
+        },
+        {
+          "team": "UTSA Roadrunners",
+          "rows": [],
+          "evidence_level": "secondary_republication_unverified_against_primary",
+          "source_url": "https://kickoffstatus.com/games/2026-12-05-north-texas-at-utsa/",
+          "claimed_primary_url": "https://theamerican.org/sports/2026/8/6/football_player_availability.aspx",
+          "report_posted_text": "Pending",
+          "site_updated_at": "2026-12-05T05:15:01-08:00",
+          "checked_at": "2026-12-05T13:15:39.948496+00:00",
+          "coverage": "no_current_listed_designations_not_health_clearance",
+          "numeric_adjustment": null,
+          "explicit_available_count": 0,
+          "exempt_count_not_health_clearance": 0
+        }
+      ],
+      "numeric_adjustment": null
+    }
+  ],
+  "coverage": {
+    "upcoming_games": 5,
+    "teams": 10,
+    "primary_teams": 4,
+    "secondary_teams": 6,
+    "teams_with_designations": 6,
+    "no_designations": 4,
+    "missing_source_teams": [],
+    "fetch_failures": [],
+    "listed_nonavailable_players": 43,
+    "official_pending_teams": 0,
+    "status_counts": {
+      "Out": 30,
+      "Probable": 4,
+      "Questionable": 7,
+      "Doubtful": 2
+    }
+  },
+  "manifest": [
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-05-toledo-at-buffalo/",
+      "received_at": "2026-12-05T13:15:39.832232+00:00",
+      "raw_sha256": "cef07cd267823fe9195adc4a30affb1b84da04a77d65431533cd4f6eb8206156",
+      "storage_path": "sources/injuries/2026-12-05-toledo-at-buffalo.html.gz"
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-05-texas-at-georgia/",
+      "received_at": "2026-12-05T13:15:39.889831+00:00",
+      "raw_sha256": "7e07e175e84586483b712a30f57b055971b4a6923c4eced858d0f772a7d9c3a6",
+      "storage_path": "sources/injuries/2026-12-05-texas-at-georgia.html.gz"
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-05-wake-forest-at-miami/",
+      "received_at": "2026-12-05T13:15:39.911569+00:00",
+      "raw_sha256": "6a8a91fe1bc10b3e704a12b1a4792f97da268e28e15cf33c12ac83a259c57d6f",
+      "storage_path": "sources/injuries/2026-12-05-wake-forest-at-miami.html.gz"
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-05-indiana-at-ucla/",
+      "received_at": "2026-12-05T13:15:39.914330+00:00",
+      "raw_sha256": "6ff7c683c1e73a06229e3186197ae541a524daf7d95daf1a30455673cb5033fa",
+      "storage_path": "sources/injuries/2026-12-05-indiana-at-ucla.html.gz"
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-05-north-texas-at-utsa/",
+      "received_at": "2026-12-05T13:15:39.948496+00:00",
+      "raw_sha256": "786004e228a58eda7bb33a741b3d1f2d5295fa5c71435557404cf8d2f045a9dd",
+      "storage_path": "sources/injuries/2026-12-05-north-texas-at-utsa.html.gz"
+    }
+  ]
+}

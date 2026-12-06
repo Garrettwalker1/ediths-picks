@@ -1,0 +1,52 @@
+{
+  "generated_at": "2026-12-06T13:21:15.161924+00:00",
+  "scope": "Current listed availability designations only, not injury severity, confirmed starters, replacement quality or an adjusted forecast. Secondary reports labeled; missing/unlisted never inferred healthy. Unofficial stale notes excluded.",
+  "games": [
+    {
+      "event_id": "401862844",
+      "date": "2026-12-12T20:00Z",
+      "home": "Army Black Knights",
+      "away": "Navy Midshipmen",
+      "teams": [
+        {
+          "team": "Navy Midshipmen",
+          "rows": [],
+          "evidence_level": "unavailable",
+          "coverage": "no_current_listed_designations_not_health_clearance",
+          "checked_at": "2026-12-06T13:21:13.807599+00:00",
+          "numeric_adjustment": null,
+          "explicit_available_count": 0,
+          "exempt_count_not_health_clearance": 0
+        },
+        {
+          "team": "Army Black Knights",
+          "rows": [],
+          "evidence_level": "unavailable",
+          "coverage": "no_current_listed_designations_not_health_clearance",
+          "checked_at": "2026-12-06T13:21:13.807599+00:00",
+          "numeric_adjustment": null,
+          "explicit_available_count": 0,
+          "exempt_count_not_health_clearance": 0
+        }
+      ],
+      "numeric_adjustment": null
+    }
+  ],
+  "coverage": {
+    "upcoming_games": 1,
+    "teams": 2,
+    "primary_teams": 0,
+    "secondary_teams": 0,
+    "teams_with_designations": 0,
+    "no_designations": 2,
+    "missing_source_teams": [
+      "Army Black Knights",
+      "Navy Midshipmen"
+    ],
+    "fetch_failures": [],
+    "listed_nonavailable_players": 0,
+    "official_pending_teams": 0,
+    "status_counts": {}
+  },
+  "manifest": []
+}

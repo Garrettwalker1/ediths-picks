@@ -1,0 +1,99 @@
+{
+ "generated_at": "2026-12-06T21:01:07Z",
+ "week": 13,
+ "sources": [
+  {
+   "league": "Choochers",
+   "platform": "sleeper",
+   "source_urls": [
+    "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
+    "https://api.sleeper.app/v1/league/1387915755609157632",
+    "https://api.sleeper.app/v1/league/1387915755609157632/matchups/13",
+    "https://api.sleeper.app/v1/players/nfl",
+    "https://api.sleeper.app/v1/state/nfl"
+   ],
+   "retrieved_at": "2026-12-06T21:01:07Z",
+   "method": "public REST API via curl"
+  },
+  {
+   "league": "FTB Re-Draft",
+   "platform": "sleeper",
+   "source_urls": [
+    "https://api.sleeper.app/v1/league/1395822791856525312/rosters",
+    "https://api.sleeper.app/v1/league/1395822791856525312",
+    "https://api.sleeper.app/v1/league/1395822791856525312/matchups/13",
+    "https://api.sleeper.app/v1/players/nfl",
+    "https://api.sleeper.app/v1/state/nfl"
+   ],
+   "retrieved_at": "2026-12-06T21:01:07Z",
+   "method": "public REST API via curl"
+  },
+  {
+   "league": "Billions",
+   "platform": "sleeper",
+   "source_urls": [
+    "https://api.sleeper.app/v1/league/1389357500502917120/rosters",
+    "https://api.sleeper.app/v1/league/1389357500502917120",
+    "https://api.sleeper.app/v1/league/1389357500502917120/matchups/13",
+    "https://api.sleeper.app/v1/players/nfl",
+    "https://api.sleeper.app/v1/state/nfl"
+   ],
+   "retrieved_at": "2026-12-06T21:01:07Z",
+   "method": "public REST API via curl"
+  },
+  {
+   "league": "FTBoys",
+   "platform": "sleeper",
+   "source_urls": [
+    "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
+    "https://api.sleeper.app/v1/league/1386111628138782720",
+    "https://api.sleeper.app/v1/league/1386111628138782720/matchups/13",
+    "https://api.sleeper.app/v1/players/nfl",
+    "https://api.sleeper.app/v1/state/nfl"
+   ],
+   "retrieved_at": "2026-12-06T21:01:07Z",
+   "method": "public REST API via curl"
+  },
+  {
+   "league": "Dirty Mike",
+   "platform": "espn",
+   "source_urls": [
+    "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/segments/0/leagues/184489982?view=mRoster&view=mTeam&view=mSettings&view=mScoreboard"
+   ],
+   "retrieved_at": "2026-12-06T21:01:07Z",
+   "method": "signed-in cloud browser (config-c) in-session fetch of lm-api-reads JSON"
+  },
+  {
+   "league": "O'Brien",
+   "platform": "espn",
+   "source_urls": [
+    "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/segments/0/leagues/1242450525?view=mRoster&view=mTeam&view=mSettings&view=mScoreboard"
+   ],
+   "retrieved_at": "2026-12-06T21:01:07Z",
+   "method": "signed-in cloud browser (config-c) in-session fetch of lm-api-reads JSON"
+  },
+  {
+   "league": "Horndogs",
+   "platform": "espn",
+   "source_urls": [
+    "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/segments/0/leagues/416480692?view=mRoster&view=mTeam&view=mSettings&view=mScoreboard"
+   ],
+   "retrieved_at": "2026-12-06T21:01:07Z",
+   "method": "signed-in cloud browser (config-c) in-session fetch of lm-api-reads JSON"
+  },
+  {
+   "league": "Not a Dell",
+   "platform": "espn",
+   "source_urls": [
+    "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/segments/0/leagues/14911042?view=mRoster&view=mTeam&view=mSettings&view=mScoreboard"
+   ],
+   "retrieved_at": "2026-12-06T21:01:07Z",
+   "method": "signed-in cloud browser (config-c) in-session fetch of lm-api-reads JSON"
+  }
+ ],
+ "notes": [
+  "All eight owning rosters pulled fresh this run; no cached lineups.",
+  "Week confirmed via Sleeper state endpoint: week 13.",
+  "ESPN pulls via signed-in config-c read lease L-fuwkgxr34fd4op2yow7a5dhzbobrvq5b; site outcome success/found; lease released."
+ ]
+}

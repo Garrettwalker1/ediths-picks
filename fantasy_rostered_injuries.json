@@ -1,19 +1,19 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-02T09:04:00-06:00",
+  "generated_at": "2026-12-06T11:19:10-06:00",
   "week": 13,
   "coverage": {
     "league_count": 8,
-    "rostered_player_count": 107,
+    "rostered_player_count": 106,
     "source_status": "partial_x_unavailable",
-    "source_snapshot_at": "2026-12-02T09:04:00-06:00",
+    "source_snapshot_at": "2026-12-06T11:19:10-06:00",
     "x_note": "Public X unavailable; X coverage partial."
   },
   "sources": [
     {
-      "name": "Advisory provider roster tags; week-13 practice/injury reports not yet published",
-      "url": "https://www.jaguars.com/news/in-and-out-2026-week-12-hainsey-active-washington-and-tuten-inactive-for-titans-vs-jaguars",
-      "observed_at": "2026-12-02T09:04:00-06:00"
+      "name": "Advisory provider roster tags plus official team inactive reports for the named players",
+      "url": "https://www.packers.com/news/packers-saints-inactives-dec-6-2026",
+      "observed_at": "2026-12-06T11:19:10-06:00"
     }
   ],
   "players": [
@@ -43,15 +43,225 @@
       "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
       "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
     {
-      "player_id": "jonathantaylor",
-      "player_name": "Jonathan Taylor",
-      "team": "IND",
+      "player_id": "jonahcoleman",
+      "player_name": "Jonah Coleman",
+      "team": "DEN",
       "position": "RB",
+      "leagues": [
+        {
+          "id": "sleeper-1387915755609157632",
+          "name": "National Choochers Association",
+          "team_name": "Save This Team Netanyahu"
+        },
+        {
+          "id": "espn-1242450525",
+          "name": "O'Brien Fantasy Football",
+          "team_name": "Tennessee Tickle Monsters"
+        },
+        {
+          "id": "espn-416480692",
+          "name": "#HORNDOGS #DBAP 3.0",
+          "team_name": "We Ass"
+        }
+      ],
+      "rostered_league_names": [
+        "National Choochers Association",
+        "O'Brien Fantasy Football",
+        "#HORNDOGS #DBAP 3.0"
+      ],
+      "rostered_player_names": [
+        "Jonah Coleman"
+      ],
+      "injury_status": "ACTIVE",
+      "practice_status": null,
+      "game_status": null,
+      "headline": "ESPN Fantasy status: ACTIVE",
+      "detail": null,
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
+      "source_url": null,
+      "source_published_at": null,
+      "observed_at": "2026-12-06T11:19:10-06:00",
+      "stale": false,
+      "roster_count": 3
+    },
+    {
+      "player_id": "jordanmason",
+      "player_name": "Jordan Mason",
+      "team": "MIN",
+      "position": "RB",
+      "leagues": [
+        {
+          "id": "sleeper-1387915755609157632",
+          "name": "National Choochers Association",
+          "team_name": "Save This Team Netanyahu"
+        }
+      ],
+      "rostered_league_names": [
+        "National Choochers Association"
+      ],
+      "rostered_player_names": [
+        "Jordan Mason"
+      ],
+      "injury_status": null,
+      "practice_status": null,
+      "game_status": null,
+      "headline": "No injury flag in current ESPN Fantasy status",
+      "detail": null,
+      "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
+      "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
+      "source_published_at": null,
+      "observed_at": "2026-12-06T11:19:10-06:00",
+      "stale": false,
+      "roster_count": 1
+    },
+    {
+      "player_id": "rasheerice",
+      "player_name": "Rashee Rice",
+      "team": "KC",
+      "position": "WR",
+      "leagues": [
+        {
+          "id": "sleeper-1387915755609157632",
+          "name": "National Choochers Association",
+          "team_name": "Save This Team Netanyahu"
+        },
+        {
+          "id": "sleeper-1389357500502917120",
+          "name": "Billions ",
+          "team_name": "Dicker? I Barely Know Her"
+        }
+      ],
+      "rostered_league_names": [
+        "National Choochers Association",
+        "Billions "
+      ],
+      "rostered_player_names": [
+        "Rashee Rice"
+      ],
+      "injury_status": null,
+      "practice_status": null,
+      "game_status": null,
+      "headline": "No injury flag in current ESPN Fantasy status",
+      "detail": null,
+      "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
+      "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
+      "source_published_at": null,
+      "observed_at": "2026-12-06T11:19:10-06:00",
+      "stale": false,
+      "roster_count": 2
+    },
+    {
+      "player_id": "tetairoamcmillan",
+      "player_name": "Tetairoa McMillan",
+      "team": "CAR",
+      "position": "WR",
+      "leagues": [
+        {
+          "id": "sleeper-1387915755609157632",
+          "name": "National Choochers Association",
+          "team_name": "Save This Team Netanyahu"
+        },
+        {
+          "id": "sleeper-1395822791856525312",
+          "name": "FTB Fantasy Re-Draft",
+          "team_name": "garrettwalker1"
+        }
+      ],
+      "rostered_league_names": [
+        "National Choochers Association",
+        "FTB Fantasy Re-Draft"
+      ],
+      "rostered_player_names": [
+        "Tetairoa McMillan"
+      ],
+      "injury_status": null,
+      "practice_status": null,
+      "game_status": null,
+      "headline": "No injury flag in current ESPN Fantasy status",
+      "detail": null,
+      "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
+      "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
+      "source_published_at": null,
+      "observed_at": "2026-12-06T11:19:10-06:00",
+      "stale": false,
+      "roster_count": 2
+    },
+    {
+      "player_id": "haroldfannin",
+      "player_name": "Harold Fannin Jr.",
+      "team": "CLE",
+      "position": "TE",
+      "leagues": [
+        {
+          "id": "sleeper-1387915755609157632",
+          "name": "National Choochers Association",
+          "team_name": "Save This Team Netanyahu"
+        },
+        {
+          "id": "espn-14911042",
+          "name": "Not a Dell Fantasy League ",
+          "team_name": "Lisan Al-Caleb"
+        }
+      ],
+      "rostered_league_names": [
+        "National Choochers Association",
+        "Not a Dell Fantasy League "
+      ],
+      "rostered_player_names": [
+        "Harold Fannin Jr."
+      ],
+      "injury_status": "ACTIVE",
+      "practice_status": null,
+      "game_status": null,
+      "headline": "ESPN Fantasy status: ACTIVE",
+      "detail": null,
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
+      "source_url": null,
+      "source_published_at": null,
+      "observed_at": "2026-12-06T11:19:10-06:00",
+      "stale": false,
+      "roster_count": 2
+    },
+    {
+      "player_id": "jordyntyson",
+      "player_name": "Jordyn Tyson",
+      "team": "NO",
+      "position": "WR",
+      "leagues": [
+        {
+          "id": "sleeper-1387915755609157632",
+          "name": "National Choochers Association",
+          "team_name": "Save This Team Netanyahu"
+        }
+      ],
+      "rostered_league_names": [
+        "National Choochers Association"
+      ],
+      "rostered_player_names": [
+        "Jordyn Tyson"
+      ],
+      "injury_status": null,
+      "practice_status": null,
+      "game_status": null,
+      "headline": "No injury flag in current ESPN Fantasy status",
+      "detail": null,
+      "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
+      "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
+      "source_published_at": null,
+      "observed_at": "2026-12-06T11:19:10-06:00",
+      "stale": false,
+      "roster_count": 1
+    },
+    {
+      "player_id": "romeodoubs",
+      "player_name": "Romeo Doubs",
+      "team": "NE",
+      "position": "WR",
       "leagues": [
         {
           "id": "sleeper-1387915755609157632",
@@ -69,7 +279,43 @@
         "For The Boys: Fantasy"
       ],
       "rostered_player_names": [
-        "Jonathan Taylor"
+        "Romeo Doubs"
+      ],
+      "injury_status": "Questionable",
+      "practice_status": null,
+      "game_status": null,
+      "headline": "ESPN Fantasy status: Questionable",
+      "detail": null,
+      "source_name": "Sleeper advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
+      "source_url": null,
+      "source_published_at": null,
+      "observed_at": "2026-12-06T11:19:10-06:00",
+      "stale": false,
+      "roster_count": 2
+    },
+    {
+      "player_id": "brandonaubrey",
+      "player_name": "Brandon Aubrey",
+      "team": "DAL",
+      "position": "K",
+      "leagues": [
+        {
+          "id": "sleeper-1387915755609157632",
+          "name": "National Choochers Association",
+          "team_name": "Save This Team Netanyahu"
+        },
+        {
+          "id": "sleeper-1395822791856525312",
+          "name": "FTB Fantasy Re-Draft",
+          "team_name": "garrettwalker1"
+        }
+      ],
+      "rostered_league_names": [
+        "National Choochers Association",
+        "FTB Fantasy Re-Draft"
+      ],
+      "rostered_player_names": [
+        "Brandon Aubrey"
       ],
       "injury_status": null,
       "practice_status": null,
@@ -79,9 +325,153 @@
       "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
       "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 2
+    },
+    {
+      "player_id": "sea",
+      "player_name": "SEA",
+      "team": "SEA",
+      "position": "DEF",
+      "leagues": [
+        {
+          "id": "sleeper-1387915755609157632",
+          "name": "National Choochers Association",
+          "team_name": "Save This Team Netanyahu"
+        },
+        {
+          "id": "sleeper-1395822791856525312",
+          "name": "FTB Fantasy Re-Draft",
+          "team_name": "garrettwalker1"
+        },
+        {
+          "id": "sleeper-1389357500502917120",
+          "name": "Billions ",
+          "team_name": "Dicker? I Barely Know Her"
+        }
+      ],
+      "rostered_league_names": [
+        "National Choochers Association",
+        "FTB Fantasy Re-Draft",
+        "Billions "
+      ],
+      "rostered_player_names": [
+        "SEA"
+      ],
+      "injury_status": null,
+      "practice_status": null,
+      "game_status": null,
+      "headline": "No injury flag in current ESPN Fantasy status",
+      "detail": null,
+      "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
+      "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
+      "source_published_at": null,
+      "observed_at": "2026-12-06T11:19:10-06:00",
+      "stale": false,
+      "roster_count": 3
+    },
+    {
+      "player_id": "tretucker",
+      "player_name": "Tre Tucker",
+      "team": "LV",
+      "position": "WR",
+      "leagues": [
+        {
+          "id": "sleeper-1387915755609157632",
+          "name": "National Choochers Association",
+          "team_name": "Save This Team Netanyahu"
+        },
+        {
+          "id": "sleeper-1389357500502917120",
+          "name": "Billions ",
+          "team_name": "Dicker? I Barely Know Her"
+        }
+      ],
+      "rostered_league_names": [
+        "National Choochers Association",
+        "Billions "
+      ],
+      "rostered_player_names": [
+        "Tre Tucker"
+      ],
+      "injury_status": null,
+      "practice_status": null,
+      "game_status": null,
+      "headline": "No injury flag in current ESPN Fantasy status",
+      "detail": null,
+      "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
+      "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
+      "source_published_at": null,
+      "observed_at": "2026-12-06T11:19:10-06:00",
+      "stale": false,
+      "roster_count": 2
+    },
+    {
+      "player_id": "braelonallen",
+      "player_name": "Braelon Allen",
+      "team": "NYJ",
+      "position": "RB",
+      "leagues": [
+        {
+          "id": "sleeper-1387915755609157632",
+          "name": "National Choochers Association",
+          "team_name": "Save This Team Netanyahu"
+        },
+        {
+          "id": "sleeper-1395822791856525312",
+          "name": "FTB Fantasy Re-Draft",
+          "team_name": "garrettwalker1"
+        }
+      ],
+      "rostered_league_names": [
+        "National Choochers Association",
+        "FTB Fantasy Re-Draft"
+      ],
+      "rostered_player_names": [
+        "Braelon Allen"
+      ],
+      "injury_status": null,
+      "practice_status": null,
+      "game_status": null,
+      "headline": "No injury flag in current ESPN Fantasy status",
+      "detail": null,
+      "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
+      "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
+      "source_published_at": null,
+      "observed_at": "2026-12-06T11:19:10-06:00",
+      "stale": false,
+      "roster_count": 2
+    },
+    {
+      "player_id": "adonaimitchell",
+      "player_name": "Adonai Mitchell",
+      "team": "NYJ",
+      "position": "WR",
+      "leagues": [
+        {
+          "id": "sleeper-1387915755609157632",
+          "name": "National Choochers Association",
+          "team_name": "Save This Team Netanyahu"
+        }
+      ],
+      "rostered_league_names": [
+        "National Choochers Association"
+      ],
+      "rostered_player_names": [
+        "Adonai Mitchell"
+      ],
+      "injury_status": null,
+      "practice_status": null,
+      "game_status": null,
+      "headline": "No injury flag in current ESPN Fantasy status",
+      "detail": null,
+      "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
+      "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
+      "source_published_at": null,
+      "observed_at": "2026-12-06T11:19:10-06:00",
+      "stale": false,
+      "roster_count": 1
     },
     {
       "player_id": "emmettjohnson",
@@ -124,384 +514,18 @@
       "game_status": null,
       "headline": "ESPN Fantasy status: ACTIVE",
       "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 4
     },
     {
-      "player_id": "rasheerice",
-      "player_name": "Rashee Rice",
-      "team": "KC",
-      "position": "WR",
-      "leagues": [
-        {
-          "id": "sleeper-1387915755609157632",
-          "name": "National Choochers Association",
-          "team_name": "Save This Team Netanyahu"
-        },
-        {
-          "id": "sleeper-1389357500502917120",
-          "name": "Billions ",
-          "team_name": "Dicker? I Barely Know Her"
-        }
-      ],
-      "rostered_league_names": [
-        "National Choochers Association",
-        "Billions "
-      ],
-      "rostered_player_names": [
-        "Rashee Rice"
-      ],
-      "injury_status": null,
-      "practice_status": null,
-      "game_status": null,
-      "headline": "No injury flag in current ESPN Fantasy status",
-      "detail": null,
-      "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
-      "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
-      "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
-      "stale": false,
-      "roster_count": 2
-    },
-    {
-      "player_id": "tetairoamcmillan",
-      "player_name": "Tetairoa McMillan",
-      "team": "CAR",
-      "position": "WR",
-      "leagues": [
-        {
-          "id": "sleeper-1387915755609157632",
-          "name": "National Choochers Association",
-          "team_name": "Save This Team Netanyahu"
-        },
-        {
-          "id": "sleeper-1395822791856525312",
-          "name": "FTB Fantasy Re-Draft",
-          "team_name": "garrettwalker1"
-        }
-      ],
-      "rostered_league_names": [
-        "National Choochers Association",
-        "FTB Fantasy Re-Draft"
-      ],
-      "rostered_player_names": [
-        "Tetairoa McMillan"
-      ],
-      "injury_status": null,
-      "practice_status": null,
-      "game_status": null,
-      "headline": "No injury flag in current ESPN Fantasy status",
-      "detail": null,
-      "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
-      "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
-      "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
-      "stale": false,
-      "roster_count": 2
-    },
-    {
-      "player_id": "haroldfannin",
-      "player_name": "Harold Fannin Jr.",
-      "team": "CLE",
-      "position": "TE",
-      "leagues": [
-        {
-          "id": "sleeper-1387915755609157632",
-          "name": "National Choochers Association",
-          "team_name": "Save This Team Netanyahu"
-        },
-        {
-          "id": "espn-14911042",
-          "name": "Not a Dell Fantasy League ",
-          "team_name": "Lisan Al-Caleb"
-        }
-      ],
-      "rostered_league_names": [
-        "National Choochers Association",
-        "Not a Dell Fantasy League "
-      ],
-      "rostered_player_names": [
-        "Harold Fannin Jr."
-      ],
-      "injury_status": "ACTIVE",
-      "practice_status": null,
-      "game_status": null,
-      "headline": "ESPN Fantasy status: ACTIVE",
-      "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
-      "source_url": null,
-      "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
-      "stale": false,
-      "roster_count": 2
-    },
-    {
-      "player_id": "jordyntyson",
-      "player_name": "Jordyn Tyson",
-      "team": "NO",
-      "position": "WR",
-      "leagues": [
-        {
-          "id": "sleeper-1387915755609157632",
-          "name": "National Choochers Association",
-          "team_name": "Save This Team Netanyahu"
-        }
-      ],
-      "rostered_league_names": [
-        "National Choochers Association"
-      ],
-      "rostered_player_names": [
-        "Jordyn Tyson"
-      ],
-      "injury_status": null,
-      "practice_status": null,
-      "game_status": null,
-      "headline": "No injury flag in current ESPN Fantasy status",
-      "detail": null,
-      "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
-      "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
-      "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
-      "stale": false,
-      "roster_count": 1
-    },
-    {
-      "player_id": "jonahcoleman",
-      "player_name": "Jonah Coleman",
-      "team": "DEN",
+      "player_id": "jonathantaylor",
+      "player_name": "Jonathan Taylor",
+      "team": "IND",
       "position": "RB",
-      "leagues": [
-        {
-          "id": "sleeper-1387915755609157632",
-          "name": "National Choochers Association",
-          "team_name": "Save This Team Netanyahu"
-        },
-        {
-          "id": "espn-1242450525",
-          "name": "O'Brien Fantasy Football",
-          "team_name": "Tennessee Tickle Monsters"
-        },
-        {
-          "id": "espn-416480692",
-          "name": "#HORNDOGS #DBAP 3.0",
-          "team_name": "We Ass"
-        }
-      ],
-      "rostered_league_names": [
-        "National Choochers Association",
-        "O'Brien Fantasy Football",
-        "#HORNDOGS #DBAP 3.0"
-      ],
-      "rostered_player_names": [
-        "Jonah Coleman"
-      ],
-      "injury_status": "ACTIVE",
-      "practice_status": null,
-      "game_status": null,
-      "headline": "ESPN Fantasy status: ACTIVE",
-      "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
-      "source_url": null,
-      "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
-      "stale": false,
-      "roster_count": 3
-    },
-    {
-      "player_id": "brandonaubrey",
-      "player_name": "Brandon Aubrey",
-      "team": "DAL",
-      "position": "K",
-      "leagues": [
-        {
-          "id": "sleeper-1387915755609157632",
-          "name": "National Choochers Association",
-          "team_name": "Save This Team Netanyahu"
-        },
-        {
-          "id": "sleeper-1395822791856525312",
-          "name": "FTB Fantasy Re-Draft",
-          "team_name": "garrettwalker1"
-        }
-      ],
-      "rostered_league_names": [
-        "National Choochers Association",
-        "FTB Fantasy Re-Draft"
-      ],
-      "rostered_player_names": [
-        "Brandon Aubrey"
-      ],
-      "injury_status": null,
-      "practice_status": null,
-      "game_status": null,
-      "headline": "No injury flag in current ESPN Fantasy status",
-      "detail": null,
-      "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
-      "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
-      "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
-      "stale": false,
-      "roster_count": 2
-    },
-    {
-      "player_id": "sea",
-      "player_name": "SEA",
-      "team": "SEA",
-      "position": "DEF",
-      "leagues": [
-        {
-          "id": "sleeper-1387915755609157632",
-          "name": "National Choochers Association",
-          "team_name": "Save This Team Netanyahu"
-        },
-        {
-          "id": "sleeper-1395822791856525312",
-          "name": "FTB Fantasy Re-Draft",
-          "team_name": "garrettwalker1"
-        },
-        {
-          "id": "sleeper-1389357500502917120",
-          "name": "Billions ",
-          "team_name": "Dicker? I Barely Know Her"
-        }
-      ],
-      "rostered_league_names": [
-        "National Choochers Association",
-        "FTB Fantasy Re-Draft",
-        "Billions "
-      ],
-      "rostered_player_names": [
-        "SEA"
-      ],
-      "injury_status": null,
-      "practice_status": null,
-      "game_status": null,
-      "headline": "No injury flag in current ESPN Fantasy status",
-      "detail": null,
-      "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
-      "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
-      "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
-      "stale": false,
-      "roster_count": 3
-    },
-    {
-      "player_id": "tretucker",
-      "player_name": "Tre Tucker",
-      "team": "LV",
-      "position": "WR",
-      "leagues": [
-        {
-          "id": "sleeper-1387915755609157632",
-          "name": "National Choochers Association",
-          "team_name": "Save This Team Netanyahu"
-        },
-        {
-          "id": "sleeper-1389357500502917120",
-          "name": "Billions ",
-          "team_name": "Dicker? I Barely Know Her"
-        }
-      ],
-      "rostered_league_names": [
-        "National Choochers Association",
-        "Billions "
-      ],
-      "rostered_player_names": [
-        "Tre Tucker"
-      ],
-      "injury_status": null,
-      "practice_status": null,
-      "game_status": null,
-      "headline": "No injury flag in current ESPN Fantasy status",
-      "detail": null,
-      "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
-      "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
-      "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
-      "stale": false,
-      "roster_count": 2
-    },
-    {
-      "player_id": "braelonallen",
-      "player_name": "Braelon Allen",
-      "team": "NYJ",
-      "position": "RB",
-      "leagues": [
-        {
-          "id": "sleeper-1387915755609157632",
-          "name": "National Choochers Association",
-          "team_name": "Save This Team Netanyahu"
-        },
-        {
-          "id": "sleeper-1395822791856525312",
-          "name": "FTB Fantasy Re-Draft",
-          "team_name": "garrettwalker1"
-        },
-        {
-          "id": "espn-416480692",
-          "name": "#HORNDOGS #DBAP 3.0",
-          "team_name": "We Ass"
-        }
-      ],
-      "rostered_league_names": [
-        "National Choochers Association",
-        "FTB Fantasy Re-Draft",
-        "#HORNDOGS #DBAP 3.0"
-      ],
-      "rostered_player_names": [
-        "Braelon Allen"
-      ],
-      "injury_status": "ACTIVE",
-      "practice_status": null,
-      "game_status": null,
-      "headline": "ESPN Fantasy status: ACTIVE",
-      "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
-      "source_url": null,
-      "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
-      "stale": false,
-      "roster_count": 3
-    },
-    {
-      "player_id": "adonaimitchell",
-      "player_name": "Adonai Mitchell",
-      "team": "NYJ",
-      "position": "WR",
-      "leagues": [
-        {
-          "id": "sleeper-1387915755609157632",
-          "name": "National Choochers Association",
-          "team_name": "Save This Team Netanyahu"
-        }
-      ],
-      "rostered_league_names": [
-        "National Choochers Association"
-      ],
-      "rostered_player_names": [
-        "Adonai Mitchell"
-      ],
-      "injury_status": null,
-      "practice_status": null,
-      "game_status": null,
-      "headline": "No injury flag in current ESPN Fantasy status",
-      "detail": null,
-      "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
-      "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
-      "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
-      "stale": false,
-      "roster_count": 1
-    },
-    {
-      "player_id": "romeodoubs",
-      "player_name": "Romeo Doubs",
-      "team": "NE",
-      "position": "WR",
       "leagues": [
         {
           "id": "sleeper-1387915755609157632",
@@ -519,79 +543,19 @@
         "For The Boys: Fantasy"
       ],
       "rostered_player_names": [
-        "Romeo Doubs"
+        "Jonathan Taylor"
       ],
-      "injury_status": "IR",
+      "injury_status": null,
       "practice_status": null,
       "game_status": null,
-      "headline": "ESPN Fantasy status: IR",
+      "headline": "No injury flag in current ESPN Fantasy status",
       "detail": null,
-      "source_name": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
-      "source_url": null,
+      "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
+      "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 2
-    },
-    {
-      "player_id": "chigokonkwo",
-      "player_name": "Chig Okonkwo",
-      "team": "WAS",
-      "position": "TE",
-      "leagues": [
-        {
-          "id": "sleeper-1387915755609157632",
-          "name": "National Choochers Association",
-          "team_name": "Save This Team Netanyahu"
-        }
-      ],
-      "rostered_league_names": [
-        "National Choochers Association"
-      ],
-      "rostered_player_names": [
-        "Chig Okonkwo"
-      ],
-      "injury_status": null,
-      "practice_status": null,
-      "game_status": null,
-      "headline": "No injury flag in current ESPN Fantasy status",
-      "detail": null,
-      "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
-      "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
-      "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
-      "stale": false,
-      "roster_count": 1
-    },
-    {
-      "player_id": "jordanmason",
-      "player_name": "Jordan Mason",
-      "team": "MIN",
-      "position": "RB",
-      "leagues": [
-        {
-          "id": "sleeper-1387915755609157632",
-          "name": "National Choochers Association",
-          "team_name": "Save This Team Netanyahu"
-        }
-      ],
-      "rostered_league_names": [
-        "National Choochers Association"
-      ],
-      "rostered_player_names": [
-        "Jordan Mason"
-      ],
-      "injury_status": null,
-      "practice_status": null,
-      "game_status": null,
-      "headline": "No injury flag in current ESPN Fantasy status",
-      "detail": null,
-      "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
-      "source_url": "https://api.sleeper.app/v1/league/1387915755609157632/rosters",
-      "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
-      "stale": false,
-      "roster_count": 1
     },
     {
       "player_id": "cjstroud",
@@ -628,12 +592,42 @@
       "game_status": null,
       "headline": "ESPN Fantasy status: ACTIVE",
       "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 3
+    },
+    {
+      "player_id": "saquonbarkley",
+      "player_name": "Saquon Barkley",
+      "team": "PHI",
+      "position": "RB",
+      "leagues": [
+        {
+          "id": "sleeper-1395822791856525312",
+          "name": "FTB Fantasy Re-Draft",
+          "team_name": "garrettwalker1"
+        }
+      ],
+      "rostered_league_names": [
+        "FTB Fantasy Re-Draft"
+      ],
+      "rostered_player_names": [
+        "Saquon Barkley"
+      ],
+      "injury_status": null,
+      "practice_status": null,
+      "game_status": null,
+      "headline": "No injury flag in current ESPN Fantasy status",
+      "detail": null,
+      "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
+      "source_url": "https://api.sleeper.app/v1/league/1395822791856525312/rosters",
+      "source_published_at": null,
+      "observed_at": "2026-12-06T11:19:10-06:00",
+      "stale": false,
+      "roster_count": 1
     },
     {
       "player_id": "ricodowdle",
@@ -664,10 +658,10 @@
       "game_status": null,
       "headline": "ESPN Fantasy status: ACTIVE",
       "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 2
     },
@@ -700,10 +694,10 @@
       "game_status": null,
       "headline": "ESPN Fantasy status: ACTIVE",
       "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 2
     },
@@ -733,199 +727,7 @@
       "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
       "source_url": "https://api.sleeper.app/v1/league/1395822791856525312/rosters",
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
-      "stale": false,
-      "roster_count": 1
-    },
-    {
-      "player_id": "saquonbarkley",
-      "player_name": "Saquon Barkley",
-      "team": "PHI",
-      "position": "RB",
-      "leagues": [
-        {
-          "id": "sleeper-1395822791856525312",
-          "name": "FTB Fantasy Re-Draft",
-          "team_name": "garrettwalker1"
-        }
-      ],
-      "rostered_league_names": [
-        "FTB Fantasy Re-Draft"
-      ],
-      "rostered_player_names": [
-        "Saquon Barkley"
-      ],
-      "injury_status": "Questionable",
-      "practice_status": null,
-      "game_status": null,
-      "headline": "ESPN Fantasy status: Questionable",
-      "detail": "Stale tag - PHI played Thursday (final).",
-      "source_name": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
-      "source_url": null,
-      "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
-      "stale": false,
-      "roster_count": 1
-    },
-    {
-      "player_id": "tylerallgeier",
-      "player_name": "Tyler Allgeier",
-      "team": "ARI",
-      "position": "RB",
-      "leagues": [
-        {
-          "id": "sleeper-1395822791856525312",
-          "name": "FTB Fantasy Re-Draft",
-          "team_name": "garrettwalker1"
-        }
-      ],
-      "rostered_league_names": [
-        "FTB Fantasy Re-Draft"
-      ],
-      "rostered_player_names": [
-        "Tyler Allgeier"
-      ],
-      "injury_status": null,
-      "practice_status": null,
-      "game_status": null,
-      "headline": "No injury flag in current ESPN Fantasy status",
-      "detail": null,
-      "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
-      "source_url": "https://api.sleeper.app/v1/league/1395822791856525312/rosters",
-      "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
-      "stale": false,
-      "roster_count": 1
-    },
-    {
-      "player_id": "cin",
-      "player_name": "CIN",
-      "team": "CIN",
-      "position": "DEF",
-      "leagues": [
-        {
-          "id": "sleeper-1395822791856525312",
-          "name": "FTB Fantasy Re-Draft",
-          "team_name": "garrettwalker1"
-        }
-      ],
-      "rostered_league_names": [
-        "FTB Fantasy Re-Draft"
-      ],
-      "rostered_player_names": [
-        "CIN"
-      ],
-      "injury_status": null,
-      "practice_status": null,
-      "game_status": null,
-      "headline": "No injury flag in current ESPN Fantasy status",
-      "detail": null,
-      "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
-      "source_url": "https://api.sleeper.app/v1/league/1395822791856525312/rosters",
-      "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
-      "stale": false,
-      "roster_count": 1
-    },
-    {
-      "player_id": "xavierworthy",
-      "player_name": "Xavier Worthy",
-      "team": "KC",
-      "position": "WR",
-      "leagues": [
-        {
-          "id": "sleeper-1395822791856525312",
-          "name": "FTB Fantasy Re-Draft",
-          "team_name": "garrettwalker1"
-        }
-      ],
-      "rostered_league_names": [
-        "FTB Fantasy Re-Draft"
-      ],
-      "rostered_player_names": [
-        "Xavier Worthy"
-      ],
-      "injury_status": null,
-      "practice_status": null,
-      "game_status": null,
-      "headline": "No injury flag in current ESPN Fantasy status",
-      "detail": null,
-      "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
-      "source_url": "https://api.sleeper.app/v1/league/1395822791856525312/rosters",
-      "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
-      "stale": false,
-      "roster_count": 1
-    },
-    {
-      "player_id": "jadarianprice",
-      "player_name": "Jadarian Price",
-      "team": "SEA",
-      "position": "RB",
-      "leagues": [
-        {
-          "id": "sleeper-1395822791856525312",
-          "name": "FTB Fantasy Re-Draft",
-          "team_name": "garrettwalker1"
-        },
-        {
-          "id": "espn-184489982",
-          "name": "Dirty Mike and the Boys",
-          "team_name": "Save my Team Netanyahu"
-        },
-        {
-          "id": "espn-416480692",
-          "name": "#HORNDOGS #DBAP 3.0",
-          "team_name": "We Ass"
-        }
-      ],
-      "rostered_league_names": [
-        "FTB Fantasy Re-Draft",
-        "Dirty Mike and the Boys",
-        "#HORNDOGS #DBAP 3.0"
-      ],
-      "rostered_player_names": [
-        "Jadarian Price"
-      ],
-      "injury_status": "ACTIVE",
-      "practice_status": null,
-      "game_status": null,
-      "headline": "ESPN Fantasy status: ACTIVE",
-      "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
-      "source_url": null,
-      "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
-      "stale": false,
-      "roster_count": 3
-    },
-    {
-      "player_id": "dallasgoedert",
-      "player_name": "Dallas Goedert",
-      "team": "PHI",
-      "position": "TE",
-      "leagues": [
-        {
-          "id": "sleeper-1395822791856525312",
-          "name": "FTB Fantasy Re-Draft",
-          "team_name": "garrettwalker1"
-        }
-      ],
-      "rostered_league_names": [
-        "FTB Fantasy Re-Draft"
-      ],
-      "rostered_player_names": [
-        "Dallas Goedert"
-      ],
-      "injury_status": "Questionable",
-      "practice_status": null,
-      "game_status": null,
-      "headline": "ESPN Fantasy status: Questionable",
-      "detail": null,
-      "source_name": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
-      "source_url": null,
-      "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -955,7 +757,163 @@
       "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
       "source_url": "https://api.sleeper.app/v1/league/1395822791856525312/rosters",
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
+      "stale": false,
+      "roster_count": 1
+    },
+    {
+      "player_id": "tylerallgeier",
+      "player_name": "Tyler Allgeier",
+      "team": "ARI",
+      "position": "RB",
+      "leagues": [
+        {
+          "id": "sleeper-1395822791856525312",
+          "name": "FTB Fantasy Re-Draft",
+          "team_name": "garrettwalker1"
+        }
+      ],
+      "rostered_league_names": [
+        "FTB Fantasy Re-Draft"
+      ],
+      "rostered_player_names": [
+        "Tyler Allgeier"
+      ],
+      "injury_status": null,
+      "practice_status": null,
+      "game_status": null,
+      "headline": "No injury flag in current ESPN Fantasy status",
+      "detail": null,
+      "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
+      "source_url": "https://api.sleeper.app/v1/league/1395822791856525312/rosters",
+      "source_published_at": null,
+      "observed_at": "2026-12-06T11:19:10-06:00",
+      "stale": false,
+      "roster_count": 1
+    },
+    {
+      "player_id": "cin",
+      "player_name": "CIN",
+      "team": "CIN",
+      "position": "DEF",
+      "leagues": [
+        {
+          "id": "sleeper-1395822791856525312",
+          "name": "FTB Fantasy Re-Draft",
+          "team_name": "garrettwalker1"
+        }
+      ],
+      "rostered_league_names": [
+        "FTB Fantasy Re-Draft"
+      ],
+      "rostered_player_names": [
+        "CIN"
+      ],
+      "injury_status": null,
+      "practice_status": null,
+      "game_status": null,
+      "headline": "No injury flag in current ESPN Fantasy status",
+      "detail": null,
+      "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
+      "source_url": "https://api.sleeper.app/v1/league/1395822791856525312/rosters",
+      "source_published_at": null,
+      "observed_at": "2026-12-06T11:19:10-06:00",
+      "stale": false,
+      "roster_count": 1
+    },
+    {
+      "player_id": "xavierworthy",
+      "player_name": "Xavier Worthy",
+      "team": "KC",
+      "position": "WR",
+      "leagues": [
+        {
+          "id": "sleeper-1395822791856525312",
+          "name": "FTB Fantasy Re-Draft",
+          "team_name": "garrettwalker1"
+        }
+      ],
+      "rostered_league_names": [
+        "FTB Fantasy Re-Draft"
+      ],
+      "rostered_player_names": [
+        "Xavier Worthy"
+      ],
+      "injury_status": null,
+      "practice_status": null,
+      "game_status": null,
+      "headline": "No injury flag in current ESPN Fantasy status",
+      "detail": null,
+      "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
+      "source_url": "https://api.sleeper.app/v1/league/1395822791856525312/rosters",
+      "source_published_at": null,
+      "observed_at": "2026-12-06T11:19:10-06:00",
+      "stale": false,
+      "roster_count": 1
+    },
+    {
+      "player_id": "jadarianprice",
+      "player_name": "Jadarian Price",
+      "team": "SEA",
+      "position": "RB",
+      "leagues": [
+        {
+          "id": "sleeper-1395822791856525312",
+          "name": "FTB Fantasy Re-Draft",
+          "team_name": "garrettwalker1"
+        },
+        {
+          "id": "espn-416480692",
+          "name": "#HORNDOGS #DBAP 3.0",
+          "team_name": "We Ass"
+        }
+      ],
+      "rostered_league_names": [
+        "FTB Fantasy Re-Draft",
+        "#HORNDOGS #DBAP 3.0"
+      ],
+      "rostered_player_names": [
+        "Jadarian Price"
+      ],
+      "injury_status": "OUT",
+      "practice_status": null,
+      "game_status": null,
+      "headline": "ESPN Fantasy status: OUT",
+      "detail": null,
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
+      "source_url": null,
+      "source_published_at": null,
+      "observed_at": "2026-12-06T11:19:10-06:00",
+      "stale": false,
+      "roster_count": 2
+    },
+    {
+      "player_id": "dallasgoedert",
+      "player_name": "Dallas Goedert",
+      "team": "PHI",
+      "position": "TE",
+      "leagues": [
+        {
+          "id": "sleeper-1395822791856525312",
+          "name": "FTB Fantasy Re-Draft",
+          "team_name": "garrettwalker1"
+        }
+      ],
+      "rostered_league_names": [
+        "FTB Fantasy Re-Draft"
+      ],
+      "rostered_player_names": [
+        "Dallas Goedert"
+      ],
+      "injury_status": "Out",
+      "practice_status": null,
+      "game_status": null,
+      "headline": "ESPN Fantasy status: Out",
+      "detail": null,
+      "source_name": "Sleeper advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
+      "source_url": null,
+      "source_published_at": null,
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -985,9 +943,45 @@
       "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
       "source_url": "https://api.sleeper.app/v1/league/1389357500502917120/rosters",
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
+    },
+    {
+      "player_id": "zachcharbonnet",
+      "player_name": "Zach Charbonnet",
+      "team": "SEA",
+      "position": "RB",
+      "leagues": [
+        {
+          "id": "sleeper-1389357500502917120",
+          "name": "Billions ",
+          "team_name": "Dicker? I Barely Know Her"
+        },
+        {
+          "id": "sleeper-1386111628138782720",
+          "name": "For The Boys: Fantasy",
+          "team_name": "I Chase Young Kids"
+        }
+      ],
+      "rostered_league_names": [
+        "Billions ",
+        "For The Boys: Fantasy"
+      ],
+      "rostered_player_names": [
+        "Zach Charbonnet"
+      ],
+      "injury_status": null,
+      "practice_status": null,
+      "game_status": null,
+      "headline": "No injury flag in current ESPN Fantasy status",
+      "detail": null,
+      "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
+      "source_url": "https://api.sleeper.app/v1/league/1389357500502917120/rosters",
+      "source_published_at": null,
+      "observed_at": "2026-12-06T11:19:10-06:00",
+      "stale": false,
+      "roster_count": 2
     },
     {
       "player_id": "christianwatson",
@@ -1013,15 +1007,15 @@
       "rostered_player_names": [
         "Christian Watson"
       ],
-      "injury_status": "QUESTIONABLE",
+      "injury_status": "ACTIVE",
       "practice_status": null,
       "game_status": null,
-      "headline": "ESPN Fantasy status: QUESTIONABLE",
-      "detail": "Stale tag - GB played Wednesday (final).",
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+      "headline": "ESPN Fantasy status: ACTIVE",
+      "detail": null,
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 2
     },
@@ -1051,7 +1045,7 @@
       "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
       "source_url": "https://api.sleeper.app/v1/league/1389357500502917120/rosters",
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -1090,10 +1084,10 @@
       "game_status": null,
       "headline": "ESPN Fantasy status: ACTIVE",
       "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 3
     },
@@ -1132,10 +1126,10 @@
       "game_status": null,
       "headline": "ESPN Fantasy status: ACTIVE",
       "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 3
     },
@@ -1165,7 +1159,7 @@
       "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
       "source_url": "https://api.sleeper.app/v1/league/1389357500502917120/rosters",
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -1204,10 +1198,10 @@
       "game_status": null,
       "headline": "ESPN Fantasy status: ACTIVE",
       "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 3
     },
@@ -1237,7 +1231,7 @@
       "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
       "source_url": "https://api.sleeper.app/v1/league/1389357500502917120/rosters",
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -1264,10 +1258,10 @@
       "game_status": null,
       "headline": "ESPN Fantasy status: IR",
       "detail": null,
-      "source_name": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "Sleeper advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -1294,48 +1288,12 @@
       "game_status": null,
       "headline": "ESPN Fantasy status: IR",
       "detail": null,
-      "source_name": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "Sleeper advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
-    },
-    {
-      "player_id": "zachcharbonnet",
-      "player_name": "Zach Charbonnet",
-      "team": "SEA",
-      "position": "RB",
-      "leagues": [
-        {
-          "id": "sleeper-1389357500502917120",
-          "name": "Billions ",
-          "team_name": "Dicker? I Barely Know Her"
-        },
-        {
-          "id": "sleeper-1386111628138782720",
-          "name": "For The Boys: Fantasy",
-          "team_name": "I Chase Young Kids"
-        }
-      ],
-      "rostered_league_names": [
-        "Billions ",
-        "For The Boys: Fantasy"
-      ],
-      "rostered_player_names": [
-        "Zach Charbonnet"
-      ],
-      "injury_status": null,
-      "practice_status": null,
-      "game_status": null,
-      "headline": "No injury flag in current ESPN Fantasy status",
-      "detail": null,
-      "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
-      "source_url": "https://api.sleeper.app/v1/league/1389357500502917120/rosters",
-      "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
-      "stale": false,
-      "roster_count": 2
     },
     {
       "player_id": "joeburrow",
@@ -1355,15 +1313,15 @@
       "rostered_player_names": [
         "Joe Burrow"
       ],
-      "injury_status": "Questionable",
+      "injury_status": null,
       "practice_status": null,
       "game_status": null,
-      "headline": "ESPN Fantasy status: Questionable",
+      "headline": "No injury flag in current ESPN Fantasy status",
       "detail": null,
-      "source_name": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
-      "source_url": null,
+      "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
+      "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -1393,7 +1351,7 @@
       "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
       "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -1426,10 +1384,10 @@
       "game_status": null,
       "headline": "ESPN Fantasy status: ACTIVE",
       "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 2
     },
@@ -1459,7 +1417,7 @@
       "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
       "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -1489,7 +1447,7 @@
       "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
       "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -1519,7 +1477,7 @@
       "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
       "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -1549,7 +1507,7 @@
       "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
       "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -1579,7 +1537,7 @@
       "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
       "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -1609,7 +1567,7 @@
       "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
       "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -1639,7 +1597,7 @@
       "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
       "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -1661,15 +1619,15 @@
       "rostered_player_names": [
         "Jalen McMillan"
       ],
-      "injury_status": "IR",
+      "injury_status": null,
       "practice_status": null,
       "game_status": null,
-      "headline": "ESPN Fantasy status: IR",
+      "headline": "No injury flag in current ESPN Fantasy status",
       "detail": null,
-      "source_name": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
-      "source_url": null,
+      "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
+      "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -1691,15 +1649,15 @@
       "rostered_player_names": [
         "Xavier Legette"
       ],
-      "injury_status": null,
+      "injury_status": "IR",
       "practice_status": null,
       "game_status": null,
-      "headline": "No injury flag in current ESPN Fantasy status",
+      "headline": "ESPN Fantasy status: IR",
       "detail": null,
-      "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
-      "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
+      "source_name": "Sleeper advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
+      "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -1729,7 +1687,7 @@
       "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
       "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -1759,7 +1717,7 @@
       "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
       "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -1789,7 +1747,7 @@
       "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
       "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -1816,10 +1774,10 @@
       "game_status": null,
       "headline": "ESPN Fantasy status: IR",
       "detail": null,
-      "source_name": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "Sleeper advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -1841,15 +1799,15 @@
       "rostered_player_names": [
         "Jimmy Horn Jr."
       ],
-      "injury_status": null,
+      "injury_status": "Out",
       "practice_status": null,
       "game_status": null,
-      "headline": "No injury flag in current ESPN Fantasy status",
+      "headline": "ESPN Fantasy status: Out",
       "detail": null,
-      "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
-      "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
+      "source_name": "Sleeper advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
+      "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -1879,7 +1837,7 @@
       "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
       "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -1901,15 +1859,15 @@
       "rostered_player_names": [
         "Garrett Nussmeier"
       ],
-      "injury_status": null,
+      "injury_status": "Out",
       "practice_status": null,
       "game_status": null,
-      "headline": "No injury flag in current ESPN Fantasy status",
+      "headline": "ESPN Fantasy status: Out",
       "detail": null,
-      "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
-      "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
+      "source_name": "Sleeper advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
+      "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -1939,7 +1897,7 @@
       "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
       "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -1969,7 +1927,7 @@
       "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
       "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -1991,15 +1949,15 @@
       "rostered_player_names": [
         "Tyler Higbee"
       ],
-      "injury_status": "Questionable",
+      "injury_status": null,
       "practice_status": null,
       "game_status": null,
-      "headline": "ESPN Fantasy status: Questionable",
+      "headline": "No injury flag in current ESPN Fantasy status",
       "detail": null,
-      "source_name": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
-      "source_url": null,
+      "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
+      "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -2038,10 +1996,10 @@
       "game_status": null,
       "headline": "ESPN Fantasy status: INJURY_RESERVE",
       "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 3
     },
@@ -2068,10 +2026,10 @@
       "game_status": null,
       "headline": "ESPN Fantasy status: IR",
       "detail": null,
-      "source_name": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "Sleeper advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -2098,10 +2056,10 @@
       "game_status": null,
       "headline": "ESPN Fantasy status: IR",
       "detail": null,
-      "source_name": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "Sleeper advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -2128,10 +2086,10 @@
       "game_status": null,
       "headline": "ESPN Fantasy status: IR",
       "detail": null,
-      "source_name": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "Sleeper advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -2153,15 +2111,15 @@
       "rostered_player_names": [
         "Keaton Mitchell"
       ],
-      "injury_status": "Questionable",
+      "injury_status": null,
       "practice_status": null,
       "game_status": null,
-      "headline": "ESPN Fantasy status: Questionable",
+      "headline": "No injury flag in current ESPN Fantasy status",
       "detail": null,
-      "source_name": "Sleeper advisory roster tag (week-12 carryover), not official game clearance",
-      "source_url": null,
+      "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
+      "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -2191,7 +2149,7 @@
       "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
       "source_url": "https://api.sleeper.app/v1/league/1386111628138782720/rosters",
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -2218,10 +2176,10 @@
       "game_status": null,
       "headline": "ESPN Fantasy status: ACTIVE",
       "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -2248,40 +2206,10 @@
       "game_status": null,
       "headline": "ESPN Fantasy status: ACTIVE",
       "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
-      "stale": false,
-      "roster_count": 1
-    },
-    {
-      "player_id": "tylerwarren",
-      "player_name": "Tyler Warren",
-      "team": "IND",
-      "position": "TE",
-      "leagues": [
-        {
-          "id": "espn-184489982",
-          "name": "Dirty Mike and the Boys",
-          "team_name": "Save my Team Netanyahu"
-        }
-      ],
-      "rostered_league_names": [
-        "Dirty Mike and the Boys"
-      ],
-      "rostered_player_names": [
-        "Tyler Warren"
-      ],
-      "injury_status": "ACTIVE",
-      "practice_status": null,
-      "game_status": null,
-      "headline": "ESPN Fantasy status: ACTIVE",
-      "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
-      "source_url": null,
-      "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -2315,17 +2243,53 @@
       "rostered_player_names": [
         "Caleb Williams"
       ],
-      "injury_status": "QUESTIONABLE",
+      "injury_status": "ACTIVE",
       "practice_status": null,
       "game_status": null,
-      "headline": "ESPN Fantasy status: QUESTIONABLE",
-      "detail": "Stale tag - CHI played Thursday (final).",
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+      "headline": "ESPN Fantasy status: ACTIVE",
+      "detail": null,
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 3
+    },
+    {
+      "player_id": "jacorycroskeymerritt",
+      "player_name": "Jacory Croskey-Merritt",
+      "team": "WSH",
+      "position": "RB",
+      "leagues": [
+        {
+          "id": "espn-184489982",
+          "name": "Dirty Mike and the Boys",
+          "team_name": "Save my Team Netanyahu"
+        },
+        {
+          "id": "espn-416480692",
+          "name": "#HORNDOGS #DBAP 3.0",
+          "team_name": "We Ass"
+        }
+      ],
+      "rostered_league_names": [
+        "Dirty Mike and the Boys",
+        "#HORNDOGS #DBAP 3.0"
+      ],
+      "rostered_player_names": [
+        "Jacory Croskey-Merritt"
+      ],
+      "injury_status": "ACTIVE",
+      "practice_status": null,
+      "game_status": null,
+      "headline": "ESPN Fantasy status: ACTIVE",
+      "detail": null,
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
+      "source_url": null,
+      "source_published_at": null,
+      "observed_at": "2026-12-06T11:19:10-06:00",
+      "stale": false,
+      "roster_count": 2
     },
     {
       "player_id": "broncosdst",
@@ -2353,7 +2317,7 @@
       "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
       "source_url": "https://fantasy.espn.com/football/team?leagueId=184489982&teamId=1&seasonId=2026",
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -2386,18 +2350,18 @@
       "game_status": null,
       "headline": "ESPN Fantasy status: ACTIVE",
       "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 2
     },
     {
-      "player_id": "joshcameron",
-      "player_name": "Josh Cameron",
-      "team": "JAX",
-      "position": null,
+      "player_id": "ajbarner",
+      "player_name": "AJ Barner",
+      "team": "SEA",
+      "position": "TE",
       "leagues": [
         {
           "id": "espn-184489982",
@@ -2409,17 +2373,47 @@
         "Dirty Mike and the Boys"
       ],
       "rostered_player_names": [
-        "Josh Cameron"
+        "AJ Barner"
       ],
       "injury_status": "ACTIVE",
       "practice_status": null,
       "game_status": null,
       "headline": "ESPN Fantasy status: ACTIVE",
       "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
+      "stale": false,
+      "roster_count": 1
+    },
+    {
+      "player_id": "tylerwarren",
+      "player_name": "Tyler Warren",
+      "team": "IND",
+      "position": "TE",
+      "leagues": [
+        {
+          "id": "espn-184489982",
+          "name": "Dirty Mike and the Boys",
+          "team_name": "Save my Team Netanyahu"
+        }
+      ],
+      "rostered_league_names": [
+        "Dirty Mike and the Boys"
+      ],
+      "rostered_player_names": [
+        "Tyler Warren"
+      ],
+      "injury_status": "ACTIVE",
+      "practice_status": null,
+      "game_status": null,
+      "headline": "ESPN Fantasy status: ACTIVE",
+      "detail": null,
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
+      "source_url": null,
+      "source_published_at": null,
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -2446,10 +2440,10 @@
       "game_status": null,
       "headline": "ESPN Fantasy status: ACTIVE",
       "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -2488,48 +2482,12 @@
       "game_status": null,
       "headline": "ESPN Fantasy status: ACTIVE",
       "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 3
-    },
-    {
-      "player_id": "jacorycroskeymerritt",
-      "player_name": "Jacory Croskey-Merritt",
-      "team": "WSH",
-      "position": "RB",
-      "leagues": [
-        {
-          "id": "espn-184489982",
-          "name": "Dirty Mike and the Boys",
-          "team_name": "Save my Team Netanyahu"
-        },
-        {
-          "id": "espn-416480692",
-          "name": "#HORNDOGS #DBAP 3.0",
-          "team_name": "We Ass"
-        }
-      ],
-      "rostered_league_names": [
-        "Dirty Mike and the Boys",
-        "#HORNDOGS #DBAP 3.0"
-      ],
-      "rostered_player_names": [
-        "Jacory Croskey-Merritt"
-      ],
-      "injury_status": "ACTIVE",
-      "practice_status": null,
-      "game_status": null,
-      "headline": "ESPN Fantasy status: ACTIVE",
-      "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
-      "source_url": null,
-      "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
-      "stale": false,
-      "roster_count": 2
     },
     {
       "player_id": "bryceyoung",
@@ -2554,10 +2512,10 @@
       "game_status": null,
       "headline": "ESPN Fantasy status: ACTIVE",
       "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -2584,18 +2542,18 @@
       "game_status": null,
       "headline": "ESPN Fantasy status: ACTIVE",
       "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
     {
-      "player_id": "ajbarner",
-      "player_name": "AJ Barner",
-      "team": "SEA",
-      "position": "BENCH",
+      "player_id": "joshcameron",
+      "player_name": "Josh Cameron",
+      "team": "JAX",
+      "position": "WR",
       "leagues": [
         {
           "id": "espn-184489982",
@@ -2607,17 +2565,17 @@
         "Dirty Mike and the Boys"
       ],
       "rostered_player_names": [
-        "AJ Barner"
+        "Josh Cameron"
       ],
       "injury_status": "ACTIVE",
       "practice_status": null,
       "game_status": null,
       "headline": "ESPN Fantasy status: ACTIVE",
       "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -2644,10 +2602,10 @@
       "game_status": null,
       "headline": "ESPN Fantasy status: OUT",
       "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -2674,10 +2632,10 @@
       "game_status": null,
       "headline": "ESPN Fantasy status: ACTIVE",
       "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -2704,48 +2662,12 @@
       "game_status": null,
       "headline": "ESPN Fantasy status: ACTIVE",
       "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
-    },
-    {
-      "player_id": "bhayshultuten",
-      "player_name": "Bhayshul Tuten",
-      "team": "JAX",
-      "position": "RB",
-      "leagues": [
-        {
-          "id": "espn-1242450525",
-          "name": "O'Brien Fantasy Football",
-          "team_name": "Tennessee Tickle Monsters"
-        },
-        {
-          "id": "espn-14911042",
-          "name": "Not a Dell Fantasy League ",
-          "team_name": "Lisan Al-Caleb"
-        }
-      ],
-      "rostered_league_names": [
-        "O'Brien Fantasy Football",
-        "Not a Dell Fantasy League "
-      ],
-      "rostered_player_names": [
-        "Bhayshul Tuten"
-      ],
-      "injury_status": "QUESTIONABLE",
-      "practice_status": null,
-      "game_status": null,
-      "headline": "ESPN Fantasy status: QUESTIONABLE",
-      "detail": "Inactive, official Jaguars list; benched in Not a Dell (Gordon starting) since before noon lock.",
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
-      "source_url": null,
-      "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
-      "stale": false,
-      "roster_count": 2
     },
     {
       "player_id": "chubahubbard",
@@ -2770,10 +2692,10 @@
       "game_status": null,
       "headline": "ESPN Fantasy status: ACTIVE",
       "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -2803,7 +2725,7 @@
       "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
       "source_url": "https://fantasy.espn.com/football/team?leagueId=1242450525&teamId=8&seasonId=2026",
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -2830,10 +2752,10 @@
       "game_status": null,
       "headline": "ESPN Fantasy status: ACTIVE",
       "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -2860,100 +2782,10 @@
       "game_status": null,
       "headline": "ESPN Fantasy status: ACTIVE",
       "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
-      "stale": false,
-      "roster_count": 1
-    },
-    {
-      "player_id": "jalencoker",
-      "player_name": "Jalen Coker",
-      "team": "CAR",
-      "position": "WR",
-      "leagues": [
-        {
-          "id": "espn-1242450525",
-          "name": "O'Brien Fantasy Football",
-          "team_name": "Tennessee Tickle Monsters"
-        }
-      ],
-      "rostered_league_names": [
-        "O'Brien Fantasy Football"
-      ],
-      "rostered_player_names": [
-        "Jalen Coker"
-      ],
-      "injury_status": "ACTIVE",
-      "practice_status": null,
-      "game_status": null,
-      "headline": "ESPN Fantasy status: ACTIVE",
-      "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
-      "source_url": null,
-      "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
-      "stale": false,
-      "roster_count": 1
-    },
-    {
-      "player_id": "camward",
-      "player_name": "Cam Ward",
-      "team": "TEN",
-      "position": "QB",
-      "leagues": [
-        {
-          "id": "espn-1242450525",
-          "name": "O'Brien Fantasy Football",
-          "team_name": "Tennessee Tickle Monsters"
-        }
-      ],
-      "rostered_league_names": [
-        "O'Brien Fantasy Football"
-      ],
-      "rostered_player_names": [
-        "Cam Ward"
-      ],
-      "injury_status": "ACTIVE",
-      "practice_status": null,
-      "game_status": null,
-      "headline": "ESPN Fantasy status: ACTIVE",
-      "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
-      "source_url": null,
-      "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
-      "stale": false,
-      "roster_count": 1
-    },
-    {
-      "player_id": "elicayomanor",
-      "player_name": "Elic Ayomanor",
-      "team": "TEN",
-      "position": "WR",
-      "leagues": [
-        {
-          "id": "espn-1242450525",
-          "name": "O'Brien Fantasy Football",
-          "team_name": "Tennessee Tickle Monsters"
-        }
-      ],
-      "rostered_league_names": [
-        "O'Brien Fantasy Football"
-      ],
-      "rostered_player_names": [
-        "Elic Ayomanor"
-      ],
-      "injury_status": "ACTIVE",
-      "practice_status": null,
-      "game_status": null,
-      "headline": "ESPN Fantasy status: ACTIVE",
-      "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
-      "source_url": null,
-      "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -2986,18 +2818,144 @@
       "game_status": null,
       "headline": "ESPN Fantasy status: ACTIVE",
       "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 2
     },
     {
+      "player_id": "bhayshultuten",
+      "player_name": "Bhayshul Tuten",
+      "team": "JAX",
+      "position": "RB",
+      "leagues": [
+        {
+          "id": "espn-1242450525",
+          "name": "O'Brien Fantasy Football",
+          "team_name": "Tennessee Tickle Monsters"
+        },
+        {
+          "id": "espn-14911042",
+          "name": "Not a Dell Fantasy League ",
+          "team_name": "Lisan Al-Caleb"
+        }
+      ],
+      "rostered_league_names": [
+        "O'Brien Fantasy Football",
+        "Not a Dell Fantasy League "
+      ],
+      "rostered_player_names": [
+        "Bhayshul Tuten"
+      ],
+      "injury_status": "OUT",
+      "practice_status": null,
+      "game_status": null,
+      "headline": "ESPN Fantasy status: OUT",
+      "detail": null,
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
+      "source_url": null,
+      "source_published_at": null,
+      "observed_at": "2026-12-06T11:19:10-06:00",
+      "stale": false,
+      "roster_count": 2
+    },
+    {
+      "player_id": "jalencoker",
+      "player_name": "Jalen Coker",
+      "team": "CAR",
+      "position": "WR",
+      "leagues": [
+        {
+          "id": "espn-1242450525",
+          "name": "O'Brien Fantasy Football",
+          "team_name": "Tennessee Tickle Monsters"
+        }
+      ],
+      "rostered_league_names": [
+        "O'Brien Fantasy Football"
+      ],
+      "rostered_player_names": [
+        "Jalen Coker"
+      ],
+      "injury_status": "ACTIVE",
+      "practice_status": null,
+      "game_status": null,
+      "headline": "ESPN Fantasy status: ACTIVE",
+      "detail": null,
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
+      "source_url": null,
+      "source_published_at": null,
+      "observed_at": "2026-12-06T11:19:10-06:00",
+      "stale": false,
+      "roster_count": 1
+    },
+    {
+      "player_id": "camward",
+      "player_name": "Cam Ward",
+      "team": "TEN",
+      "position": "QB",
+      "leagues": [
+        {
+          "id": "espn-1242450525",
+          "name": "O'Brien Fantasy Football",
+          "team_name": "Tennessee Tickle Monsters"
+        }
+      ],
+      "rostered_league_names": [
+        "O'Brien Fantasy Football"
+      ],
+      "rostered_player_names": [
+        "Cam Ward"
+      ],
+      "injury_status": "ACTIVE",
+      "practice_status": null,
+      "game_status": null,
+      "headline": "ESPN Fantasy status: ACTIVE",
+      "detail": null,
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
+      "source_url": null,
+      "source_published_at": null,
+      "observed_at": "2026-12-06T11:19:10-06:00",
+      "stale": false,
+      "roster_count": 1
+    },
+    {
+      "player_id": "elicayomanor",
+      "player_name": "Elic Ayomanor",
+      "team": "TEN",
+      "position": "WR",
+      "leagues": [
+        {
+          "id": "espn-1242450525",
+          "name": "O'Brien Fantasy Football",
+          "team_name": "Tennessee Tickle Monsters"
+        }
+      ],
+      "rostered_league_names": [
+        "O'Brien Fantasy Football"
+      ],
+      "rostered_player_names": [
+        "Elic Ayomanor"
+      ],
+      "injury_status": "ACTIVE",
+      "practice_status": null,
+      "game_status": null,
+      "headline": "ESPN Fantasy status: ACTIVE",
+      "detail": null,
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
+      "source_url": null,
+      "source_published_at": null,
+      "observed_at": "2026-12-06T11:19:10-06:00",
+      "stale": false,
+      "roster_count": 1
+    },
+    {
       "player_id": "brandonaiyuk",
       "player_name": "Brandon Aiyuk",
-      "team": 0,
-      "position": null,
+      "team": null,
+      "position": "WR",
       "leagues": [
         {
           "id": "espn-1242450525",
@@ -3016,10 +2974,10 @@
       "game_status": null,
       "headline": "ESPN Fantasy status: ACTIVE",
       "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -3046,40 +3004,10 @@
       "game_status": null,
       "headline": "ESPN Fantasy status: ACTIVE",
       "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
-      "stale": false,
-      "roster_count": 1
-    },
-    {
-      "player_id": "ashtonjeanty",
-      "player_name": "Ashton Jeanty",
-      "team": "LV",
-      "position": "RB",
-      "leagues": [
-        {
-          "id": "espn-416480692",
-          "name": "#HORNDOGS #DBAP 3.0",
-          "team_name": "We Ass"
-        }
-      ],
-      "rostered_league_names": [
-        "#HORNDOGS #DBAP 3.0"
-      ],
-      "rostered_player_names": [
-        "Ashton Jeanty"
-      ],
-      "injury_status": "ACTIVE",
-      "practice_status": null,
-      "game_status": null,
-      "headline": "ESPN Fantasy status: ACTIVE",
-      "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
-      "source_url": null,
-      "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -3106,70 +3034,10 @@
       "game_status": null,
       "headline": "ESPN Fantasy status: ACTIVE",
       "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
-      "stale": false,
-      "roster_count": 1
-    },
-    {
-      "player_id": "spencershrader",
-      "player_name": "Spencer Shrader",
-      "team": "IND",
-      "position": "K",
-      "leagues": [
-        {
-          "id": "espn-416480692",
-          "name": "#HORNDOGS #DBAP 3.0",
-          "team_name": "We Ass"
-        }
-      ],
-      "rostered_league_names": [
-        "#HORNDOGS #DBAP 3.0"
-      ],
-      "rostered_player_names": [
-        "Spencer Shrader"
-      ],
-      "injury_status": "ACTIVE",
-      "practice_status": null,
-      "game_status": null,
-      "headline": "ESPN Fantasy status: ACTIVE",
-      "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
-      "source_url": null,
-      "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
-      "stale": false,
-      "roster_count": 1
-    },
-    {
-      "player_id": "bengalsdst",
-      "player_name": "Bengals D/ST",
-      "team": "CIN",
-      "position": "D/ST",
-      "leagues": [
-        {
-          "id": "espn-416480692",
-          "name": "#HORNDOGS #DBAP 3.0",
-          "team_name": "We Ass"
-        }
-      ],
-      "rostered_league_names": [
-        "#HORNDOGS #DBAP 3.0"
-      ],
-      "rostered_player_names": [
-        "Bengals D/ST"
-      ],
-      "injury_status": null,
-      "practice_status": null,
-      "game_status": null,
-      "headline": "No injury flag in current ESPN Fantasy status",
-      "detail": null,
-      "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
-      "source_url": "https://fantasy.espn.com/football/team?leagueId=416480692&teamId=7&seasonId=2026",
-      "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -3196,40 +3064,10 @@
       "game_status": null,
       "headline": "ESPN Fantasy status: ACTIVE",
       "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
-      "stale": false,
-      "roster_count": 1
-    },
-    {
-      "player_id": "romeodunze",
-      "player_name": "Rome Odunze",
-      "team": "CHI",
-      "position": "WR",
-      "leagues": [
-        {
-          "id": "espn-416480692",
-          "name": "#HORNDOGS #DBAP 3.0",
-          "team_name": "We Ass"
-        }
-      ],
-      "rostered_league_names": [
-        "#HORNDOGS #DBAP 3.0"
-      ],
-      "rostered_player_names": [
-        "Rome Odunze"
-      ],
-      "injury_status": "ACTIVE",
-      "practice_status": null,
-      "game_status": null,
-      "headline": "ESPN Fantasy status: ACTIVE",
-      "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
-      "source_url": null,
-      "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -3256,10 +3094,10 @@
       "game_status": null,
       "headline": "ESPN Fantasy status: ACTIVE",
       "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -3295,37 +3133,127 @@
       "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
       "source_url": "https://fantasy.espn.com/football/team?leagueId=416480692&teamId=7&seasonId=2026",
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 2
     },
     {
-      "player_id": "breecehall",
-      "player_name": "Breece Hall",
-      "team": "NYJ",
-      "position": "RB",
+      "player_id": "drewstevens",
+      "player_name": "Drew Stevens",
+      "team": "WSH",
+      "position": "K",
       "leagues": [
         {
-          "id": "espn-14911042",
-          "name": "Not a Dell Fantasy League ",
-          "team_name": "Lisan Al-Caleb"
+          "id": "espn-416480692",
+          "name": "#HORNDOGS #DBAP 3.0",
+          "team_name": "We Ass"
         }
       ],
       "rostered_league_names": [
-        "Not a Dell Fantasy League "
+        "#HORNDOGS #DBAP 3.0"
       ],
       "rostered_player_names": [
-        "Breece Hall"
+        "Drew Stevens"
       ],
       "injury_status": "ACTIVE",
       "practice_status": null,
       "game_status": null,
       "headline": "ESPN Fantasy status: ACTIVE",
       "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
+      "stale": false,
+      "roster_count": 1
+    },
+    {
+      "player_id": "ashtonjeanty",
+      "player_name": "Ashton Jeanty",
+      "team": "LV",
+      "position": "RB",
+      "leagues": [
+        {
+          "id": "espn-416480692",
+          "name": "#HORNDOGS #DBAP 3.0",
+          "team_name": "We Ass"
+        }
+      ],
+      "rostered_league_names": [
+        "#HORNDOGS #DBAP 3.0"
+      ],
+      "rostered_player_names": [
+        "Ashton Jeanty"
+      ],
+      "injury_status": "ACTIVE",
+      "practice_status": null,
+      "game_status": null,
+      "headline": "ESPN Fantasy status: ACTIVE",
+      "detail": null,
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
+      "source_url": null,
+      "source_published_at": null,
+      "observed_at": "2026-12-06T11:19:10-06:00",
+      "stale": false,
+      "roster_count": 1
+    },
+    {
+      "player_id": "romeodunze",
+      "player_name": "Rome Odunze",
+      "team": "CHI",
+      "position": "WR",
+      "leagues": [
+        {
+          "id": "espn-416480692",
+          "name": "#HORNDOGS #DBAP 3.0",
+          "team_name": "We Ass"
+        }
+      ],
+      "rostered_league_names": [
+        "#HORNDOGS #DBAP 3.0"
+      ],
+      "rostered_player_names": [
+        "Rome Odunze"
+      ],
+      "injury_status": "ACTIVE",
+      "practice_status": null,
+      "game_status": null,
+      "headline": "ESPN Fantasy status: ACTIVE",
+      "detail": null,
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
+      "source_url": null,
+      "source_published_at": null,
+      "observed_at": "2026-12-06T11:19:10-06:00",
+      "stale": false,
+      "roster_count": 1
+    },
+    {
+      "player_id": "spencershrader",
+      "player_name": "Spencer Shrader",
+      "team": "IND",
+      "position": "K",
+      "leagues": [
+        {
+          "id": "espn-416480692",
+          "name": "#HORNDOGS #DBAP 3.0",
+          "team_name": "We Ass"
+        }
+      ],
+      "rostered_league_names": [
+        "#HORNDOGS #DBAP 3.0"
+      ],
+      "rostered_player_names": [
+        "Spencer Shrader"
+      ],
+      "injury_status": "ACTIVE",
+      "practice_status": null,
+      "game_status": null,
+      "headline": "ESPN Fantasy status: ACTIVE",
+      "detail": null,
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
+      "source_url": null,
+      "source_published_at": null,
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -3355,7 +3283,37 @@
       "source_name": "ESPN Fantasy status; current ESPN/Sleeper rosters",
       "source_url": "https://fantasy.espn.com/football/team?leagueId=14911042&teamId=10&seasonId=2026",
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
+      "stale": false,
+      "roster_count": 1
+    },
+    {
+      "player_id": "breecehall",
+      "player_name": "Breece Hall",
+      "team": "NYJ",
+      "position": "RB",
+      "leagues": [
+        {
+          "id": "espn-14911042",
+          "name": "Not a Dell Fantasy League ",
+          "team_name": "Lisan Al-Caleb"
+        }
+      ],
+      "rostered_league_names": [
+        "Not a Dell Fantasy League "
+      ],
+      "rostered_player_names": [
+        "Breece Hall"
+      ],
+      "injury_status": "ACTIVE",
+      "practice_status": null,
+      "game_status": null,
+      "headline": "ESPN Fantasy status: ACTIVE",
+      "detail": null,
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
+      "source_url": null,
+      "source_published_at": null,
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -3382,10 +3340,10 @@
       "game_status": null,
       "headline": "ESPN Fantasy status: ACTIVE",
       "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -3407,15 +3365,15 @@
       "rostered_player_names": [
         "Kayshon Boutte"
       ],
-      "injury_status": "QUESTIONABLE",
+      "injury_status": "OUT",
       "practice_status": null,
       "game_status": null,
-      "headline": "ESPN Fantasy status: QUESTIONABLE",
+      "headline": "ESPN Fantasy status: OUT",
       "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -3442,10 +3400,10 @@
       "game_status": null,
       "headline": "ESPN Fantasy status: ACTIVE",
       "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     },
@@ -3472,10 +3430,10 @@
       "game_status": null,
       "headline": "ESPN Fantasy status: INJURY_RESERVE",
       "detail": null,
-      "source_name": "ESPN advisory roster tag (week-12 carryover), not official game clearance",
+      "source_name": "ESPN advisory roster tag at Sunday 11:19 AM CT, not official game clearance; see known_official_corrections",
       "source_url": null,
       "source_published_at": null,
-      "observed_at": "2026-12-02T09:04:00-06:00",
+      "observed_at": "2026-12-06T11:19:10-06:00",
       "stale": false,
       "roster_count": 1
     }

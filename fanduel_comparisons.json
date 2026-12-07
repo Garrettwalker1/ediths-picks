@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T00:42:00.850Z",
+  "checked_at": "2026-12-07T01:41:56.481Z",
   "state": "IL",
   "scope": "NFL/CFB game sides, moneylines and totals only. Public signed-out Illinois; not Tennessee. Player-price coverage is partial and reported separately. Model/sealed evaluation references unchanged.",
   "nfl": {
@@ -1219,13 +1219,13 @@
       "under_price": -112,
       "kickoff": "2026-12-07T01:20Z",
       "event_id": "401873107",
-      "frozen": false,
+      "frozen": true,
       "display": "Houston Texans -2.5 \u00b7 O/U 36.5"
     },
     "DAL at SEA": {
       "away": "Dallas Cowboys",
       "home": "Seattle Seahawks",
-      "captured_at": "2026-12-07T00:42:00.850Z",
+      "captured_at": "2026-12-07T01:41:56.481Z",
       "state": "IL",
       "provider": "FanDuel",
       "source_url": "https://sportsbook.fanduel.com/football/nfl/dallas-cowboys-@-seattle-seahawks-36359289",
@@ -5045,13 +5045,13 @@
   },
   "coverage": {
     "NFL": {
-      "matched": 2,
+      "matched": 1,
       "missing": 0,
-      "frozen": 12,
+      "frozen": 13,
       "unrestorable_started": 0,
       "prior_slate_frozen_preserved": 40,
-      "returned": 2,
-      "parsed": 2
+      "returned": 1,
+      "parsed": 1
     },
     "CFB": {
       "matched": 0,

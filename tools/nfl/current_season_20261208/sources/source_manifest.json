@@ -1,0 +1,38 @@
+{
+  "games.csv": {
+    "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+    "received_at": "2026-12-08T13:11:33.193871+00:00",
+    "sha256": "a19ab188d19993fa90d1b03708196dcefde30a66684de36a8da295726aa7b8bf",
+    "bytes": 2193877
+  },
+  "player_stats_2026.csv": {
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
+    "received_at": "2026-12-08T13:11:33.193871+00:00",
+    "sha256": "9d026fb3d84408f4a8bbea568b323660ccc3dcb167f3b489a06f57d9a34a7094",
+    "bytes": 5960057
+  },
+  "players.csv": {
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv",
+    "received_at": "2026-12-08T13:11:33.193871+00:00",
+    "sha256": "7ecdc370372e316b53a177fcff303c0da78a9823c3654698e2edcbd94beb1563",
+    "bytes": 7697671
+  },
+  "pbp_2026.parquet": {
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.parquet",
+    "received_at": "2026-12-08T13:14:24.330856+00:00",
+    "sha256": "d9660061a1a1b2cb2523d289e1b50a58b2749d1ff64d34c883a3286a09bb8302",
+    "bytes": 15358138
+  },
+  "week13.json": {
+    "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=13",
+    "received_at": "2026-12-08T13:11:33.193871+00:00",
+    "sha256": "3915d0b36d367aaea275092c3e4a398e68f37166439029f309b70b10b91420bc",
+    "bytes": 243816
+  },
+  "week14.json": {
+    "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=14",
+    "received_at": "2026-12-08T13:11:33.193871+00:00",
+    "sha256": "85c8ee5436bd2f687142aadd7881531c25891b389e94d979a7a2a9f94c9e49f8",
+    "bytes": 271223
+  }
+}

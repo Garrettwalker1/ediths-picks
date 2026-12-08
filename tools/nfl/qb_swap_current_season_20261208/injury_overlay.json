@@ -1,0 +1,309 @@
+{
+  "version": "NFL-experimental-current-season-QB-input-20261208",
+  "generated_at": "2026-12-08T13:16:43.337279+00:00",
+  "core_version": "NFL-current-season-SOS-record-player-20261208-owner-requested",
+  "performance_status": "Owner-directed experimental inclusion. Same method refit with new completed rows, not proof of improved accuracy.",
+  "scope": "1 conditional QB-passing-only prediction; 5 prior-dominated changes withheld. PriorWeek13role evidence is not Week14clearance. No full-game/non-QB/CFB injury effect.",
+  "engine_cutoff": "2026-12-08",
+  "full_game_injury_adjustments": 0,
+  "conditional_predictions": 1,
+  "games": [
+    {
+      "event_id": "401873109",
+      "game_id": "2026_14_MIN_NE",
+      "baseline_raw_margin_home": 0.40655824699629806,
+      "raw_home_adjustment_pts": null,
+      "status": "experimental_conditional_QB_input",
+      "conditional_scenario": {
+        "raw_margin_home": -0.40311604671962586,
+        "display_margin_home": -0.5,
+        "team": "MIN",
+        "team_swing_raw": 0.8096742937159239,
+        "summary_note": "(QB injury flag) Kirk Cousins-start / opponent unchanged-production scenario only. Week14 role not confirmed; not full injury coverage.",
+        "assumptions": "If Kirk Cousins starts for MIN and New England Patriots stays at baseline-embedded QB production. Latest inspected source establishes prior Week13 role, NOT Week14 game clearance. Transfer of this-season production across teams/scheme remains an assumption. Opponent unchanged production is not verified health or measured zero injury effect. QB passing only; do not stack with skill-only or other injury scenarios.",
+        "role_status": "conditional_current_roster_not_week14_starter_confirmation",
+        "source_urls": [
+          "https://wgme.com/sports/content/patriots-face-quick-turnaround-host-vikings-and-kirk-cousins-thursday-night"
+        ],
+        "season_dropbacks": 473,
+        "shrink_weight_on_data": 0.632,
+        "coefficient_only_team_swing_ci95": [
+          -0.34,
+          2.01
+        ],
+        "uncertainty": "Coefficient-only bootstrap interval. Partial uncertainty: excludes uncertainty in starter quality (posterior_sd), embedded-proxy error, role/starter uncertainty and selection/confounding. Not a full predictive interval. Association, not causal injury effect. QB rushing and non-QB injuries excluded."
+      },
+      "coverage_note": "(QB injury flag) Tommy DeVito is a prior-week starter, not Week14 clearance. 91 current-season dropbacks, data weight 24.8%; prior dominates. Numerical replacement effect withheld.",
+      "side_notes": [
+        {
+          "team": "NE",
+          "starter": "Tommy DeVito",
+          "status": "withheld_prior_dominated_replacement_quality",
+          "season_dropbacks": 91,
+          "shrink_weight_on_data": 0.248,
+          "source_urls": [
+            "https://www.boston.com/sports/new-england-patriots/2026/12/07/tommy-devito-nfl-football-new-england-patriots-minnesota-vikings/"
+          ]
+        }
+      ],
+      "source_urls": [
+        "https://www.boston.com/sports/new-england-patriots/2026/12/07/tommy-devito-nfl-football-new-england-patriots-minnesota-vikings/"
+      ]
+    },
+    {
+      "event_id": "401873116",
+      "game_id": "2026_14_TB_BAL",
+      "baseline_raw_margin_home": -0.7610018050152532,
+      "raw_home_adjustment_pts": null,
+      "status": "experimental_conditional_QB_input",
+      "conditional_scenario": {
+        "raw_margin_home": -1.2413687095641956,
+        "display_margin_home": -1.0,
+        "team": "BAL",
+        "team_swing_raw": -0.4803669045489425,
+        "summary_note": "(QB injury flag) Jacoby Brissett-start / opponent unchanged-production scenario only. Week14 role not confirmed; not full injury coverage.",
+        "assumptions": "If Jacoby Brissett starts for BAL and Tampa Bay Buccaneers stays at baseline-embedded QB production. Latest inspected source establishes prior Week13 role, NOT Week14 game clearance. Transfer of this-season production across teams/scheme remains an assumption. Opponent unchanged production is not verified health or measured zero injury effect. QB passing only; do not stack with skill-only or other injury scenarios.",
+        "role_status": "conditional_current_roster_not_week14_starter_confirmation",
+        "source_urls": [
+          "https://deltasunday.com/wire/jacoby-brissett-expected-to-start-for-the-ravens-00033119"
+        ],
+        "season_dropbacks": 441,
+        "shrink_weight_on_data": 0.615,
+        "coefficient_only_team_swing_ci95": [
+          -1.19,
+          0.2
+        ],
+        "uncertainty": "Coefficient-only bootstrap interval. Partial uncertainty: excludes uncertainty in starter quality (posterior_sd), embedded-proxy error, role/starter uncertainty and selection/confounding. Not a full predictive interval. Association, not causal injury effect. QB rushing and non-QB injuries excluded."
+      },
+      "coverage_note": "Week14 role and availability coverage not fully verified. Unknown is not healthy or zero. No full-game or non-QB adjustment."
+    },
+    {
+      "event_id": "401873115",
+      "game_id": "2026_14_NO_CAR",
+      "baseline_raw_margin_home": 5.283562424605526,
+      "raw_home_adjustment_pts": null,
+      "status": "withheld_prior_dominated_replacement_quality",
+      "conditional_scenario": null,
+      "coverage_note": "(QB injury flag) Spencer Rattler is a prior-week starter, not Week14 clearance. 29 current-season dropbacks, data weight 9.5%; prior dominates. Numerical replacement effect withheld.",
+      "side_notes": [
+        {
+          "team": "NO",
+          "starter": "Spencer Rattler",
+          "status": "withheld_prior_dominated_replacement_quality",
+          "season_dropbacks": 29,
+          "shrink_weight_on_data": 0.095,
+          "source_urls": [
+            "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-officially-rule-out-tyler-shough-spencer-rattler-will-start"
+          ]
+        }
+      ],
+      "source_urls": [
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-officially-rule-out-tyler-shough-spencer-rattler-will-start"
+      ]
+    },
+    {
+      "event_id": "401873119",
+      "game_id": "2026_14_KC_CIN",
+      "baseline_raw_margin_home": -0.4434183888098433,
+      "raw_home_adjustment_pts": null,
+      "status": "unknown_QB_coverage",
+      "conditional_scenario": null,
+      "coverage_note": "Week14 role and availability coverage not fully verified. Unknown is not healthy or zero. No full-game or non-QB adjustment."
+    },
+    {
+      "event_id": "401873110",
+      "game_id": "2026_14_ATL_CLE",
+      "baseline_raw_margin_home": 5.960597269668771,
+      "raw_home_adjustment_pts": null,
+      "status": "withheld_prior_dominated_replacement_quality",
+      "conditional_scenario": null,
+      "coverage_note": "(QB injury flag) Andy Dalton is a prior-week starter, not Week14 clearance. 41 current-season dropbacks, data weight 12.9%; prior dominates. Numerical replacement effect withheld.",
+      "side_notes": [
+        {
+          "team": "CLE",
+          "starter": "Shedeur Sanders",
+          "status": "withheld_prior_dominated_replacement_quality",
+          "season_dropbacks": 63,
+          "shrink_weight_on_data": 0.186,
+          "source_urls": [
+            "https://www.cbssports.com/fantasy/football/news/browns-shedeur-sanders-leads-team-to-win-in-first-start/",
+            "https://www.si.com/onsi/fantasy/waiver-wire/week-14-fantasy-football-waiver-wire-can-you-trust-shedeur-sanders"
+          ]
+        },
+        {
+          "team": "ATL",
+          "starter": "Andy Dalton",
+          "status": "withheld_prior_dominated_replacement_quality",
+          "season_dropbacks": 41,
+          "shrink_weight_on_data": 0.129,
+          "source_urls": [
+            "https://www.nfl.com/news/falcons-rule-out-qb-michael-penix-jr-week-14-browns-dalton"
+          ]
+        }
+      ],
+      "source_urls": [
+        "https://www.nfl.com/news/falcons-rule-out-qb-michael-penix-jr-week-14-browns-dalton"
+      ]
+    },
+    {
+      "event_id": "401873117",
+      "game_id": "2026_14_TEN_DET",
+      "baseline_raw_margin_home": 13.880906362974304,
+      "raw_home_adjustment_pts": null,
+      "status": "unknown_QB_coverage",
+      "conditional_scenario": null,
+      "coverage_note": "Week14 role and availability coverage not fully verified. Unknown is not healthy or zero. No full-game or non-QB adjustment."
+    },
+    {
+      "event_id": "401873111",
+      "game_id": "2026_14_CHI_MIA",
+      "baseline_raw_margin_home": -12.810112829659177,
+      "raw_home_adjustment_pts": null,
+      "status": "withheld_prior_dominated_replacement_quality",
+      "conditional_scenario": null,
+      "coverage_note": "(QB injury flag) Kyle McCord is a prior-week starter, not Week14 clearance. 144 current-season dropbacks, data weight 34.3%; prior dominates. Numerical replacement effect withheld.",
+      "side_notes": [
+        {
+          "team": "MIA",
+          "starter": "Kyle McCord",
+          "status": "withheld_prior_dominated_replacement_quality",
+          "season_dropbacks": 144,
+          "shrink_weight_on_data": 0.343,
+          "source_urls": [
+            "https://apnews.com/article/miami-dolphins-nfl-ba226841b6fb7aab5374b088ead40b56"
+          ]
+        }
+      ],
+      "source_urls": [
+        "https://apnews.com/article/miami-dolphins-nfl-ba226841b6fb7aab5374b088ead40b56"
+      ]
+    },
+    {
+      "event_id": "401873112",
+      "game_id": "2026_14_DEN_NYJ",
+      "baseline_raw_margin_home": -0.25709531447696055,
+      "raw_home_adjustment_pts": null,
+      "status": "unknown_QB_coverage",
+      "conditional_scenario": null,
+      "coverage_note": "Week14 role and availability coverage not fully verified. Unknown is not healthy or zero. No full-game or non-QB adjustment."
+    },
+    {
+      "event_id": "401873114",
+      "game_id": "2026_14_IND_PHI",
+      "baseline_raw_margin_home": 2.635009879992163,
+      "raw_home_adjustment_pts": null,
+      "status": "withheld_prior_dominated_replacement_quality",
+      "conditional_scenario": null,
+      "coverage_note": "(QB injury flag) Anthony Richardson is a prior-week starter, not Week14 clearance. 30 current-season dropbacks, data weight 9.8%; prior dominates. Numerical replacement effect withheld.",
+      "side_notes": [
+        {
+          "team": "PHI",
+          "starter": "Joe Milton III",
+          "status": "withheld_prior_dominated_replacement_quality",
+          "season_dropbacks": 130,
+          "shrink_weight_on_data": 0.32,
+          "source_urls": [
+            "https://www.inquirer.com/eagles/eagles-quarterback-joe-milton-jalen-hurts-cardinals-loss-20261206.html"
+          ]
+        },
+        {
+          "team": "IND",
+          "starter": "Anthony Richardson",
+          "status": "withheld_prior_dominated_replacement_quality",
+          "season_dropbacks": 30,
+          "shrink_weight_on_data": 0.098,
+          "source_urls": [
+            "https://www.indystar.com/story/sports/nfl/colts/2026/12/07/colts-coach-shane-steichen-plans-to-start-anthony-richardson-for-rest-of-2026-season/93060509007/"
+          ]
+        }
+      ],
+      "source_urls": [
+        "https://www.indystar.com/story/sports/nfl/colts/2026/12/07/colts-coach-shane-steichen-plans-to-start-anthony-richardson-for-rest-of-2026-season/93060509007/"
+      ]
+    },
+    {
+      "event_id": "401873113",
+      "game_id": "2026_14_HOU_WAS",
+      "baseline_raw_margin_home": -0.5304214865569937,
+      "raw_home_adjustment_pts": null,
+      "status": "unknown_QB_coverage",
+      "conditional_scenario": null,
+      "coverage_note": "Week14 role and availability coverage not fully verified. Unknown is not healthy or zero. No full-game or non-QB adjustment."
+    },
+    {
+      "event_id": "401873118",
+      "game_id": "2026_14_LAC_LV",
+      "baseline_raw_margin_home": 6.296143997424103,
+      "raw_home_adjustment_pts": null,
+      "status": "withheld_prior_dominated_replacement_quality",
+      "conditional_scenario": null,
+      "coverage_note": "(QB injury flag) Fernando Mendoza is a prior-week starter, not Week14 clearance. 106 current-season dropbacks, data weight 27.8%; prior dominates. Numerical replacement effect withheld.",
+      "side_notes": [
+        {
+          "team": "LV",
+          "starter": "Fernando Mendoza",
+          "status": "withheld_prior_dominated_replacement_quality",
+          "season_dropbacks": 106,
+          "shrink_weight_on_data": 0.278,
+          "source_urls": [
+            "https://www.profootballnetwork.com/derek-carr-raiders-fernando-mendoza/"
+          ]
+        }
+      ],
+      "source_urls": [
+        "https://www.profootballnetwork.com/derek-carr-raiders-fernando-mendoza/"
+      ]
+    },
+    {
+      "event_id": "401873121",
+      "game_id": "2026_14_NYG_SEA",
+      "baseline_raw_margin_home": 6.44806523945295,
+      "raw_home_adjustment_pts": null,
+      "status": "unknown_QB_coverage",
+      "conditional_scenario": null,
+      "coverage_note": "Week14 role and availability coverage not fully verified. Unknown is not healthy or zero. No full-game or non-QB adjustment."
+    },
+    {
+      "event_id": "401873120",
+      "game_id": "2026_14_LA_SF",
+      "baseline_raw_margin_home": 6.268198103583988,
+      "raw_home_adjustment_pts": null,
+      "status": "unknown_QB_coverage",
+      "conditional_scenario": null,
+      "coverage_note": "Week14 role and availability coverage not fully verified. Unknown is not healthy or zero. No full-game or non-QB adjustment."
+    },
+    {
+      "event_id": "401873122",
+      "game_id": "2026_14_BUF_GB",
+      "baseline_raw_margin_home": -3.841084576071787,
+      "raw_home_adjustment_pts": null,
+      "status": "unknown_QB_coverage",
+      "conditional_scenario": null,
+      "coverage_note": "Week14 role and availability coverage not fully verified. Unknown is not healthy or zero. No full-game or non-QB adjustment."
+    },
+    {
+      "event_id": "401873123",
+      "game_id": "2026_14_PIT_JAX",
+      "baseline_raw_margin_home": 4.564368297400605,
+      "raw_home_adjustment_pts": null,
+      "status": "withheld_prior_dominated_replacement_quality",
+      "conditional_scenario": null,
+      "coverage_note": "(QB injury flag) Mason Rudolph is a prior-week starter, not Week14 clearance. 49 current-season dropbacks, data weight 15.1%; prior dominates. Numerical replacement effect withheld.",
+      "side_notes": [
+        {
+          "team": "PIT",
+          "starter": "Mason Rudolph",
+          "status": "withheld_prior_dominated_replacement_quality",
+          "season_dropbacks": 49,
+          "shrink_weight_on_data": 0.151,
+          "source_urls": [
+            "https://steelerswire.usatoday.com/story/sports/nfl/steelers/2026/12/07/steelers-mason-rudolph-faces-bigger-test-jacksonville/93127860007/"
+          ]
+        }
+      ],
+      "source_urls": [
+        "https://steelerswire.usatoday.com/story/sports/nfl/steelers/2026/12/07/steelers-mason-rudolph-faces-bigger-test-jacksonville/93127860007/"
+      ]
+    }
+  ]
+}

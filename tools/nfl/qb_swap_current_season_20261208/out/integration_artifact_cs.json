@@ -1,0 +1,1119 @@
+{
+ "version": "NFL-QB-swap-currentseason-v1-REVIEW-DRAFT",
+ "cutoff": "2026-12-08",
+ "spec": {
+  "quality": "same-season prior passing EPA/dropback (dropbacks=attempts+sacks, all passers with epa, incl 0.47% non-QB-position dropbacks) shrunk to same-season league mean before cutoff",
+  "k_dropbacks": 275.7025921693572,
+  "s2": 2.823423192356507,
+  "tau2": 0.010240829330404513,
+  "k_source": "variance components from 2020..2025 within-season data (seasons < 2026)",
+  "beta_pts_per_epa_db": 13.34,
+  "beta_coefficient_ci95": [
+   -5.55,
+   33.07
+  ],
+  "ci_caveat": "Coefficient-only bootstrap interval. Partial uncertainty: excludes uncertainty in starter quality (posterior_sd), embedded-proxy error, role/starter uncertainty and selection/confounding. Not a full predictive interval.",
+  "beta_basis": "all rows 2021..11/30/2026 with date<cutoff, chronological core residuals, bootstrap 2000 draws seed per-index",
+  "prior_dominated_rule": "shrink weight on data <0.5 (prior outweighs data), structural not tuned"
+ },
+ "limits": [
+  "QB passing only",
+  "association not causal",
+  "embedded QB is EPA proxy not core conventional-rate input",
+  "non-QB, CFB null",
+  "recheck roles at deployment"
+ ],
+ "games": [
+  {
+   "game_id": "2026_14_MIN_NE",
+   "home": "NE",
+   "away": "MIN",
+   "core_raw_margin_home": 0.40655824699629806,
+   "home_side": {
+    "team": "NE",
+    "status": "informational_prior_dominated_no_adjustment",
+    "starter": "Tommy DeVito",
+    "role_status": "conditional_current_roster_not_week14_starter_confirmation",
+    "role_evidence": "Current owning-team roster identity and completed Week13 player production checked. Headline: DeVito ready for toughest challenge as Patriots QB. Linked sources establish context only, not Week14 starter or availability clearance. Scenario conditional on this player starting; opponent unchanged baseline production is an assumption, not healthy clearance.",
+    "role_urls": [
+     "https://www.boston.com/sports/new-england-patriots/2026/12/07/tommy-devito-nfl-football-new-england-patriots-minnesota-vikings/"
+    ],
+    "season_dropbacks": 91,
+    "shrink_weight_on_data": 0.248,
+    "prior_dominated": true,
+    "posterior_sd_epa_per_db": 0.0877,
+    "starter_q": 0.0122,
+    "embedded_proxy_q": 0.0696,
+    "embedded_qbs_per_history_game_name_dropbacks": [
+     [
+      "Drake Maye",
+      42
+     ],
+     [
+      "Drake Maye",
+      38
+     ],
+     [
+      "Drake Maye",
+      36
+     ],
+     [
+      "Drake Maye",
+      35
+     ],
+     [
+      "Drake Maye",
+      33
+     ],
+     [
+      "Drake Maye",
+      32
+     ],
+     [
+      "Tommy DeVito",
+      31
+     ],
+     [
+      "Drake Maye",
+      28
+     ],
+     [
+      "Tommy DeVito",
+      28
+     ],
+     [
+      "Drake Maye",
+      25
+     ],
+     [
+      "Tommy DeVito",
+      24
+     ],
+     [
+      "Drake Maye",
+      23
+     ],
+     [
+      "Tommy DeVito",
+      5
+     ],
+     [
+      "Drake Maye",
+      5
+     ],
+     [
+      "Tommy DeVito",
+      3
+     ],
+     [
+      "Efton Chism III",
+      1
+     ]
+    ],
+    "delta_epa_per_db": -0.0574,
+    "unilateral_team_swing_pts": -0.77,
+    "unilateral_team_swing_pts_raw": -0.7658987755460558,
+    "unilateral_swing_coefficient_only_ci95": [
+     -1.9,
+     0.32
+    ]
+   },
+   "away_side": {
+    "team": "MIN",
+    "status": "conditional_scenario_unilateral",
+    "starter": "Kirk Cousins",
+    "role_status": "conditional_current_roster_not_week14_starter_confirmation",
+    "role_evidence": "Current owning-team roster identity and completed Week13 player production checked. Headline names Cousins as the Vikings quarterback for Thursday night; not formal clearance. Linked sources establish context only, not Week14 starter or availability clearance. Scenario conditional on this player starting; opponent unchanged baseline production is an assumption, not healthy clearance.",
+    "role_urls": [
+     "https://wgme.com/sports/content/patriots-face-quick-turnaround-host-vikings-and-kirk-cousins-thursday-night"
+    ],
+    "season_dropbacks": 473,
+    "shrink_weight_on_data": 0.632,
+    "prior_dominated": false,
+    "posterior_sd_epa_per_db": 0.0614,
+    "starter_q": 0.0983,
+    "embedded_proxy_q": 0.0376,
+    "embedded_qbs_per_history_game_name_dropbacks": [
+     [
+      "Kirk Cousins",
+      44
+     ],
+     [
+      "Kyler Murray",
+      41
+     ],
+     [
+      "Kirk Cousins",
+      39
+     ],
+     [
+      "Kirk Cousins",
+      34
+     ],
+     [
+      "Kyler Murray",
+      32
+     ],
+     [
+      "Kirk Cousins",
+      30
+     ],
+     [
+      "Kyler Murray",
+      27
+     ],
+     [
+      "Carson Wentz",
+      26
+     ],
+     [
+      "Carson Wentz",
+      23
+     ],
+     [
+      "Carson Wentz",
+      22
+     ],
+     [
+      "Max Brosmer",
+      8
+     ],
+     [
+      "Kyler Murray",
+      5
+     ],
+     [
+      "Carson Wentz",
+      5
+     ]
+    ],
+    "delta_epa_per_db": 0.0607,
+    "unilateral_team_swing_pts": 0.81,
+    "unilateral_team_swing_pts_raw": 0.8096742937159239,
+    "unilateral_swing_coefficient_only_ci95": [
+     -0.34,
+     2.01
+    ]
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_14_TB_BAL",
+   "home": "BAL",
+   "away": "TB",
+   "core_raw_margin_home": -0.7610018050152532,
+   "home_side": {
+    "team": "BAL",
+    "status": "conditional_scenario_unilateral",
+    "starter": "Jacoby Brissett",
+    "role_status": "conditional_current_roster_not_week14_starter_confirmation",
+    "role_evidence": "Current owning-team roster identity and completed Week13 player production checked. Wire headline: Brissett expected to start for the Ravens. Linked sources establish context only, not Week14 starter or availability clearance. Scenario conditional on this player starting; opponent unchanged baseline production is an assumption, not healthy clearance.",
+    "role_urls": [
+     "https://deltasunday.com/wire/jacoby-brissett-expected-to-start-for-the-ravens-00033119"
+    ],
+    "season_dropbacks": 441,
+    "shrink_weight_on_data": 0.615,
+    "prior_dominated": false,
+    "posterior_sd_epa_per_db": 0.0628,
+    "starter_q": 0.0002,
+    "embedded_proxy_q": 0.0362,
+    "embedded_qbs_per_history_game_name_dropbacks": [
+     [
+      "Jacoby Brissett",
+      51
+     ],
+     [
+      "Jacoby Brissett",
+      39
+     ],
+     [
+      "Tyler Huntley",
+      38
+     ],
+     [
+      "Tyler Huntley",
+      35
+     ],
+     [
+      "Tyler Huntley",
+      34
+     ],
+     [
+      "Lamar Jackson",
+      34
+     ],
+     [
+      "Lamar Jackson",
+      27
+     ],
+     [
+      "Jacoby Brissett",
+      27
+     ],
+     [
+      "Joe Fagnano",
+      24
+     ],
+     [
+      "Lamar Jackson",
+      22
+     ],
+     [
+      "Lamar Jackson",
+      20
+     ],
+     [
+      "Joe Fagnano",
+      19
+     ],
+     [
+      "Tyler Huntley",
+      9
+     ],
+     [
+      "Tyler Huntley",
+      5
+     ],
+     [
+      "Zay Flowers",
+      1
+     ],
+     [
+      "Derrick Henry",
+      1
+     ],
+     [
+      "Lamar Jackson",
+      1
+     ]
+    ],
+    "delta_epa_per_db": -0.036,
+    "unilateral_team_swing_pts": -0.48,
+    "unilateral_team_swing_pts_raw": -0.4803669045489425,
+    "unilateral_swing_coefficient_only_ci95": [
+     -1.19,
+     0.2
+    ]
+   },
+   "away_side": {
+    "team": "TB",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_14_NO_CAR",
+   "home": "CAR",
+   "away": "NO",
+   "core_raw_margin_home": 5.283562424605526,
+   "home_side": {
+    "team": "CAR",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "away_side": {
+    "team": "NO",
+    "status": "informational_prior_dominated_no_adjustment",
+    "starter": "Spencer Rattler",
+    "role_status": "conditional_current_roster_not_week14_starter_confirmation",
+    "role_evidence": "Current owning-team roster identity and completed Week13 player production checked. Dec 4 headline: Shough ruled out, Rattler to start Week 13; Week 14 not confirmed. Linked sources establish context only, not Week14 starter or availability clearance. Scenario conditional on this player starting; opponent unchanged baseline production is an assumption, not healthy clearance.",
+    "role_urls": [
+     "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-officially-rule-out-tyler-shough-spencer-rattler-will-start"
+    ],
+    "season_dropbacks": 29,
+    "shrink_weight_on_data": 0.095,
+    "prior_dominated": true,
+    "posterior_sd_epa_per_db": 0.0963,
+    "starter_q": 0.0251,
+    "embedded_proxy_q": 0.0171,
+    "embedded_qbs_per_history_game_name_dropbacks": [
+     [
+      "Tyler Shough",
+      61
+     ],
+     [
+      "Tyler Shough",
+      50
+     ],
+     [
+      "Tyler Shough",
+      48
+     ],
+     [
+      "Tyler Shough",
+      44
+     ],
+     [
+      "Tyler Shough",
+      40
+     ],
+     [
+      "Tyler Shough",
+      38
+     ],
+     [
+      "Tyler Shough",
+      37
+     ],
+     [
+      "Tyler Shough",
+      30
+     ],
+     [
+      "Spencer Rattler",
+      28
+     ],
+     [
+      "Tyler Shough",
+      26
+     ],
+     [
+      "Spencer Rattler",
+      1
+     ],
+     [
+      "Jordyn Tyson",
+      1
+     ]
+    ],
+    "delta_epa_per_db": 0.008,
+    "unilateral_team_swing_pts": 0.11,
+    "unilateral_team_swing_pts_raw": 0.10699398621827641,
+    "unilateral_swing_coefficient_only_ci95": [
+     -0.04,
+     0.27
+    ]
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_14_KC_CIN",
+   "home": "CIN",
+   "away": "KC",
+   "core_raw_margin_home": -0.4434183888098433,
+   "home_side": {
+    "team": "CIN",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "away_side": {
+    "team": "KC",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_14_ATL_CLE",
+   "home": "CLE",
+   "away": "ATL",
+   "core_raw_margin_home": 5.960597269668771,
+   "home_side": {
+    "team": "CLE",
+    "status": "informational_prior_dominated_no_adjustment",
+    "starter": "Shedeur Sanders",
+    "role_status": "conditional_current_roster_not_week14_starter_confirmation",
+    "role_evidence": "Current owning-team roster identity and completed Week13 player production checked. Led the Browns to a win in his first start in Week 13; Week 14 starter not independently confirmed. Linked sources establish context only, not Week14 starter or availability clearance. Scenario conditional on this player starting; opponent unchanged baseline production is an assumption, not healthy clearance.",
+    "role_urls": [
+     "https://www.cbssports.com/fantasy/football/news/browns-shedeur-sanders-leads-team-to-win-in-first-start/",
+     "https://www.si.com/onsi/fantasy/waiver-wire/week-14-fantasy-football-waiver-wire-can-you-trust-shedeur-sanders"
+    ],
+    "season_dropbacks": 63,
+    "shrink_weight_on_data": 0.186,
+    "prior_dominated": true,
+    "posterior_sd_epa_per_db": 0.0913,
+    "starter_q": 0.051,
+    "embedded_proxy_q": 0.0221,
+    "embedded_qbs_per_history_game_name_dropbacks": [
+     [
+      "Deshaun Watson",
+      47
+     ],
+     [
+      "Deshaun Watson",
+      44
+     ],
+     [
+      "Deshaun Watson",
+      41
+     ],
+     [
+      "Deshaun Watson",
+      40
+     ],
+     [
+      "Deshaun Watson",
+      37
+     ],
+     [
+      "Shedeur Sanders",
+      36
+     ],
+     [
+      "Deshaun Watson",
+      35
+     ],
+     [
+      "Deshaun Watson",
+      32
+     ],
+     [
+      "Deshaun Watson",
+      31
+     ],
+     [
+      "Deshaun Watson",
+      27
+     ],
+     [
+      "Shedeur Sanders",
+      23
+     ],
+     [
+      "Shedeur Sanders",
+      2
+     ],
+     [
+      "Shedeur Sanders",
+      1
+     ]
+    ],
+    "delta_epa_per_db": 0.0289,
+    "unilateral_team_swing_pts": 0.39,
+    "unilateral_team_swing_pts_raw": 0.3851013639163145,
+    "unilateral_swing_coefficient_only_ci95": [
+     -0.16,
+     0.95
+    ]
+   },
+   "away_side": {
+    "team": "ATL",
+    "status": "informational_prior_dominated_no_adjustment",
+    "starter": "Andy Dalton",
+    "role_status": "conditional_current_roster_not_week14_starter_confirmation",
+    "role_evidence": "Current owning-team roster identity and completed Week13 player production checked. Headline source reports Falcons ruled out QB Michael Penix Jr. (left shoulder) for Week 14; the URL names Dalton but the replacement starter is not independently confirmed here. Linked sources establish context only, not Week14 starter or availability clearance. Scenario conditional on this player starting; opponent unchanged baseline production is an assumption, not healthy clearance.",
+    "role_urls": [
+     "https://www.nfl.com/news/falcons-rule-out-qb-michael-penix-jr-week-14-browns-dalton"
+    ],
+    "season_dropbacks": 41,
+    "shrink_weight_on_data": 0.129,
+    "prior_dominated": true,
+    "posterior_sd_epa_per_db": 0.0944,
+    "starter_q": -0.0054,
+    "embedded_proxy_q": -0.0205,
+    "embedded_qbs_per_history_game_name_dropbacks": [
+     [
+      "Michael Penix Jr.",
+      46
+     ],
+     [
+      "Andy Dalton",
+      40
+     ],
+     [
+      "Michael Penix Jr.",
+      38
+     ],
+     [
+      "Michael Penix Jr.",
+      35
+     ],
+     [
+      "Michael Penix Jr.",
+      34
+     ],
+     [
+      "Michael Penix Jr.",
+      31
+     ],
+     [
+      "Cooper Rush",
+      26
+     ],
+     [
+      "Michael Penix Jr.",
+      25
+     ],
+     [
+      "Michael Penix Jr.",
+      24
+     ],
+     [
+      "Michael Penix Jr.",
+      21
+     ],
+     [
+      "Cooper Rush",
+      18
+     ],
+     [
+      "Jack Strand",
+      17
+     ],
+     [
+      "Tua Tagovailoa",
+      3
+     ],
+     [
+      "Michael Penix Jr.",
+      2
+     ]
+    ],
+    "delta_epa_per_db": 0.0151,
+    "unilateral_team_swing_pts": 0.2,
+    "unilateral_team_swing_pts_raw": 0.2011001663270773,
+    "unilateral_swing_coefficient_only_ci95": [
+     -0.08,
+     0.5
+    ]
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_14_TEN_DET",
+   "home": "DET",
+   "away": "TEN",
+   "core_raw_margin_home": 13.880906362974304,
+   "home_side": {
+    "team": "DET",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "away_side": {
+    "team": "TEN",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_14_CHI_MIA",
+   "home": "MIA",
+   "away": "CHI",
+   "core_raw_margin_home": -12.810112829659177,
+   "home_side": {
+    "team": "MIA",
+    "status": "informational_prior_dominated_no_adjustment",
+    "starter": "Kyle McCord",
+    "role_status": "conditional_current_roster_not_week14_starter_confirmation",
+    "role_evidence": "Current owning-team roster identity and completed Week13 player production checked. Prior-week starter; reports say Malik Willis may return this week, so the Week 14 starter is genuinely open. Linked sources establish context only, not Week14 starter or availability clearance. Scenario conditional on this player starting; opponent unchanged baseline production is an assumption, not healthy clearance.",
+    "role_urls": [
+     "https://apnews.com/article/miami-dolphins-nfl-ba226841b6fb7aab5374b088ead40b56"
+    ],
+    "season_dropbacks": 144,
+    "shrink_weight_on_data": 0.343,
+    "prior_dominated": true,
+    "posterior_sd_epa_per_db": 0.082,
+    "starter_q": -0.0731,
+    "embedded_proxy_q": -0.038,
+    "embedded_qbs_per_history_game_name_dropbacks": [
+     [
+      "Kyle McCord",
+      45
+     ],
+     [
+      "Malik Willis",
+      37
+     ],
+     [
+      "Malik Willis",
+      36
+     ],
+     [
+      "Kyle McCord",
+      35
+     ],
+     [
+      "Malik Willis",
+      32
+     ],
+     [
+      "Malik Willis",
+      30
+     ],
+     [
+      "Kyle McCord",
+      29
+     ],
+     [
+      "Malik Willis",
+      28
+     ],
+     [
+      "Malik Willis",
+      27
+     ],
+     [
+      "Malik Willis",
+      23
+     ],
+     [
+      "Malik Willis",
+      19
+     ],
+     [
+      "Bradley Pinion",
+      1
+     ],
+     [
+      "Malik Washington",
+      1
+     ]
+    ],
+    "delta_epa_per_db": -0.0351,
+    "unilateral_team_swing_pts": -0.47,
+    "unilateral_team_swing_pts_raw": -0.46845185137191203,
+    "unilateral_swing_coefficient_only_ci95": [
+     -1.16,
+     0.19
+    ]
+   },
+   "away_side": {
+    "team": "CHI",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_14_DEN_NYJ",
+   "home": "NYJ",
+   "away": "DEN",
+   "core_raw_margin_home": -0.25709531447696055,
+   "home_side": {
+    "team": "NYJ",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "away_side": {
+    "team": "DEN",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_14_IND_PHI",
+   "home": "PHI",
+   "away": "IND",
+   "core_raw_margin_home": 2.635009879992163,
+   "home_side": {
+    "team": "PHI",
+    "status": "informational_prior_dominated_no_adjustment",
+    "starter": "Joe Milton III",
+    "role_status": "conditional_current_roster_not_week14_starter_confirmation",
+    "role_evidence": "Current owning-team roster identity and completed Week13 player production checked. Prior-week starter; Week 14 starter not confirmed by an inspected source. Linked sources establish context only, not Week14 starter or availability clearance. Scenario conditional on this player starting; opponent unchanged baseline production is an assumption, not healthy clearance.",
+    "role_urls": [
+     "https://www.inquirer.com/eagles/eagles-quarterback-joe-milton-jalen-hurts-cardinals-loss-20261206.html"
+    ],
+    "season_dropbacks": 130,
+    "shrink_weight_on_data": 0.32,
+    "prior_dominated": true,
+    "posterior_sd_epa_per_db": 0.0834,
+    "starter_q": -0.0025,
+    "embedded_proxy_q": -0.001,
+    "embedded_qbs_per_history_game_name_dropbacks": [
+     [
+      "Tanner McKee",
+      48
+     ],
+     [
+      "Joe Milton III",
+      41
+     ],
+     [
+      "Jalen Hurts",
+      41
+     ],
+     [
+      "Jalen Hurts",
+      40
+     ],
+     [
+      "Tanner McKee",
+      39
+     ],
+     [
+      "Tanner McKee",
+      37
+     ],
+     [
+      "Joe Milton III",
+      36
+     ],
+     [
+      "Jalen Hurts",
+      31
+     ],
+     [
+      "Joe Milton III",
+      29
+     ],
+     [
+      "Jalen Hurts",
+      28
+     ],
+     [
+      "Jalen Hurts",
+      27
+     ],
+     [
+      "Joe Milton III",
+      24
+     ],
+     [
+      "Andy Dalton",
+      1
+     ]
+    ],
+    "delta_epa_per_db": -0.0015,
+    "unilateral_team_swing_pts": -0.02,
+    "unilateral_team_swing_pts_raw": -0.019990562633079446,
+    "unilateral_swing_coefficient_only_ci95": [
+     -0.05,
+     0.01
+    ]
+   },
+   "away_side": {
+    "team": "IND",
+    "status": "informational_prior_dominated_no_adjustment",
+    "starter": "Anthony Richardson",
+    "role_status": "conditional_current_roster_not_week14_starter_confirmation",
+    "role_evidence": "Current owning-team roster identity and completed Week13 player production checked. Headline: coach plans to start Richardson for rest of 2026 season. Linked sources establish context only, not Week14 starter or availability clearance. Scenario conditional on this player starting; opponent unchanged baseline production is an assumption, not healthy clearance.",
+    "role_urls": [
+     "https://www.indystar.com/story/sports/nfl/colts/2026/12/07/colts-coach-shane-steichen-plans-to-start-anthony-richardson-for-rest-of-2026-season/93060509007/"
+    ],
+    "season_dropbacks": 30,
+    "shrink_weight_on_data": 0.098,
+    "prior_dominated": true,
+    "posterior_sd_epa_per_db": 0.0961,
+    "starter_q": 0.0205,
+    "embedded_proxy_q": -0.0819,
+    "embedded_qbs_per_history_game_name_dropbacks": [
+     [
+      "Daniel Jones",
+      48
+     ],
+     [
+      "Daniel Jones",
+      45
+     ],
+     [
+      "Daniel Jones",
+      40
+     ],
+     [
+      "Daniel Jones",
+      36
+     ],
+     [
+      "Daniel Jones",
+      33
+     ],
+     [
+      "Daniel Jones",
+      31
+     ],
+     [
+      "Daniel Jones",
+      29
+     ],
+     [
+      "Daniel Jones",
+      26
+     ],
+     [
+      "Anthony Richardson",
+      25
+     ],
+     [
+      "Daniel Jones",
+      23
+     ],
+     [
+      "Anthony Richardson",
+      3
+     ],
+     [
+      "Anthony Richardson",
+      2
+     ]
+    ],
+    "delta_epa_per_db": 0.1024,
+    "unilateral_team_swing_pts": 1.37,
+    "unilateral_team_swing_pts_raw": 1.3652417313900185,
+    "unilateral_swing_coefficient_only_ci95": [
+     -0.57,
+     3.39
+    ]
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_14_HOU_WAS",
+   "home": "WAS",
+   "away": "HOU",
+   "core_raw_margin_home": -0.5304214865569937,
+   "home_side": {
+    "team": "WAS",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "away_side": {
+    "team": "HOU",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_14_LAC_LV",
+   "home": "LV",
+   "away": "LAC",
+   "core_raw_margin_home": 6.296143997424103,
+   "home_side": {
+    "team": "LV",
+    "status": "informational_prior_dominated_no_adjustment",
+    "starter": "Fernando Mendoza",
+    "role_status": "conditional_current_roster_not_week14_starter_confirmation",
+    "role_evidence": "Current owning-team roster identity and completed Week13 player production checked. Prior-week starter; Week 14 starter not confirmed by an inspected source. Linked sources establish context only, not Week14 starter or availability clearance. Scenario conditional on this player starting; opponent unchanged baseline production is an assumption, not healthy clearance.",
+    "role_urls": [
+     "https://www.profootballnetwork.com/derek-carr-raiders-fernando-mendoza/"
+    ],
+    "season_dropbacks": 106,
+    "shrink_weight_on_data": 0.278,
+    "prior_dominated": true,
+    "posterior_sd_epa_per_db": 0.086,
+    "starter_q": 0.0121,
+    "embedded_proxy_q": 0.0771,
+    "embedded_qbs_per_history_game_name_dropbacks": [
+     [
+      "Kirk Cousins",
+      52
+     ],
+     [
+      "Kirk Cousins",
+      46
+     ],
+     [
+      "Fernando Mendoza",
+      42
+     ],
+     [
+      "Kirk Cousins",
+      41
+     ],
+     [
+      "Kirk Cousins",
+      36
+     ],
+     [
+      "Fernando Mendoza",
+      35
+     ],
+     [
+      "Kirk Cousins",
+      32
+     ],
+     [
+      "Kirk Cousins",
+      31
+     ],
+     [
+      "Kirk Cousins",
+      30
+     ],
+     [
+      "Kirk Cousins",
+      27
+     ],
+     [
+      "Fernando Mendoza",
+      21
+     ],
+     [
+      "Fernando Mendoza",
+      8
+     ],
+     [
+      "AJ Cole",
+      1
+     ]
+    ],
+    "delta_epa_per_db": -0.0649,
+    "unilateral_team_swing_pts": -0.87,
+    "unilateral_team_swing_pts_raw": -0.8661676392108543,
+    "unilateral_swing_coefficient_only_ci95": [
+     -2.15,
+     0.36
+    ]
+   },
+   "away_side": {
+    "team": "LAC",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_14_NYG_SEA",
+   "home": "SEA",
+   "away": "NYG",
+   "core_raw_margin_home": 6.44806523945295,
+   "home_side": {
+    "team": "SEA",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "away_side": {
+    "team": "NYG",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_14_LA_SF",
+   "home": "SF",
+   "away": "LA",
+   "core_raw_margin_home": 6.268198103583988,
+   "home_side": {
+    "team": "SF",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "away_side": {
+    "team": "LA",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_14_BUF_GB",
+   "home": "GB",
+   "away": "BUF",
+   "core_raw_margin_home": -3.841084576071787,
+   "home_side": {
+    "team": "GB",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "away_side": {
+    "team": "BUF",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_14_PIT_JAX",
+   "home": "JAX",
+   "away": "PIT",
+   "core_raw_margin_home": 4.564368297400605,
+   "home_side": {
+    "team": "JAX",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "away_side": {
+    "team": "PIT",
+    "status": "informational_prior_dominated_no_adjustment",
+    "starter": "Mason Rudolph",
+    "role_status": "conditional_current_roster_not_week14_starter_confirmation",
+    "role_evidence": "Current owning-team roster identity and completed Week13 player production checked. Headline: Rudolph faces bigger test against Jacksonville (Week 14). Linked sources establish context only, not Week14 starter or availability clearance. Scenario conditional on this player starting; opponent unchanged baseline production is an assumption, not healthy clearance.",
+    "role_urls": [
+     "https://steelerswire.usatoday.com/story/sports/nfl/steelers/2026/12/07/steelers-mason-rudolph-faces-bigger-test-jacksonville/93127860007/"
+    ],
+    "season_dropbacks": 49,
+    "shrink_weight_on_data": 0.151,
+    "prior_dominated": true,
+    "posterior_sd_epa_per_db": 0.0932,
+    "starter_q": 0.0564,
+    "embedded_proxy_q": -0.0087,
+    "embedded_qbs_per_history_game_name_dropbacks": [
+     [
+      "Aaron Rodgers",
+      54
+     ],
+     [
+      "Aaron Rodgers",
+      49
+     ],
+     [
+      "Aaron Rodgers",
+      45
+     ],
+     [
+      "Aaron Rodgers",
+      43
+     ],
+     [
+      "Aaron Rodgers",
+      42
+     ],
+     [
+      "Aaron Rodgers",
+      36
+     ],
+     [
+      "Aaron Rodgers",
+      33
+     ],
+     [
+      "Aaron Rodgers",
+      32
+     ],
+     [
+      "Mason Rudolph",
+      29
+     ],
+     [
+      "Aaron Rodgers",
+      26
+     ],
+     [
+      "Mason Rudolph",
+      16
+     ],
+     [
+      "Mason Rudolph",
+      3
+     ],
+     [
+      "Cameron Johnston",
+      1
+     ],
+     [
+      "Mason Rudolph",
+      1
+     ]
+    ],
+    "delta_epa_per_db": 0.0651,
+    "unilateral_team_swing_pts": 0.87,
+    "unilateral_team_swing_pts_raw": 0.8689669678307717,
+    "unilateral_swing_coefficient_only_ci95": [
+     -0.36,
+     2.15
+    ]
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  }
+ ]
+}

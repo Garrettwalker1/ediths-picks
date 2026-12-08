@@ -1,0 +1,226 @@
+{
+ "updated_at": "2026-12-08T13:14:43.744681+00:00",
+ "season": 2026,
+ "week": 14,
+ "kind": "Limited injury participation update; teammate and QB numerical response unfinished",
+ "frozen_model_sha256": "3cb7f10419eb0fa2aacd39d3e0d0cf295ec668f8fe7c415281b6908de063084b",
+ "policy": "Formal Out gives zero expected participation and zero scoring chance conditional on not playing, not a bet settlement probability. All other adjusted probabilities remain null. No redistribution or refit.",
+ "rows": [],
+ "team_impacts": [],
+ "formal_reports": [],
+ "unmapped_report_identities": [],
+ "role_updates": [],
+ "source_manifest": {
+  "roster-ATL.json": {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/atl/roster",
+   "requested_at": "2026-12-08T13:14:24.654502+00:00",
+   "received_at": "2026-12-08T13:14:24.921961+00:00",
+   "sha256": "6054720b695e47c4a4b092c1127aee57c575282be80a780a34bafdede2e70839",
+   "bytes": 376515
+  },
+  "roster-BAL.json": {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/bal/roster",
+   "requested_at": "2026-12-08T13:14:24.655220+00:00",
+   "received_at": "2026-12-08T13:14:24.959525+00:00",
+   "sha256": "5ab36d888dc2858caac0fd505ac18379518df484380a83cbb9b35ea9f4050058",
+   "bytes": 385888
+  },
+  "roster-BUF.json": {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/buf/roster",
+   "requested_at": "2026-12-08T13:14:24.656764+00:00",
+   "received_at": "2026-12-08T13:14:24.994280+00:00",
+   "sha256": "7af8c13628e087f7d4ba16fe197ed02db8a72d41c1ffeb9150b2c75f26a059b3",
+   "bytes": 350873
+  },
+  "roster-CAR.json": {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/car/roster",
+   "requested_at": "2026-12-08T13:14:24.657658+00:00",
+   "received_at": "2026-12-08T13:14:25.000856+00:00",
+   "sha256": "67e90f4ad100a64ea9be77afc24ccde1f51340dfd3514d3c953402d34e981e2f",
+   "bytes": 383835
+  },
+  "roster-CHI.json": {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/chi/roster",
+   "requested_at": "2026-12-08T13:14:24.659081+00:00",
+   "received_at": "2026-12-08T13:14:25.006667+00:00",
+   "sha256": "1a22682cc620eb554912857764d39df0599025f87b3a729bed7b64097be941d1",
+   "bytes": 400172
+  },
+  "roster-CIN.json": {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/cin/roster",
+   "requested_at": "2026-12-08T13:14:24.659857+00:00",
+   "received_at": "2026-12-08T13:14:25.018498+00:00",
+   "sha256": "150833a1d52d798bfa60d07a17ca7ba39ff8a9b775a988207a3550690973d861",
+   "bytes": 338305
+  },
+  "roster-CLE.json": {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/cle/roster",
+   "requested_at": "2026-12-08T13:14:24.660652+00:00",
+   "received_at": "2026-12-08T13:14:25.033753+00:00",
+   "sha256": "59640a1df212c15a0e80e5f83d0d85e9e88b9e2d373926dfc1a1ed4f3ce9e00a",
+   "bytes": 363357
+  },
+  "roster-DEN.json": {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/den/roster",
+   "requested_at": "2026-12-08T13:14:24.661413+00:00",
+   "received_at": "2026-12-08T13:14:25.061481+00:00",
+   "sha256": "f7aeac9c553f506c18e1a0000bc5aa1d8f235c2fbcc712000bffd91a59b48b89",
+   "bytes": 374930
+  },
+  "roster-DET.json": {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/det/roster",
+   "requested_at": "2026-12-08T13:14:24.916247+00:00",
+   "received_at": "2026-12-08T13:14:25.338483+00:00",
+   "sha256": "cf18a68be19fbead71e54296fff951caf9615028d969c59ab37746a970931125",
+   "bytes": 409843
+  },
+  "roster-GB.json": {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/gb/roster",
+   "requested_at": "2026-12-08T13:14:24.917907+00:00",
+   "received_at": "2026-12-08T13:14:25.343120+00:00",
+   "sha256": "bfe5e806d1398840f6f97c240b9ecd85851da724e104f4a1122ebbd465592fa1",
+   "bytes": 382862
+  },
+  "roster-HOU.json": {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/hou/roster",
+   "requested_at": "2026-12-08T13:14:24.921803+00:00",
+   "received_at": "2026-12-08T13:14:25.345789+00:00",
+   "sha256": "6c6128fcb61bca45a3b2a330cf6ab2050da52c776e5c1eec46235ad72fed0c36",
+   "bytes": 406919
+  },
+  "roster-IND.json": {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/ind/roster",
+   "requested_at": "2026-12-08T13:14:24.927332+00:00",
+   "received_at": "2026-12-08T13:14:25.417393+00:00",
+   "sha256": "453b12a88d45e80838dfd4eb6cc4a0440292c12741638707a0e1ab3174a3a380",
+   "bytes": 363858
+  },
+  "roster-JAX.json": {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/jax/roster",
+   "requested_at": "2026-12-08T13:14:24.929025+00:00",
+   "received_at": "2026-12-08T13:14:25.420436+00:00",
+   "sha256": "ae4de7132b73f716f43ccd6a11b3ee13a0d6e724ca4dd27658266ca729d033f5",
+   "bytes": 399826
+  },
+  "roster-KC.json": {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/kc/roster",
+   "requested_at": "2026-12-08T13:14:24.951292+00:00",
+   "received_at": "2026-12-08T13:14:25.425037+00:00",
+   "sha256": "ec6a867899ffc78bfd9e7b301b9c2e4d86e65cdad90138030847e63691cf5b3f",
+   "bytes": 384764
+  },
+  "roster-LA.json": {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/lar/roster",
+   "requested_at": "2026-12-08T13:14:24.959383+00:00",
+   "received_at": "2026-12-08T13:14:25.428178+00:00",
+   "sha256": "160e49601e46c53303afbb152c46710546e242b065f685adac48ab8056b67f64",
+   "bytes": 403300
+  },
+  "roster-LAC.json": {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/lac/roster",
+   "requested_at": "2026-12-08T13:14:24.994075+00:00",
+   "received_at": "2026-12-08T13:14:25.439612+00:00",
+   "sha256": "e3a1b26be50125c36e137fc49113bd2b36d1d370c6d36e57c5854801b7d69a9e",
+   "bytes": 377226
+  },
+  "roster-LV.json": {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/lv/roster",
+   "requested_at": "2026-12-08T13:14:25.181372+00:00",
+   "received_at": "2026-12-08T13:14:25.458101+00:00",
+   "sha256": "cafd073306dd2f3920cbef99f017dbff033788b6c77b4360543444c32ee5f5e5",
+   "bytes": 348597
+  },
+  "roster-MIA.json": {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/mia/roster",
+   "requested_at": "2026-12-08T13:14:25.183115+00:00",
+   "received_at": "2026-12-08T13:14:25.461587+00:00",
+   "sha256": "9815d213f9391a887a29e9bf7fd699e60cb1b18959b073e1ffc714d572b9a321",
+   "bytes": 352243
+  },
+  "roster-MIN.json": {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/min/roster",
+   "requested_at": "2026-12-08T13:14:25.185758+00:00",
+   "received_at": "2026-12-08T13:14:25.469739+00:00",
+   "sha256": "bb5c3dee646186c004b398ebffd44fea22975c0eb408f473cf65bd2a840bdcb5",
+   "bytes": 375114
+  },
+  "roster-NE.json": {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/ne/roster",
+   "requested_at": "2026-12-08T13:14:25.187447+00:00",
+   "received_at": "2026-12-08T13:14:25.476509+00:00",
+   "sha256": "4d19ca8bec0db617863c07d0843987e2cafec4fa891db4efde1709023d01dfd9",
+   "bytes": 369019
+  },
+  "roster-NO.json": {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/no/roster",
+   "requested_at": "2026-12-08T13:14:25.191262+00:00",
+   "received_at": "2026-12-08T13:14:25.494773+00:00",
+   "sha256": "b5a5687b9c4ce0f4d3ad9b05e50deaaeec6e5774ee7f308902db4a5d51167c05",
+   "bytes": 358867
+  },
+  "roster-NYG.json": {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/nyg/roster",
+   "requested_at": "2026-12-08T13:14:25.225887+00:00",
+   "received_at": "2026-12-08T13:14:25.501497+00:00",
+   "sha256": "aef1efca17a994d4f54ea64e0013996cc7c5ff0695841882c87e0ce25efd4c4a",
+   "bytes": 397596
+  },
+  "roster-NYJ.json": {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/nyj/roster",
+   "requested_at": "2026-12-08T13:14:25.243790+00:00",
+   "received_at": "2026-12-08T13:14:25.510211+00:00",
+   "sha256": "7fa6bf582415bb9e34d178a306c2d7daad8116027572bccf04130450f67e0ff4",
+   "bytes": 371636
+  },
+  "roster-PHI.json": {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/phi/roster",
+   "requested_at": "2026-12-08T13:14:25.312701+00:00",
+   "received_at": "2026-12-08T13:14:25.513787+00:00",
+   "sha256": "8e7ed60077ab0c66baed6513b996bd95e3922edeca454e6e1597e71055d90f6c",
+   "bytes": 355586
+  },
+  "roster-PIT.json": {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/pit/roster",
+   "requested_at": "2026-12-08T13:14:25.322787+00:00",
+   "received_at": "2026-12-08T13:14:25.524161+00:00",
+   "sha256": "5e966113f54f7f6f3709ea1d32dbe79e58339c8c0e0ad9368c3f45cb28d6ef0a",
+   "bytes": 377399
+  },
+  "roster-SEA.json": {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/sea/roster",
+   "requested_at": "2026-12-08T13:14:25.338328+00:00",
+   "received_at": "2026-12-08T13:14:25.529775+00:00",
+   "sha256": "5882660daeffb4fec62f248222d2123c363b4656230e653a1bed29bd514327c7",
+   "bytes": 390911
+  },
+  "roster-SF.json": {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/sf/roster",
+   "requested_at": "2026-12-08T13:14:25.412053+00:00",
+   "received_at": "2026-12-08T13:14:25.807814+00:00",
+   "sha256": "989b5536b689fc2172b89201f5543160129457ab655ebe882c4b2014072415cc",
+   "bytes": 411639
+  },
+  "roster-TB.json": {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/tb/roster",
+   "requested_at": "2026-12-08T13:14:25.464765+00:00",
+   "received_at": "2026-12-08T13:14:25.813068+00:00",
+   "sha256": "c010571982f18bd6fb112f7e81c3d4e35f4c9cbfc3688f1c33a56e5987e8b14c",
+   "bytes": 328808
+  },
+  "roster-TEN.json": {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/ten/roster",
+   "requested_at": "2026-12-08T13:14:25.477657+00:00",
+   "received_at": "2026-12-08T13:14:25.815733+00:00",
+   "sha256": "3ec4ecc4f3ce5e253974d2ad6adcb9791d72fdd9399d88e2d81bfab930434ce1",
+   "bytes": 382321
+  },
+  "roster-WSH.json": {
+   "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/wsh/roster",
+   "requested_at": "2026-12-08T13:14:25.480097+00:00",
+   "received_at": "2026-12-08T13:14:25.820495+00:00",
+   "sha256": "2893539795750419fa25589e99e9525a0662330d7f07aac4271d28f5fda2d7f8",
+   "bytes": 378250
+  }
+ },
+ "note": "No formal Week13 injury reports published yet (first official reports expected Wednesday Dec2). 33 current roster IR/Out-tagged players already withheld from the ranked TD board; see roster_injury_tags.json. Roster tags are not gameday clearance."
+}

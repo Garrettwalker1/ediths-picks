@@ -1,0 +1,5 @@
+# Week14 partial QB passing scenarios, Dec8
+
+Same established experimental method refit to new baseline and strictly earlier rows, not new validation. Two conditional start scenarios, shown beside the unchanged baseline: MIN Cousins (MIN at NE) and BAL Brissett (TB at BAL), each unilateral team swing with the opponent assumed at baseline-embedded QB production. That is an assumption, not verified health or a measured zero injury effect. Nine other replacement starters (ATL, CLE, IND, LV, MIA, NE, NO, PHI, PIT) are prior-dominated on same-season dropbacks, so numerical effects are withheld and recorded as side notes. Sources establish the prior Week 13 role and headline context only, not Week 14 clearance. Reports say MIA Willis may return and ATL Penix is out. Current team rosters verified. No QB rushing, non-QB or CFB correction and no stacking.
+
+Run build_cs.py, deploy_cs.py --cutoff 2026-12-08 --season 2026, apply_scenarios.py, verify_integration.py. Exact label (QB injury flag) preserved. Baseline remains beside scenario. Full-game injury effects null on 15 games.

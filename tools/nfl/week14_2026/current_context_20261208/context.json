@@ -1,0 +1,22 @@
+{
+ "updated_at": "2026-12-08T13:14:43.744681+00:00",
+ "kind": "Current factual overlay, not a numerical model refit",
+ "model_source": "../td_week14_primary.json",
+ "frozen_model_sha256": "3cb7f10419eb0fa2aacd39d3e0d0cf295ec668f8fe7c415281b6908de063084b",
+ "stats_through": "2026 Week13 finals; all193completedgameIDs verified in freshPBP and stats; noWeek14 plays.",
+ "withheld": [],
+ "availability": [],
+ "weather": {
+  "note": "Week14 outdoor venue forecasts retrieved Dec 8 for 13 outdoor games (two indoor venues listed as venue facts only). City-resolution kickoff-hour forecasts, context only, no numerical weather correction."
+ },
+ "judgment": {
+  "note": "No Week14 judgment picks issued at Tuesday release."
+ },
+ "limitations": [
+  "Raw model probabilities remain unchanged and uncalibrated.",
+  "No injury/QB/teammate redistribution or numerical weather effect.",
+  "Receipt prices are Tennessee references, not current live prices; implied probabilities include bookmaker margin.",
+  "No calibrated joint parlay probability or proven betting edge.",
+  "Week13 partial results do not enter the completed-week frozen forecast."
+ ]
+}

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T00:42:39.913Z",
+  "checked_at": "2026-12-08T01:42:41.756Z",
   "state": "IL",
   "scope": "NFL/CFB game sides, moneylines and totals only. Public signed-out Illinois; not Tennessee. Player-price coverage is partial and reported separately. Model/sealed evaluation references unchanged.",
   "nfl": {
@@ -1242,7 +1242,7 @@
       "under_price": -115,
       "kickoff": "2026-12-08T01:15Z",
       "event_id": "401873108",
-      "frozen": false,
+      "frozen": true,
       "display": "Seattle Seahawks -6.5 \u00b7 O/U 51.5"
     }
   },
@@ -5045,13 +5045,13 @@
   },
   "coverage": {
     "NFL": {
-      "matched": 1,
+      "matched": 0,
       "missing": 0,
-      "frozen": 13,
+      "frozen": 14,
       "unrestorable_started": 0,
       "prior_slate_frozen_preserved": 40,
-      "returned": 1,
-      "parsed": 1
+      "returned": 0,
+      "parsed": 0
     },
     "CFB": {
       "matched": 0,

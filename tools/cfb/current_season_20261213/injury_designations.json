@@ -11,18 +11,24 @@
         {
           "team": "Kennesaw State Owls",
           "rows": [],
-          "evidence_level": "unavailable",
-          "coverage": "unknown_not_healthy",
-          "checked_at": "2026-12-13T13:17:03.847368+00:00",
-          "numeric_adjustment": null
+          "evidence_level": "secondary_report_context_only",
+          "coverage": "reported_context_not_official_designation",
+          "checked_at": "2026-12-14T13:15:12.175048+00:00",
+          "numeric_adjustment": null,
+          "source_url": "https://thegamehaus.com/college-football/2026-is4s-salute-to-veterans-bowl-preview/2026/12/08/",
+          "report_date": "2026-12-08",
+          "report_posted_text": "Dec 8 (The Game Haus): QB Rickie Collins was reported questionable for this bowl. Checked Dec 14. Not a current official designation. Replacement role unknown."
         },
         {
           "team": "Tulsa Golden Hurricane",
           "rows": [],
-          "evidence_level": "unavailable",
-          "coverage": "unknown_not_healthy",
-          "checked_at": "2026-12-13T13:17:03.847368+00:00",
-          "numeric_adjustment": null
+          "evidence_level": "secondary_report_context_only",
+          "coverage": "reported_context_not_official_designation",
+          "checked_at": "2026-12-14T13:15:12.175048+00:00",
+          "numeric_adjustment": null,
+          "source_url": "https://www.rotowire.com/cfootball/headlines/baylor-hayes-news-wont-play-in-bowl-game-242772",
+          "report_date": "2026-12-07",
+          "report_posted_text": "Dec 7 (RotoWire): QB Baylor Hayes reportedly opted out of this bowl. Checked Dec 14. Not a current official designation. Replacement role unknown."
         }
       ],
       "numeric_adjustment": null
@@ -1014,7 +1020,8 @@
     "source_errors": {
       "HTTP Error 403: Forbidden": 4,
       "source stopped": 33
-    }
+    },
+    "secondary_context_only_teams": 2
   },
   "manifest": [
     {

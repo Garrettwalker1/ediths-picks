@@ -1,0 +1,294 @@
+{
+  "updated_at": "2026-12-15T13:16:49.817242+00:00",
+  "season": 2026,
+  "week": 15,
+  "kind": "Official dated practice context and ESPN roster tags, not full game status",
+  "frozen_model_sha256": "8c9890fe14ff60a5d74b14f5ab9c657f7632a7b478da125b903138231c27d283",
+  "policy": "Practice is not game status. No injury, teammate workload, or QB model redistribution. Current ESPN IR/Out roster tags can withhold players from ranks; they do not establish a final game-day designation.",
+  "rows": [
+    {
+      "team": "LAC",
+      "player": "Tre' Harris",
+      "player_id": "00-0040727",
+      "espn_id": "4686612",
+      "event_id": "401873124",
+      "designation": null,
+      "practice_status": "Limited",
+      "ir_tag": false,
+      "note": "Official Dec 14 practice report: estimated Monday limited (Back). No Week 15 game designation on this report.",
+      "formal_status_url": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15",
+      "checked_at": "2026-12-15T13:16:49.817242+00:00"
+    },
+    {
+      "team": "LAC",
+      "player": "David Njoku",
+      "player_id": "00-0033885",
+      "espn_id": "3123076",
+      "event_id": "401873124",
+      "designation": null,
+      "practice_status": "Limited",
+      "ir_tag": false,
+      "note": "Official Dec 14 practice report: estimated Monday limited (Shoulder). No Week 15 game designation on this report.",
+      "formal_status_url": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15",
+      "checked_at": "2026-12-15T13:16:49.817242+00:00"
+    },
+    {
+      "team": "LAC",
+      "player": "Kimani Vidal",
+      "player_id": "00-0039391",
+      "espn_id": "4430968",
+      "event_id": "401873124",
+      "designation": null,
+      "practice_status": "DNP",
+      "ir_tag": false,
+      "note": "Official Dec 14 practice report: estimated Monday dnp (Knee). No Week 15 game designation on this report.",
+      "formal_status_url": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15",
+      "checked_at": "2026-12-15T13:16:49.817242+00:00"
+    },
+    {
+      "team": "SF",
+      "player": "Mike Evans",
+      "player_id": "00-0031408",
+      "espn_id": "16737",
+      "event_id": "401873124",
+      "designation": null,
+      "practice_status": "DNP",
+      "ir_tag": false,
+      "note": "Official Dec 14 practice report: listed Monday dnp (Achilles). No Week 15 game designation on this report.",
+      "formal_status_url": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15",
+      "checked_at": "2026-12-15T13:16:49.817242+00:00"
+    },
+    {
+      "team": "SF",
+      "player": "Mac Jones",
+      "player_id": "00-0036972",
+      "espn_id": "4241464",
+      "event_id": "401873124",
+      "designation": null,
+      "practice_status": "Limited",
+      "ir_tag": false,
+      "note": "Official Dec 14 practice report: listed Monday limited (Ankle). No Week 15 game designation on this report.",
+      "formal_status_url": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15",
+      "checked_at": "2026-12-15T13:16:49.817242+00:00"
+    },
+    {
+      "team": "SF",
+      "player": "Deebo Samuel Sr.",
+      "player_id": "00-0035719",
+      "espn_id": "3126486",
+      "event_id": "401873124",
+      "designation": null,
+      "practice_status": "Limited",
+      "ir_tag": false,
+      "note": "Official Dec 14 practice report: listed Monday limited (Shoulder). No Week 15 game designation on this report.",
+      "formal_status_url": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15",
+      "checked_at": "2026-12-15T13:16:49.817242+00:00"
+    }
+  ],
+  "team_impacts": [],
+  "formal_reports": [
+    {
+      "event_id": "401873124",
+      "date": "2026-12-14",
+      "source_url": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15",
+      "crosscheck_url": "https://www.49ers.com/team/injury-report/week/reg-15",
+      "type": "official practice report, no game designation confirmed",
+      "rows": [
+        {
+          "team": "LAC",
+          "player": "Travis Burke",
+          "position": "T",
+          "injury": "Shoulder",
+          "practice_status": "Limited",
+          "practice_date": "2026-12-14",
+          "estimated": true,
+          "game_designation": null
+        },
+        {
+          "team": "LAC",
+          "player": "Tre' Harris",
+          "position": "WR",
+          "injury": "Back",
+          "practice_status": "Limited",
+          "practice_date": "2026-12-14",
+          "estimated": true,
+          "game_designation": null
+        },
+        {
+          "team": "LAC",
+          "player": "Daiyan Henley",
+          "position": "LB",
+          "injury": "Knee",
+          "practice_status": "DNP",
+          "practice_date": "2026-12-14",
+          "estimated": true,
+          "game_designation": null
+        },
+        {
+          "team": "LAC",
+          "player": "Derwin James Jr.^",
+          "position": "S",
+          "injury": "Hamstring",
+          "practice_status": "Limited",
+          "practice_date": "2026-12-14",
+          "estimated": true,
+          "game_designation": null
+        },
+        {
+          "team": "LAC",
+          "player": "David Njoku",
+          "position": "TE",
+          "injury": "Shoulder",
+          "practice_status": "Limited",
+          "practice_date": "2026-12-14",
+          "estimated": true,
+          "game_designation": null
+        },
+        {
+          "team": "LAC",
+          "player": "Kimani Vidal",
+          "position": "RB",
+          "injury": "Knee",
+          "practice_status": "DNP",
+          "practice_date": "2026-12-14",
+          "estimated": true,
+          "game_designation": null
+        },
+        {
+          "team": "SF",
+          "player": "Mike Evans",
+          "position": "WR",
+          "injury": "Achilles",
+          "practice_status": "DNP",
+          "practice_date": "2026-12-14",
+          "estimated": false,
+          "game_designation": null
+        },
+        {
+          "team": "SF",
+          "player": "Luke Gifford",
+          "position": "LB",
+          "injury": "Neck",
+          "practice_status": "Limited",
+          "practice_date": "2026-12-14",
+          "estimated": false,
+          "game_designation": null
+        },
+        {
+          "team": "SF",
+          "player": "Dre Greenlaw",
+          "position": "LB",
+          "injury": "Neck",
+          "practice_status": "Limited",
+          "practice_date": "2026-12-14",
+          "estimated": false,
+          "game_designation": null
+        },
+        {
+          "team": "SF",
+          "player": "Mac Jones",
+          "position": "QB",
+          "injury": "Ankle",
+          "practice_status": "Limited",
+          "practice_date": "2026-12-14",
+          "estimated": false,
+          "game_designation": null
+        },
+        {
+          "team": "SF",
+          "player": "Deommodore Lenoir",
+          "position": "CB",
+          "injury": "Knee",
+          "practice_status": "DNP",
+          "practice_date": "2026-12-14",
+          "estimated": false,
+          "game_designation": null
+        },
+        {
+          "team": "SF",
+          "player": "Siran Neal",
+          "position": "S",
+          "injury": "Knee/Foot",
+          "practice_status": "Limited",
+          "practice_date": "2026-12-14",
+          "estimated": false,
+          "game_designation": null
+        },
+        {
+          "team": "SF",
+          "player": "Dominick Puni",
+          "position": "G",
+          "injury": "Knee",
+          "practice_status": "Limited",
+          "practice_date": "2026-12-14",
+          "estimated": false,
+          "game_designation": null
+        },
+        {
+          "team": "SF",
+          "player": "Deebo Samuel Sr.",
+          "position": "WR",
+          "injury": "Shoulder",
+          "practice_status": "Limited",
+          "practice_date": "2026-12-14",
+          "estimated": false,
+          "game_designation": null
+        },
+        {
+          "team": "SF",
+          "player": "Upton Stout",
+          "position": "CB",
+          "injury": "Shoulder",
+          "practice_status": "Limited",
+          "practice_date": "2026-12-14",
+          "estimated": false,
+          "game_designation": null
+        },
+        {
+          "team": "SF",
+          "player": "Garret Wallow",
+          "position": "LB",
+          "injury": "Ankle",
+          "practice_status": "Limited",
+          "practice_date": "2026-12-14",
+          "estimated": false,
+          "game_designation": null
+        }
+      ]
+    }
+  ],
+  "role_updates": [],
+  "unmapped_report_identities": [],
+  "reports_unverified_for_event_ids": [
+    "401873125",
+    "401873126",
+    "401873127",
+    "401873128",
+    "401873129",
+    "401873130",
+    "401873131",
+    "401873132",
+    "401873133",
+    "401873134",
+    "401873135",
+    "401873136",
+    "401873137",
+    "401873138",
+    "401873139"
+  ],
+  "source_manifest": {
+    "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15": {
+      "sha256_extracted_text": "b69dfe410fcb463c976a3419eaf2b939d22632855dc6a5be6ca52c941e2bdd3f",
+      "receipt": "verified readable source at collection, not signed source time"
+    },
+    "https://www.49ers.com/team/injury-report/week/reg-15": {
+      "sha256_extracted_text": "63a14aa671b72bddb8956c6c8ec79ca9199c440cbf85181b1bd0f7cb8adc8b7c",
+      "receipt": "verified readable source at collection, not signed source time"
+    },
+    "https://lineupfield.com/starting-quarterbacks/": {
+      "sha256_extracted_text": "09379bbf60ab80383216326e5ef2783db824e0e104d8d6bc5a0a6ece41db983f",
+      "receipt": "verified readable source at collection, not signed source time"
+    }
+  },
+  "note": "One official Week 15 matchup practice report checked, no game designations confirmed. Other 15 games not verified. 40 roster IR/Out-tagged players withheld from primary rankings, not classified as formal week-specific OUT."
+}

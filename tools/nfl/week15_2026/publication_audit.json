@@ -1,0 +1,41 @@
+{
+  "checked_at": "2026-12-15T13:17:55.510867+00:00",
+  "prior_issue_all_original_seal_hashes_exact": true,
+  "current_inputs": {
+    "games_completed": 208,
+    "stat_and_PBP_game_team_pairs": 416,
+    "playing_rosters": 32
+  },
+  "first_kickoff": "2026-12-18T01:15:00+00:00",
+  "new_future_games": 16,
+  "core_training_rows": 1487,
+  "TD_primary_model_frozen": true,
+  "TD_ranked": 226,
+  "TD_unranked": 358,
+  "TD_withheld_roster_tags": 40,
+  "QB_conditional": 2,
+  "QB_full_game_adjustments": 0,
+  "official_availability_reports": 1,
+  "nfl_weather": {
+    "rows": 16,
+    "weather_forecasts": 12,
+    "indoor_no_forecast": 4,
+    "roof_unverified": 0,
+    "missing": 0
+  },
+  "cfb_weather": {
+    "context_only_no_adjustment": 13,
+    "indoor_venue": 6,
+    "verified_city_coordinates_unavailable": 2,
+    "outside_forecast_horizon": 19
+  },
+  "lib_versions": {
+    "pandas": "2.3.3",
+    "numpy": "2.2.6",
+    "sklearn": "1.7.2",
+    "pyarrow": "25.0.1"
+  },
+  "generic_player_projections_changed": false,
+  "book_or_private_fantasy_mutations": false,
+  "accuracy_claim": false
+}

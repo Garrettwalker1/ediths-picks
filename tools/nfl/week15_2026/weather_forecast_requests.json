@@ -1,0 +1,130 @@
+{
+ "401873124": {
+  "url": "https://api.open-meteo.com/v1/forecast?latitude=33.96168&longitude=-118.35313&hourly=temperature_2m%2Cprecipitation_probability%2Cprecipitation%2Cwind_speed_10m%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=UTC&forecast_days=10",
+  "coords": {
+   "name": "Inglewood",
+   "latitude": 33.96168,
+   "longitude": -118.35313,
+   "admin1": "California",
+   "source_url": "https://geocoding-api.open-meteo.com/v1/search?name=Inglewood&count=100&language=en&format=json"
+  }
+ },
+ "401873125": {
+  "url": "https://api.open-meteo.com/v1/forecast?latitude=39.95238&longitude=-75.16362&hourly=temperature_2m%2Cprecipitation_probability%2Cprecipitation%2Cwind_speed_10m%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=UTC&forecast_days=10",
+  "coords": {
+   "latitude": 39.95238,
+   "longitude": -75.16362,
+   "name": "Philadelphia",
+   "admin1": "Pennsylvania",
+   "resolution": "city forecast, not stadium microclimate",
+   "geocoding_source": "Open-Meteo geocoding"
+  }
+ },
+ "401873126": {
+  "url": "https://api.open-meteo.com/v1/forecast?latitude=42.76756&longitude=-78.74392&hourly=temperature_2m%2Cprecipitation_probability%2Cprecipitation%2Cwind_speed_10m%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=UTC&forecast_days=10",
+  "coords": {
+   "name": "Orchard Park",
+   "latitude": 42.76756,
+   "longitude": -78.74392,
+   "admin1": "New York",
+   "source_url": "https://geocoding-api.open-meteo.com/v1/search?name=Orchard%20Park&count=100&language=en&format=json",
+   "county_resolution_source": "https://www.buffalobills.com/stadium/parking",
+   "county": "Erie"
+  }
+ },
+ "401873133": {
+  "url": "https://api.open-meteo.com/v1/forecast?latitude=44.51916&longitude=-88.01983&hourly=temperature_2m%2Cprecipitation_probability%2Cprecipitation%2Cwind_speed_10m%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=UTC&forecast_days=10",
+  "coords": {
+   "latitude": 44.51916,
+   "longitude": -88.01983,
+   "name": "Green Bay",
+   "admin1": "Wisconsin",
+   "resolution": "city forecast, not stadium microclimate",
+   "geocoding_source": "Open-Meteo geocoding"
+  }
+ },
+ "401873131": {
+  "url": "https://api.open-meteo.com/v1/forecast?latitude=36.16589&longitude=-86.78444&hourly=temperature_2m%2Cprecipitation_probability%2Cprecipitation%2Cwind_speed_10m%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=UTC&forecast_days=10",
+  "coords": {
+   "latitude": 36.16589,
+   "longitude": -86.78444,
+   "name": "Nashville",
+   "admin1": "Tennessee",
+   "resolution": "city forecast, not stadium microclimate",
+   "geocoding_source": "Open-Meteo geocoding",
+   "source_url": "https://geocoding-api.open-meteo.com/v1/search?name=Nashville&count=10&language=en&format=json"
+  }
+ },
+ "401873130": {
+  "url": "https://api.open-meteo.com/v1/forecast?latitude=40.83399&longitude=-74.09709&hourly=temperature_2m%2Cprecipitation_probability%2Cprecipitation%2Cwind_speed_10m%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=UTC&forecast_days=10",
+  "coords": {
+   "name": "East Rutherford",
+   "latitude": 40.83399,
+   "longitude": -74.09709,
+   "admin1": "New Jersey",
+   "source_url": "https://geocoding-api.open-meteo.com/v1/search?name=East%20Rutherford&count=100&language=en&format=json"
+  }
+ },
+ "401873128": {
+  "url": "https://api.open-meteo.com/v1/forecast?latitude=40.44062&longitude=-79.99589&hourly=temperature_2m%2Cprecipitation_probability%2Cprecipitation%2Cwind_speed_10m%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=UTC&forecast_days=10",
+  "coords": {
+   "latitude": 40.44062,
+   "longitude": -79.99589,
+   "name": "Pittsburgh",
+   "admin1": "Pennsylvania",
+   "resolution": "city forecast, not stadium microclimate",
+   "geocoding_source": "Open-Meteo geocoding"
+  }
+ },
+ "401873134": {
+  "url": "https://api.open-meteo.com/v1/forecast?latitude=27.94752&longitude=-82.45843&hourly=temperature_2m%2Cprecipitation_probability%2Cprecipitation%2Cwind_speed_10m%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=UTC&forecast_days=10",
+  "coords": {
+   "latitude": 27.94752,
+   "longitude": -82.45843,
+   "name": "Tampa",
+   "admin1": "Florida",
+   "resolution": "city forecast, not stadium microclimate",
+   "geocoding_source": "Open-Meteo geocoding"
+  }
+ },
+ "401873127": {
+  "url": "https://api.open-meteo.com/v1/forecast?latitude=38.934&longitude=-76.89664&hourly=temperature_2m%2Cprecipitation_probability%2Cprecipitation%2Cwind_speed_10m%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=UTC&forecast_days=10",
+  "coords": {
+   "name": "Landover",
+   "latitude": 38.934,
+   "longitude": -76.89664,
+   "admin1": "Maryland",
+   "source_url": "https://geocoding-api.open-meteo.com/v1/search?name=Landover&count=100&language=en&format=json"
+  }
+ },
+ "401873129": {
+  "url": "https://api.open-meteo.com/v1/forecast?latitude=35.22709&longitude=-80.84313&hourly=temperature_2m%2Cprecipitation_probability%2Cprecipitation%2Cwind_speed_10m%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=UTC&forecast_days=10",
+  "coords": {
+   "name": "Charlotte",
+   "latitude": 35.22709,
+   "longitude": -80.84313,
+   "admin1": "North Carolina",
+   "source_url": "https://geocoding-api.open-meteo.com/v1/search?name=Charlotte&count=100&language=en&format=json"
+  }
+ },
+ "401873136": {
+  "url": "https://api.open-meteo.com/v1/forecast?latitude=33.96168&longitude=-118.35313&hourly=temperature_2m%2Cprecipitation_probability%2Cprecipitation%2Cwind_speed_10m%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=UTC&forecast_days=10",
+  "coords": {
+   "name": "Inglewood",
+   "latitude": 33.96168,
+   "longitude": -118.35313,
+   "admin1": "California",
+   "source_url": "https://geocoding-api.open-meteo.com/v1/search?name=Inglewood&count=100&language=en&format=json"
+  }
+ },
+ "401873139": {
+  "url": "https://api.open-meteo.com/v1/forecast?latitude=39.09973&longitude=-94.57857&hourly=temperature_2m%2Cprecipitation_probability%2Cprecipitation%2Cwind_speed_10m%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=UTC&forecast_days=10",
+  "coords": {
+   "name": "Kansas City",
+   "latitude": 39.09973,
+   "longitude": -94.57857,
+   "admin1": "Missouri",
+   "source_url": "https://geocoding-api.open-meteo.com/v1/search?name=Kansas%20City&count=100&language=en&format=json"
+  }
+ }
+}

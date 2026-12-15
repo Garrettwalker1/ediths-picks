@@ -1,0 +1,3 @@
+# NFL Week 15 current-season core
+
+One new issue based on completed games through Week 14, not a new model specification or accuracy claim. Exact ESPN event IDs and kickoff dates were joined for all 16 games. The 208 completed games had 416 exact team/game pairs in both player stats and eligible PBP. `build.py` assembles mirrored past-only same-season features and fits the authorized fixed Ridge specification; `verify.py` recreates the coefficients, verifies cutoff and side-swap invariants, and checks the complete prior slate. See the Week 15 publication audit and original issue hash seal in the sibling Week 15 directory.

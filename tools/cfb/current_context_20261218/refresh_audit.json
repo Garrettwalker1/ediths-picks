@@ -1,0 +1,86 @@
+{
+  "checked_at": "2026-12-18T13:15:47.155037+00:00",
+  "retained_forecast_path": "tools/cfb/current_season_20261217/current_forecasts.json",
+  "retained_forecast_sha256": "4df8a9ccd0575217983883e79b6e86339eb9f8914d2693a19f7fe643eaad7f80",
+  "retained_ranking_path": "tools/cfb/week_daily_20261217/power_ratings.json",
+  "rank_sha256": "ca9c85100f60e02491da99d805c631a7bad86fef813f2261e03b223a73fcb863",
+  "finals": 905,
+  "new_final_ids": [],
+  "forecast_rows": 37,
+  "unresolved": 7,
+  "roster_teams": 74,
+  "roster_athlete_content_changes": 0,
+  "ap_last_updated": "2026-12-06T19:12Z",
+  "checks": [
+    {
+      "conference": "CFP",
+      "url": "https://app.hdintelligence.com/api/get-publish-public",
+      "parameters": {
+        "sport": "Football",
+        "organization": "CFP",
+        "conference": "CFP"
+      },
+      "requested_at": "2026-12-18T13:14:58.214153+00:00",
+      "received_at": "2026-12-18T13:14:58.672451+00:00",
+      "original_response_sha256": "8ea13643ff2bd552702309f5d0ce7b7ecf6141e2a45c4f10e13cbd9d4630346d",
+      "normalized_data_sha256": "8ddbd2c40c51cd6979634bf0cff93901768a5ff58d3e7189a536902e1623c16c",
+      "stored_sha256": "654adeebb226887ff8fdf694021ce6e92d0e08c9097cbc7d204a64b18c08c39a",
+      "filename": "CFP-official-public.json.gz",
+      "normalization": "Presentation-only image/logo/font/color/style fields omitted, not raw reply archive."
+    },
+    {
+      "conference": "SEC",
+      "url": "https://app.hdintelligence.com/api/get-publish-public",
+      "parameters": {
+        "sport": "Football",
+        "organization": "SEC",
+        "conference": "SEC"
+      },
+      "requested_at": "2026-12-18T13:14:58.849046+00:00",
+      "received_at": "2026-12-18T13:14:58.997589+00:00",
+      "original_response_sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "normalized_data_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "stored_sha256": "c14bfcf1832a180081ce0abd2061eeb1dc780074f0c2cdfd923be805f2407368",
+      "filename": "SEC-official-public.json.gz",
+      "normalization": "Presentation-only image/logo/font/color/style fields omitted, not raw reply archive."
+    },
+    {
+      "conference": "ACC",
+      "url": "https://app.hdintelligence.com/api/get-publish-public",
+      "parameters": {
+        "sport": "Football",
+        "organization": "ACC",
+        "conference": "ACC"
+      },
+      "requested_at": "2026-12-18T13:14:59.107256+00:00",
+      "received_at": "2026-12-18T13:14:59.221736+00:00",
+      "original_response_sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "normalized_data_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "stored_sha256": "c14bfcf1832a180081ce0abd2061eeb1dc780074f0c2cdfd923be805f2407368",
+      "filename": "ACC-official-public.json.gz",
+      "normalization": "Presentation-only image/logo/font/color/style fields omitted, not raw reply archive."
+    },
+    {
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?year=2026&seasontype=2&week=15&groups=80&limit=400",
+      "filename": "slate2.json.gz",
+      "sha256": "59ca1b53897e8706e7532a250221497061bd5dc82dc68286d6cb4cb9ad97502f",
+      "stored_sha256": "5609ea5c4c7d02c571c8bba7f0e4c3ce52fb22e7a9b21455289fb3619c735970",
+      "local_stored_at": "2026-12-18T13:13:57.144776+00:00"
+    },
+    {
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?year=2026&seasontype=3&week=1&groups=80&limit=400",
+      "filename": "slate3.json.gz",
+      "sha256": "cfd99651e5efa9f70057f0d5189f958a75fb7af77d3f01dda12f8b486774737f",
+      "stored_sha256": "d9930e2247ec061eefad096ab84be7042a75211d40e43bb52fa4d6ee133277a7",
+      "local_stored_at": "2026-12-18T13:13:57.300778+00:00"
+    },
+    {
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings",
+      "filename": "rankings.json.gz",
+      "sha256": "0ae9d521fc635168225314c1d7004e9dfeebca3981ecc9bd58cd9be9feee07f7",
+      "stored_sha256": "fed73a4ce293254d177f37a36dfd55e913d9e524511c20ba57ca0745506537a1",
+      "local_stored_at": "2026-12-18T13:14:07.370295+00:00"
+    }
+  ],
+  "first_kickoff": "2026-12-18T16:00Z"
+}

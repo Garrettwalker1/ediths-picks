@@ -1,0 +1,50 @@
+[
+  {
+    "conference": "CFP",
+    "url": "https://app.hdintelligence.com/api/get-publish-public",
+    "parameters": {
+      "sport": "Football",
+      "organization": "CFP",
+      "conference": "CFP"
+    },
+    "requested_at": "2026-12-18T13:14:58.214153+00:00",
+    "received_at": "2026-12-18T13:14:58.672451+00:00",
+    "original_response_sha256": "8ea13643ff2bd552702309f5d0ce7b7ecf6141e2a45c4f10e13cbd9d4630346d",
+    "normalized_data_sha256": "8ddbd2c40c51cd6979634bf0cff93901768a5ff58d3e7189a536902e1623c16c",
+    "stored_sha256": "654adeebb226887ff8fdf694021ce6e92d0e08c9097cbc7d204a64b18c08c39a",
+    "filename": "CFP-official-public.json.gz",
+    "normalization": "Presentation-only image/logo/font/color/style fields omitted, not raw reply archive."
+  },
+  {
+    "conference": "SEC",
+    "url": "https://app.hdintelligence.com/api/get-publish-public",
+    "parameters": {
+      "sport": "Football",
+      "organization": "SEC",
+      "conference": "SEC"
+    },
+    "requested_at": "2026-12-18T13:14:58.849046+00:00",
+    "received_at": "2026-12-18T13:14:58.997589+00:00",
+    "original_response_sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "normalized_data_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stored_sha256": "c14bfcf1832a180081ce0abd2061eeb1dc780074f0c2cdfd923be805f2407368",
+    "filename": "SEC-official-public.json.gz",
+    "normalization": "Presentation-only image/logo/font/color/style fields omitted, not raw reply archive."
+  },
+  {
+    "conference": "ACC",
+    "url": "https://app.hdintelligence.com/api/get-publish-public",
+    "parameters": {
+      "sport": "Football",
+      "organization": "ACC",
+      "conference": "ACC"
+    },
+    "requested_at": "2026-12-18T13:14:59.107256+00:00",
+    "received_at": "2026-12-18T13:14:59.221736+00:00",
+    "original_response_sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "normalized_data_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stored_sha256": "c14bfcf1832a180081ce0abd2061eeb1dc780074f0c2cdfd923be805f2407368",
+    "filename": "ACC-official-public.json.gz",
+    "normalization": "Presentation-only image/logo/font/color/style fields omitted, not raw reply archive."
+  }
+]

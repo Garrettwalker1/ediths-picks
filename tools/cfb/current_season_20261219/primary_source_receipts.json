@@ -1,0 +1,27 @@
+[
+  {
+    "conference": "CFP",
+    "url": "https://app.hdintelligence.com/api/get-publish-public",
+    "parameters": {
+      "sport": "Football",
+      "organization": "CFP",
+      "conference": "CFP"
+    },
+    "requested_at": "2026-12-19T13:19:49.316401+00:00",
+    "received_at": "2026-12-19T13:19:50.231572+00:00",
+    "original_response_sha256": "b2225b9ab271a5c21ff5e8f66ffaad9af823e0f90518620daaebaf71070538ca",
+    "normalized_data_sha256": "51f2d2f9016751bc820e423c7ad4df6700577d5fa5832eeefef62a813cbf8a12",
+    "stored_sha256": "9f7ec21cadf6984ec8102d0a0138e416eb910927cc1158ac8c255d6a4de0d5d4",
+    "filename": "CFP-official-public.json.gz",
+    "normalization": "Presentation-only image/logo/font/color/style fields omitted, not raw reply archive.",
+    "league_page": "https://collegefootballplayoff.com/sports/2026/12/8/reports"
+  },
+  {
+    "kind": "official bowl matchup and venue",
+    "event_id": "401874342",
+    "source_url": "https://chick-fil-apeachbowl.com/news/2026/12/18/general-byu-georgia-matchup-set-for-cfp-quarterfinal-at-the-chick-fil-a-peach-bowl",
+    "observed_at": "2026-12-19T13:23:02.531181+00:00",
+    "readable_text_sha256": "ef76d99e3083024b7837a413d2f7aa893d9a2a6c43bdce98fbde0a7aa85f8710",
+    "location_note": "Official bowl and Georgia team sources match ESPN stadium; general CFP schedule location text differed, not used for venue binding."
+  }
+]

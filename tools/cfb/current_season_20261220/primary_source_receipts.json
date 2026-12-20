@@ -1,0 +1,56 @@
+[
+  {
+    "conference": "CFP",
+    "url": "https://app.hdintelligence.com/api/get-publish-public",
+    "parameters": {
+      "sport": "Football",
+      "organization": "CFP",
+      "conference": "CFP"
+    },
+    "requested_at": "2026-12-20T13:21:06.603626+00:00",
+    "received_at": "2026-12-20T13:21:06.918463+00:00",
+    "original_response_sha256": "1b8af0e272b12a039db787d5d1276806c20a55335096ce9dee3f9bc4ef789734",
+    "normalized_data_sha256": "32a0a341399c9105f52bf5acbc0e1a7aacd0e3df727ef49669628db10072cd41",
+    "stored_sha256": "ad352e0f1eb3973f0d0f58335628e33c89783cbfadcd24c832be9f5b5c5dd2dc",
+    "filename": "CFP-official-public.json.gz",
+    "normalization": "Presentation-only image/logo/font/color/style fields omitted, not raw reply archive.",
+    "league_page": "https://collegefootballplayoff.com/sports/2026/12/8/reports",
+    "scope": "All visible reports matched completed games; none carried forward."
+  },
+  {
+    "kind": "official team availability notice",
+    "event_id": "401874407",
+    "source_url": "https://goblueraiders.com/news/2026/12/12/football-gagliano-to-enter-transfer-portal-will-not-play-in-myrtle-beach-bowl",
+    "source_date": "2026-12-12",
+    "observed_at": "2026-12-20T13:23:17.180699+00:00",
+    "readable_text_sha256": "a6cb20f07c348218a9e034fe0c057b897013ac172b6d802e517cb9afd28d3b3f",
+    "matchup_source_url": "https://appstatesports.com/news/2026/12/19/football-game-day-preview-myrtle-beach-bowl-pits-mountaineers-against-middle-tennessee.aspx"
+  },
+  {
+    "event_id": "401874299",
+    "bowl": "Vrbo Fiesta Bowl",
+    "source_url": "https://collegefootballplayoff.com/sports/football/schedule/2026-27",
+    "source_kickoff": "Dec 30 7:30 PM ET",
+    "source_city": "Glendale, AZ",
+    "observed_at": "2026-12-20T13:23:17.180699+00:00",
+    "readable_text_sha256": "57eb25376e9ca20e0920d3d0b2d4c853b2aab037f950db4c642e25b658a9ba8f"
+  },
+  {
+    "event_id": "401874320",
+    "bowl": "Goodyear Cotton Bowl Classic",
+    "source_url": "https://collegefootballplayoff.com/sports/football/schedule/2026-27",
+    "source_kickoff": "Jan 1 NOON ET",
+    "source_city": "Arlington, TX",
+    "observed_at": "2026-12-20T13:23:17.180699+00:00",
+    "readable_text_sha256": "57eb25376e9ca20e0920d3d0b2d4c853b2aab037f950db4c642e25b658a9ba8f"
+  },
+  {
+    "event_id": "401874321",
+    "bowl": "Rose Bowl Game presented by Prudential",
+    "source_url": "https://collegefootballplayoff.com/sports/football/schedule/2026-27",
+    "source_kickoff": "Jan 1 8 PM ET",
+    "source_city": "Pasadena, CA",
+    "observed_at": "2026-12-20T13:23:17.180699+00:00",
+    "readable_text_sha256": "57eb25376e9ca20e0920d3d0b2d4c853b2aab037f950db4c642e25b658a9ba8f"
+  }
+]

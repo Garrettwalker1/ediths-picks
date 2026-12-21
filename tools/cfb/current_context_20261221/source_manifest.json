@@ -1,0 +1,26 @@
+[
+  {
+    "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?year=2026&seasontype=2&week=15&groups=80&limit=400",
+    "requested_at": "2026-12-21T13:19:52.869281668Z",
+    "received_at": "2026-12-21T13:19:53.010440031Z",
+    "sha256": "59ca1b53897e8706e7532a250221497061bd5dc82dc68286d6cb4cb9ad97502f",
+    "stored_sha256": "5609ea5c4c7d02c571c8bba7f0e4c3ce52fb22e7a9b21455289fb3619c735970",
+    "storage_path": "tools/cfb/current_context_20261221/sources/week15.json.gz"
+  },
+  {
+    "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?year=2026&seasontype=3&week=1&groups=80&limit=400",
+    "requested_at": "2026-12-21T13:19:53.011351413Z",
+    "received_at": "2026-12-21T13:19:53.294733761Z",
+    "sha256": "067b0b8518085b3ee0c4cf5f679c976a1e61110e3dcfb1a46309c0837125c1d8",
+    "stored_sha256": "56eeda0c57633875d1e262bb7f011b15773c8bb62563ff89728ed7e80116f48f",
+    "storage_path": "tools/cfb/current_context_20261221/sources/postseason-week1.json.gz"
+  },
+  {
+    "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/rankings",
+    "requested_at": "2026-12-21T13:21:15.631118711Z",
+    "received_at": "2026-12-21T13:21:15.797504762Z",
+    "sha256": "afb2c4e3b3bf7a38b17fd740c3536bf56b206e685a9eca1190c4ca14791af64d",
+    "stored_sha256": "487a1edbaadc3b2cc9d1cb70788697018f7e89359f0787ff0b855103447c6c8e",
+    "storage_path": "tools/cfb/current_context_20261221/sources/ap_rankings.json.gz"
+  }
+]

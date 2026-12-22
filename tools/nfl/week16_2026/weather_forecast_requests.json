@@ -1,0 +1,98 @@
+{
+ "401873140": {
+  "url": "https://api.open-meteo.com/v1/forecast?latitude=39.95238&longitude=-75.16362&hourly=temperature_2m%2Cprecipitation_probability%2Cprecipitation%2Cwind_speed_10m%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=UTC&forecast_days=10",
+  "coords": {
+   "latitude": 39.95238,
+   "longitude": -75.16362,
+   "name": "Philadelphia",
+   "admin1": "Pennsylvania",
+   "resolution": "city forecast, not stadium microclimate",
+   "geocoding_source": "Open-Meteo geocoding"
+  }
+ },
+ "401873141": {
+  "url": "https://api.open-meteo.com/v1/forecast?latitude=41.85003&longitude=-87.65005&hourly=temperature_2m%2Cprecipitation_probability%2Cprecipitation%2Cwind_speed_10m%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=UTC&forecast_days=10",
+  "coords": {
+   "name": "Chicago",
+   "latitude": 41.85003,
+   "longitude": -87.65005,
+   "admin1": "Illinois",
+   "source_url": "https://geocoding-api.open-meteo.com/v1/search?name=Chicago&count=100&language=en&format=json"
+  }
+ },
+ "401873142": {
+  "url": "https://api.open-meteo.com/v1/forecast?latitude=39.73915&longitude=-104.9847&hourly=temperature_2m%2Cprecipitation_probability%2Cprecipitation%2Cwind_speed_10m%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=UTC&forecast_days=10",
+  "coords": {
+   "name": "Denver",
+   "latitude": 39.73915,
+   "longitude": -104.9847,
+   "admin1": "Colorado",
+   "source_url": "https://geocoding-api.open-meteo.com/v1/search?name=Denver&count=100&language=en&format=json"
+  }
+ },
+ "401873143": {
+  "url": "https://api.open-meteo.com/v1/forecast?latitude=47.60621&longitude=-122.33207&hourly=temperature_2m%2Cprecipitation_probability%2Cprecipitation%2Cwind_speed_10m%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=UTC&forecast_days=10",
+  "coords": {
+   "latitude": 47.60621,
+   "longitude": -122.33207,
+   "name": "Seattle",
+   "admin1": "Washington",
+   "resolution": "city forecast, not stadium microclimate",
+   "geocoding_source": "Open-Meteo geocoding",
+   "source_url": "https://geocoding-api.open-meteo.com/v1/search?name=Seattle&count=10&language=en&format=json"
+  }
+ },
+ "401873150": {
+  "url": "https://api.open-meteo.com/v1/forecast?latitude=25.94204&longitude=-80.2456&hourly=temperature_2m%2Cprecipitation_probability%2Cprecipitation%2Cwind_speed_10m%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=UTC&forecast_days=10",
+  "coords": {
+   "latitude": 25.94204,
+   "longitude": -80.2456,
+   "name": "Miami Gardens",
+   "admin1": "Florida",
+   "resolution": "city forecast, not stadium microclimate",
+   "geocoding_source": "Open-Meteo geocoding"
+  }
+ },
+ "401873151": {
+  "url": "https://api.open-meteo.com/v1/forecast?latitude=40.83399&longitude=-74.09709&hourly=temperature_2m%2Cprecipitation_probability%2Cprecipitation%2Cwind_speed_10m%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=UTC&forecast_days=10",
+  "coords": {
+   "name": "East Rutherford",
+   "latitude": 40.83399,
+   "longitude": -74.09709,
+   "admin1": "New Jersey",
+   "source_url": "https://geocoding-api.open-meteo.com/v1/search?name=East%20Rutherford&count=100&language=en&format=json"
+  }
+ },
+ "401873144": {
+  "url": "https://api.open-meteo.com/v1/forecast?latitude=40.44062&longitude=-79.99589&hourly=temperature_2m%2Cprecipitation_probability%2Cprecipitation%2Cwind_speed_10m%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=UTC&forecast_days=10",
+  "coords": {
+   "latitude": 40.44062,
+   "longitude": -79.99589,
+   "name": "Pittsburgh",
+   "admin1": "Pennsylvania",
+   "resolution": "city forecast, not stadium microclimate",
+   "geocoding_source": "Open-Meteo geocoding"
+  }
+ },
+ "401873149": {
+  "url": "https://api.open-meteo.com/v1/forecast?latitude=39.29038&longitude=-76.61219&hourly=temperature_2m%2Cprecipitation_probability%2Cprecipitation%2Cwind_speed_10m%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=UTC&forecast_days=10",
+  "coords": {
+   "latitude": 39.29038,
+   "longitude": -76.61219,
+   "name": "Baltimore",
+   "admin1": "Maryland",
+   "resolution": "city forecast, not stadium microclimate",
+   "geocoding_source": "Open-Meteo geocoding"
+  }
+ },
+ "401873153": {
+  "url": "https://api.open-meteo.com/v1/forecast?latitude=39.09973&longitude=-94.57857&hourly=temperature_2m%2Cprecipitation_probability%2Cprecipitation%2Cwind_speed_10m%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=UTC&forecast_days=10",
+  "coords": {
+   "name": "Kansas City",
+   "latitude": 39.09973,
+   "longitude": -94.57857,
+   "admin1": "Missouri",
+   "source_url": "https://geocoding-api.open-meteo.com/v1/search?name=Kansas%20City&count=100&language=en&format=json"
+  }
+ }
+}

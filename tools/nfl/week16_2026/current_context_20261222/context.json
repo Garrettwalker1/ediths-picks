@@ -1,0 +1,78 @@
+{
+  "updated_at": "2026-12-22T13:15:00.937156+00:00",
+  "kind": "Week 16 factual context, no numerical refit",
+  "model_source": "../td_week16_primary.json",
+  "frozen_model_sha256": "468479565db1ce94a9d363758abbfe05db3cf6c81385e25f71359c22cc46869d",
+  "stats_through": "2026 Week 15 finals only (224 games).",
+  "withheld": [],
+  "availability": [],
+  "weather": {
+    "note": "Nine outdoor games have city-level kickoff forecasts. Seven venue records are indoor; three retractable roof decisions are not verified. No weather correction."
+  },
+  "judgment": {
+    "note": "No Week 16 judgment picks issued at this release."
+  },
+  "receipt_prices": [],
+  "role_updates": [
+    {
+      "team": "ARI",
+      "player": "Carson Beck",
+      "event_id": "401873148",
+      "role_status": "named_starter_team_source",
+      "note": "Head coach named the starter, reported by NFL.com. Not a final active list.",
+      "source_urls": [
+        "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-dec-21"
+      ]
+    },
+    {
+      "team": "PIT",
+      "player": "Will Howard",
+      "event_id": "401873144",
+      "role_status": "named_starter_team_source",
+      "note": "Head coach named the starter, reported by NFL.com. Not a final active list.",
+      "source_urls": [
+        "https://www.nfl.com/news/steelers-will-howard-starting-qb-panthers-mason-rudolph-injury"
+      ]
+    },
+    {
+      "team": "PHI",
+      "player": "Tanner McKee",
+      "event_id": "401873140",
+      "role_status": "conditional_reported_expected_not_confirmed",
+      "note": "NFL.com reports McKee in line to start, not official clearance.",
+      "source_urls": [
+        "https://www.nfl.com/news/eagles-qb-joe-milton-high-ankle-sprain-out-2026-season-tanner-mckee"
+      ]
+    },
+    {
+      "team": "BAL",
+      "player": "Jacoby Brissett",
+      "event_id": "401873149",
+      "role_status": "conditional_latest_completed_start_and_dated_secondary_depth_chart_not_week16_clearance",
+      "note": "Latest completed start matches the dated secondary depth chart and current ESPN owning-team roster by stable IDs. This does not make the Week 16 starting role or injury/availability official. Same-season performance may include another team. Numerical effect conditional on the named player starting. The owning team lists him first; this is not the final Week 16 active list.",
+      "source_urls": [
+        "https://lineupfield.com/starting-quarterbacks/",
+        "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/bal/roster",
+        "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+        "https://www.baltimoreravens.com/team/depth-chart"
+      ]
+    },
+    {
+      "team": "MIN",
+      "player": "Kirk Cousins",
+      "event_id": "401873147",
+      "role_status": "conditional_latest_completed_start_and_dated_secondary_depth_chart_not_week16_clearance",
+      "note": "Latest completed start matches the dated secondary depth chart and current ESPN owning-team roster by stable IDs. This does not make the Week 16 starting role or injury/availability official. Same-season performance may include another team. Numerical effect conditional on the named player starting. The owning team lists him first; this is not the final Week 16 active list.",
+      "source_urls": [
+        "https://lineupfield.com/starting-quarterbacks/",
+        "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/min/roster",
+        "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+        "https://www.vikings.com/team/depth-chart"
+      ]
+    }
+  ],
+  "limitations": [
+    "Roster and practice context are not game clearance.",
+    "No numerical adjustment, price capture, or odds input."
+  ]
+}

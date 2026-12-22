@@ -1,0 +1,522 @@
+{
+ "scope": "All-position rushing or passing TDs allowed/game, REG weeks1-15; rank1fewest/32most, average ties. Passing TD allowed is not receiving-TD defense specific to WR/TE/RB.",
+ "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.parquet",
+ "metrics": {
+  "rush": {
+   "ARI": {
+    "games": 14,
+    "tds": 17,
+    "per_game": 1.2142857142857142,
+    "rank": 25.5,
+    "rank_low": 25,
+    "rank_high": 26
+   },
+   "ATL": {
+    "games": 14,
+    "tds": 15,
+    "per_game": 1.0714285714285714,
+    "rank": 21.5,
+    "rank_low": 20,
+    "rank_high": 23
+   },
+   "BAL": {
+    "games": 14,
+    "tds": 17,
+    "per_game": 1.2142857142857142,
+    "rank": 25.5,
+    "rank_low": 25,
+    "rank_high": 26
+   },
+   "BUF": {
+    "games": 14,
+    "tds": 13,
+    "per_game": 0.9285714285714286,
+    "rank": 16.5,
+    "rank_low": 16,
+    "rank_high": 17
+   },
+   "CAR": {
+    "games": 14,
+    "tds": 22,
+    "per_game": 1.5714285714285714,
+    "rank": 30.5,
+    "rank_low": 30,
+    "rank_high": 31
+   },
+   "CHI": {
+    "games": 14,
+    "tds": 13,
+    "per_game": 0.9285714285714286,
+    "rank": 16.5,
+    "rank_low": 16,
+    "rank_high": 17
+   },
+   "CIN": {
+    "games": 14,
+    "tds": 12,
+    "per_game": 0.8571428571428571,
+    "rank": 14.0,
+    "rank_low": 13,
+    "rank_high": 15
+   },
+   "CLE": {
+    "games": 14,
+    "tds": 11,
+    "per_game": 0.7857142857142857,
+    "rank": 11.0,
+    "rank_low": 10,
+    "rank_high": 12
+   },
+   "DAL": {
+    "games": 14,
+    "tds": 22,
+    "per_game": 1.5714285714285714,
+    "rank": 30.5,
+    "rank_low": 30,
+    "rank_high": 31
+   },
+   "DEN": {
+    "games": 14,
+    "tds": 7,
+    "per_game": 0.5,
+    "rank": 2.5,
+    "rank_low": 2,
+    "rank_high": 3
+   },
+   "DET": {
+    "games": 14,
+    "tds": 11,
+    "per_game": 0.7857142857142857,
+    "rank": 11.0,
+    "rank_low": 10,
+    "rank_high": 12
+   },
+   "GB": {
+    "games": 14,
+    "tds": 16,
+    "per_game": 1.1428571428571428,
+    "rank": 24.0,
+    "rank_low": 24,
+    "rank_high": 24
+   },
+   "HOU": {
+    "games": 14,
+    "tds": 15,
+    "per_game": 1.0714285714285714,
+    "rank": 21.5,
+    "rank_low": 20,
+    "rank_high": 23
+   },
+   "IND": {
+    "games": 14,
+    "tds": 12,
+    "per_game": 0.8571428571428571,
+    "rank": 14.0,
+    "rank_low": 13,
+    "rank_high": 15
+   },
+   "JAX": {
+    "games": 14,
+    "tds": 7,
+    "per_game": 0.5,
+    "rank": 2.5,
+    "rank_low": 2,
+    "rank_high": 3
+   },
+   "KC": {
+    "games": 14,
+    "tds": 9,
+    "per_game": 0.6428571428571429,
+    "rank": 5.5,
+    "rank_low": 4,
+    "rank_high": 7
+   },
+   "LA": {
+    "games": 14,
+    "tds": 9,
+    "per_game": 0.6428571428571429,
+    "rank": 5.5,
+    "rank_low": 4,
+    "rank_high": 7
+   },
+   "LAC": {
+    "games": 14,
+    "tds": 18,
+    "per_game": 1.2857142857142858,
+    "rank": 27.0,
+    "rank_low": 27,
+    "rank_high": 27
+   },
+   "LV": {
+    "games": 14,
+    "tds": 19,
+    "per_game": 1.3571428571428572,
+    "rank": 28.5,
+    "rank_low": 28,
+    "rank_high": 29
+   },
+   "MIA": {
+    "games": 14,
+    "tds": 14,
+    "per_game": 1.0,
+    "rank": 18.5,
+    "rank_low": 18,
+    "rank_high": 19
+   },
+   "MIN": {
+    "games": 14,
+    "tds": 10,
+    "per_game": 0.7142857142857143,
+    "rank": 8.5,
+    "rank_low": 8,
+    "rank_high": 9
+   },
+   "NE": {
+    "games": 14,
+    "tds": 15,
+    "per_game": 1.0714285714285714,
+    "rank": 21.5,
+    "rank_low": 20,
+    "rank_high": 23
+   },
+   "NO": {
+    "games": 14,
+    "tds": 19,
+    "per_game": 1.3571428571428572,
+    "rank": 28.5,
+    "rank_low": 28,
+    "rank_high": 29
+   },
+   "NYG": {
+    "games": 14,
+    "tds": 11,
+    "per_game": 0.7857142857142857,
+    "rank": 11.0,
+    "rank_low": 10,
+    "rank_high": 12
+   },
+   "NYJ": {
+    "games": 14,
+    "tds": 15,
+    "per_game": 1.0714285714285714,
+    "rank": 21.5,
+    "rank_low": 20,
+    "rank_high": 23
+   },
+   "PHI": {
+    "games": 14,
+    "tds": 14,
+    "per_game": 1.0,
+    "rank": 18.5,
+    "rank_low": 18,
+    "rank_high": 19
+   },
+   "PIT": {
+    "games": 14,
+    "tds": 9,
+    "per_game": 0.6428571428571429,
+    "rank": 5.5,
+    "rank_low": 4,
+    "rank_high": 7
+   },
+   "SEA": {
+    "games": 14,
+    "tds": 9,
+    "per_game": 0.6428571428571429,
+    "rank": 5.5,
+    "rank_low": 4,
+    "rank_high": 7
+   },
+   "SF": {
+    "games": 14,
+    "tds": 6,
+    "per_game": 0.42857142857142855,
+    "rank": 1.0,
+    "rank_low": 1,
+    "rank_high": 1
+   },
+   "TB": {
+    "games": 14,
+    "tds": 12,
+    "per_game": 0.8571428571428571,
+    "rank": 14.0,
+    "rank_low": 13,
+    "rank_high": 15
+   },
+   "TEN": {
+    "games": 14,
+    "tds": 24,
+    "per_game": 1.7142857142857142,
+    "rank": 32.0,
+    "rank_low": 32,
+    "rank_high": 32
+   },
+   "WSH": {
+    "games": 14,
+    "tds": 10,
+    "per_game": 0.7142857142857143,
+    "rank": 8.5,
+    "rank_low": 8,
+    "rank_high": 9
+   }
+  },
+  "pass": {
+   "ARI": {
+    "games": 14,
+    "tds": 30,
+    "per_game": 2.142857142857143,
+    "rank": 31.5,
+    "rank_low": 31,
+    "rank_high": 32
+   },
+   "ATL": {
+    "games": 14,
+    "tds": 24,
+    "per_game": 1.7142857142857142,
+    "rank": 24.5,
+    "rank_low": 24,
+    "rank_high": 25
+   },
+   "BAL": {
+    "games": 14,
+    "tds": 20,
+    "per_game": 1.4285714285714286,
+    "rank": 12.0,
+    "rank_low": 10,
+    "rank_high": 14
+   },
+   "BUF": {
+    "games": 14,
+    "tds": 21,
+    "per_game": 1.5,
+    "rank": 15.5,
+    "rank_low": 15,
+    "rank_high": 16
+   },
+   "CAR": {
+    "games": 14,
+    "tds": 21,
+    "per_game": 1.5,
+    "rank": 15.5,
+    "rank_low": 15,
+    "rank_high": 16
+   },
+   "CHI": {
+    "games": 14,
+    "tds": 20,
+    "per_game": 1.4285714285714286,
+    "rank": 12.0,
+    "rank_low": 10,
+    "rank_high": 14
+   },
+   "CIN": {
+    "games": 14,
+    "tds": 20,
+    "per_game": 1.4285714285714286,
+    "rank": 12.0,
+    "rank_low": 10,
+    "rank_high": 14
+   },
+   "CLE": {
+    "games": 14,
+    "tds": 19,
+    "per_game": 1.3571428571428572,
+    "rank": 8.5,
+    "rank_low": 8,
+    "rank_high": 9
+   },
+   "DAL": {
+    "games": 14,
+    "tds": 26,
+    "per_game": 1.8571428571428572,
+    "rank": 26.5,
+    "rank_low": 26,
+    "rank_high": 27
+   },
+   "DEN": {
+    "games": 14,
+    "tds": 22,
+    "per_game": 1.5714285714285714,
+    "rank": 18.0,
+    "rank_low": 17,
+    "rank_high": 19
+   },
+   "DET": {
+    "games": 14,
+    "tds": 29,
+    "per_game": 2.0714285714285716,
+    "rank": 30.0,
+    "rank_low": 30,
+    "rank_high": 30
+   },
+   "GB": {
+    "games": 14,
+    "tds": 22,
+    "per_game": 1.5714285714285714,
+    "rank": 18.0,
+    "rank_low": 17,
+    "rank_high": 19
+   },
+   "HOU": {
+    "games": 14,
+    "tds": 15,
+    "per_game": 1.0714285714285714,
+    "rank": 6.0,
+    "rank_low": 6,
+    "rank_high": 6
+   },
+   "IND": {
+    "games": 14,
+    "tds": 23,
+    "per_game": 1.6428571428571428,
+    "rank": 21.5,
+    "rank_low": 20,
+    "rank_high": 23
+   },
+   "JAX": {
+    "games": 14,
+    "tds": 16,
+    "per_game": 1.1428571428571428,
+    "rank": 7.0,
+    "rank_low": 7,
+    "rank_high": 7
+   },
+   "KC": {
+    "games": 14,
+    "tds": 11,
+    "per_game": 0.7857142857142857,
+    "rank": 1.5,
+    "rank_low": 1,
+    "rank_high": 2
+   },
+   "LA": {
+    "games": 14,
+    "tds": 14,
+    "per_game": 1.0,
+    "rank": 4.5,
+    "rank_low": 4,
+    "rank_high": 5
+   },
+   "LAC": {
+    "games": 14,
+    "tds": 23,
+    "per_game": 1.6428571428571428,
+    "rank": 21.5,
+    "rank_low": 20,
+    "rank_high": 23
+   },
+   "LV": {
+    "games": 14,
+    "tds": 30,
+    "per_game": 2.142857142857143,
+    "rank": 31.5,
+    "rank_low": 31,
+    "rank_high": 32
+   },
+   "MIA": {
+    "games": 14,
+    "tds": 26,
+    "per_game": 1.8571428571428572,
+    "rank": 26.5,
+    "rank_low": 26,
+    "rank_high": 27
+   },
+   "MIN": {
+    "games": 14,
+    "tds": 11,
+    "per_game": 0.7857142857142857,
+    "rank": 1.5,
+    "rank_low": 1,
+    "rank_high": 2
+   },
+   "NE": {
+    "games": 14,
+    "tds": 19,
+    "per_game": 1.3571428571428572,
+    "rank": 8.5,
+    "rank_low": 8,
+    "rank_high": 9
+   },
+   "NO": {
+    "games": 14,
+    "tds": 23,
+    "per_game": 1.6428571428571428,
+    "rank": 21.5,
+    "rank_low": 20,
+    "rank_high": 23
+   },
+   "NYG": {
+    "games": 14,
+    "tds": 27,
+    "per_game": 1.9285714285714286,
+    "rank": 28.5,
+    "rank_low": 28,
+    "rank_high": 29
+   },
+   "NYJ": {
+    "games": 14,
+    "tds": 23,
+    "per_game": 1.6428571428571428,
+    "rank": 21.5,
+    "rank_low": 20,
+    "rank_high": 23
+   },
+   "PHI": {
+    "games": 14,
+    "tds": 24,
+    "per_game": 1.7142857142857142,
+    "rank": 24.5,
+    "rank_low": 24,
+    "rank_high": 25
+   },
+   "PIT": {
+    "games": 14,
+    "tds": 13,
+    "per_game": 0.9285714285714286,
+    "rank": 3.0,
+    "rank_low": 3,
+    "rank_high": 3
+   },
+   "SEA": {
+    "games": 14,
+    "tds": 14,
+    "per_game": 1.0,
+    "rank": 4.5,
+    "rank_low": 4,
+    "rank_high": 5
+   },
+   "SF": {
+    "games": 14,
+    "tds": 22,
+    "per_game": 1.5714285714285714,
+    "rank": 18.0,
+    "rank_low": 17,
+    "rank_high": 19
+   },
+   "TB": {
+    "games": 14,
+    "tds": 20,
+    "per_game": 1.4285714285714286,
+    "rank": 12.0,
+    "rank_low": 10,
+    "rank_high": 14
+   },
+   "TEN": {
+    "games": 14,
+    "tds": 20,
+    "per_game": 1.4285714285714286,
+    "rank": 12.0,
+    "rank_low": 10,
+    "rank_high": 14
+   },
+   "WSH": {
+    "games": 14,
+    "tds": 27,
+    "per_game": 1.9285714285714286,
+    "rank": 28.5,
+    "rank_low": 28,
+    "rank_high": 29
+   }
+  }
+ }
+}

@@ -1,0 +1,384 @@
+{
+  "version": "NFL-experimental-current-season-QB-input-20261222",
+  "generated_at": "2026-12-22T13:15:27.829774+00:00",
+  "core_version": "NFL-current-season-SOS-record-player-20261222-owner-requested",
+  "core_sha256": "b581d5ec51768153071843306d2b61842d20ecbc004fa785b6c3e475f082009e",
+  "performance_status": "Owner-directed experimental QB input. No claim of accuracy improvement.",
+  "engine_cutoff": "2026-12-22",
+  "full_game_injury_adjustments": 0,
+  "conditional_predictions": 2,
+  "games": [
+    {
+      "event_id": "401873140",
+      "game_id": "2026_16_HOU_PHI",
+      "baseline_raw_margin_home": -6.054727283210752,
+      "raw_home_adjustment_pts": null,
+      "status": "withheld_prior_dominated_replacement_quality",
+      "conditional_scenario": null,
+      "side_notes": [
+        {
+          "team": "PHI",
+          "starter": "Tanner McKee",
+          "season_dropbacks": 139,
+          "shrink_weight_on_data": 0.335,
+          "source_urls": [
+            "https://www.nfl.com/news/eagles-qb-joe-milton-high-ankle-sprain-out-2026-season-tanner-mckee"
+          ],
+          "status": "withheld_prior_dominated_replacement_quality"
+        }
+      ],
+      "coverage_note": "Tanner McKee: 139 current-season dropbacks; data weight 33.5%, numerical effect withheld. Not final Week 16 game-day clearance.",
+      "source_urls": [
+        "https://www.nfl.com/news/eagles-qb-joe-milton-high-ankle-sprain-out-2026-season-tanner-mckee"
+      ]
+    },
+    {
+      "event_id": "401873141",
+      "game_id": "2026_16_GB_CHI",
+      "baseline_raw_margin_home": 6.047552611656094,
+      "raw_home_adjustment_pts": null,
+      "status": "unknown_QB_coverage",
+      "conditional_scenario": null,
+      "side_notes": [],
+      "coverage_note": "Week 16 availability not established. Unknown does not mean healthy or zero. No full-game or non-QB adjustment."
+    },
+    {
+      "event_id": "401873142",
+      "game_id": "2026_16_BUF_DEN",
+      "baseline_raw_margin_home": -4.175150341031307,
+      "raw_home_adjustment_pts": null,
+      "status": "unknown_QB_coverage",
+      "conditional_scenario": null,
+      "side_notes": [],
+      "coverage_note": "Week 16 availability not established. Unknown does not mean healthy or zero. No full-game or non-QB adjustment."
+    },
+    {
+      "event_id": "401873143",
+      "game_id": "2026_16_LA_SEA",
+      "baseline_raw_margin_home": 3.6015235750326364,
+      "raw_home_adjustment_pts": null,
+      "status": "unknown_QB_coverage",
+      "conditional_scenario": null,
+      "side_notes": [],
+      "coverage_note": "Week 16 availability not established. Unknown does not mean healthy or zero. No full-game or non-QB adjustment."
+    },
+    {
+      "event_id": "401873145",
+      "game_id": "2026_16_CIN_IND",
+      "baseline_raw_margin_home": -8.54166493877707,
+      "raw_home_adjustment_pts": null,
+      "status": "withheld_prior_dominated_replacement_quality",
+      "conditional_scenario": null,
+      "side_notes": [
+        {
+          "team": "IND",
+          "starter": "Anthony Richardson",
+          "season_dropbacks": 97,
+          "shrink_weight_on_data": 0.26,
+          "source_urls": [
+            "https://lineupfield.com/starting-quarterbacks/",
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/ind/roster",
+            "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+          ],
+          "status": "withheld_prior_dominated_replacement_quality"
+        }
+      ],
+      "coverage_note": "Anthony Richardson: 97 current-season dropbacks; data weight 26.0%, numerical effect withheld. Not final Week 16 game-day clearance.",
+      "source_urls": [
+        "https://lineupfield.com/starting-quarterbacks/",
+        "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+        "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/ind/roster"
+      ]
+    },
+    {
+      "event_id": "401873147",
+      "game_id": "2026_16_WAS_MIN",
+      "baseline_raw_margin_home": 6.721735778364325,
+      "raw_home_adjustment_pts": null,
+      "status": "experimental_conditional_QB_input",
+      "conditional_scenario": {
+        "team": "MIN",
+        "starter": "Kirk Cousins",
+        "season_dropbacks": 564,
+        "shrink_weight_on_data": 0.672,
+        "source_urls": [
+          "https://lineupfield.com/starting-quarterbacks/",
+          "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/min/roster",
+          "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+          "https://www.vikings.com/team/depth-chart"
+        ],
+        "raw_margin_home": 7.223038335062623,
+        "display_margin_home": 7.0,
+        "team_swing_raw": 0.5013025566982984,
+        "role_status": "conditional_latest_completed_start_and_dated_secondary_depth_chart_not_week16_clearance",
+        "summary_note": "(QB injury flag) If Kirk Cousins starts; WAS stays at baseline QB production. Not a full injury adjustment.",
+        "assumptions": "Latest completed start, dated secondary depth chart and current ESPN roster agree for Kirk Cousins; the Week 16 start is not officially confirmed. Assuming WAS stays at baseline-embedded QB production is not a statement about health or a measured zero effect. Transfer across teams or schemes is an assumption. QB passing only; do not stack.",
+        "coefficient_only_team_swing_ci95": [
+          -0.22,
+          1.25
+        ],
+        "uncertainty": "Coefficient-only bootstrap interval. Partial uncertainty: excludes uncertainty in starter quality (posterior_sd), embedded-proxy error, role/starter uncertainty and selection/confounding. Not a full predictive interval. This is an association, not a causal injury effect."
+      },
+      "side_notes": [],
+      "coverage_note": "Week 16 availability not established. Unknown does not mean healthy or zero. No full-game or non-QB adjustment."
+    },
+    {
+      "event_id": "401873146",
+      "game_id": "2026_16_TB_ATL",
+      "baseline_raw_margin_home": -1.2011447387319771,
+      "raw_home_adjustment_pts": null,
+      "status": "withheld_prior_dominated_replacement_quality",
+      "conditional_scenario": null,
+      "side_notes": [
+        {
+          "team": "ATL",
+          "starter": "Andy Dalton",
+          "season_dropbacks": 122,
+          "shrink_weight_on_data": 0.307,
+          "source_urls": [
+            "https://lineupfield.com/starting-quarterbacks/",
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/atl/roster",
+            "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+          ],
+          "status": "withheld_prior_dominated_replacement_quality"
+        }
+      ],
+      "coverage_note": "Andy Dalton: 122 current-season dropbacks; data weight 30.7%, numerical effect withheld. Not final Week 16 game-day clearance.",
+      "source_urls": [
+        "https://lineupfield.com/starting-quarterbacks/",
+        "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+        "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/atl/roster"
+      ]
+    },
+    {
+      "event_id": "401873149",
+      "game_id": "2026_16_CLE_BAL",
+      "baseline_raw_margin_home": -1.7235884197018372,
+      "raw_home_adjustment_pts": null,
+      "status": "experimental_conditional_QB_input",
+      "conditional_scenario": {
+        "team": "BAL",
+        "starter": "Jacoby Brissett",
+        "season_dropbacks": 510,
+        "shrink_weight_on_data": 0.649,
+        "source_urls": [
+          "https://lineupfield.com/starting-quarterbacks/",
+          "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/bal/roster",
+          "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+          "https://www.baltimoreravens.com/team/depth-chart"
+        ],
+        "raw_margin_home": -2.1025138747801453,
+        "display_margin_home": -2.0,
+        "team_swing_raw": -0.378925455078308,
+        "role_status": "conditional_latest_completed_start_and_dated_secondary_depth_chart_not_week16_clearance",
+        "summary_note": "(QB injury flag) If Jacoby Brissett starts; CLE stays at baseline QB production. Not a full injury adjustment.",
+        "assumptions": "Latest completed start, dated secondary depth chart and current ESPN roster agree for Jacoby Brissett; the Week 16 start is not officially confirmed. Assuming CLE stays at baseline-embedded QB production is not a statement about health or a measured zero effect. Transfer across teams or schemes is an assumption. QB passing only; do not stack.",
+        "coefficient_only_team_swing_ci95": [
+          -0.95,
+          0.17
+        ],
+        "uncertainty": "Coefficient-only bootstrap interval. Partial uncertainty: excludes uncertainty in starter quality (posterior_sd), embedded-proxy error, role/starter uncertainty and selection/confounding. Not a full predictive interval. This is an association, not a causal injury effect."
+      },
+      "side_notes": [
+        {
+          "team": "CLE",
+          "starter": "Shedeur Sanders",
+          "season_dropbacks": 124,
+          "shrink_weight_on_data": 0.31,
+          "source_urls": [
+            "https://lineupfield.com/starting-quarterbacks/",
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/cle/roster",
+            "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+          ],
+          "status": "withheld_prior_dominated_replacement_quality"
+        }
+      ],
+      "coverage_note": "Week 16 availability not established. Unknown does not mean healthy or zero. No full-game or non-QB adjustment."
+    },
+    {
+      "event_id": "401873150",
+      "game_id": "2026_16_LAC_MIA",
+      "baseline_raw_margin_home": -0.8643442064680835,
+      "raw_home_adjustment_pts": null,
+      "status": "unresolved_QB_roles",
+      "conditional_scenario": null,
+      "side_notes": [
+        {
+          "team": "MIA",
+          "last_game": "2026_15_MIA_GB",
+          "last_starter": "Kyle McCord",
+          "depth_chart_listed": "Malik Willis",
+          "owning_team_roster_matches": 1,
+          "status": "conflicting or incomplete role evidence; no numerical scenario"
+        }
+      ],
+      "coverage_note": "MIA: prior start and secondary depth chart disagree; no numerical effect. Not final Week 16 game-day clearance.",
+      "source_urls": [
+        "https://lineupfield.com/starting-quarterbacks/",
+        "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+      ]
+    },
+    {
+      "event_id": "401873148",
+      "game_id": "2026_16_ARI_NO",
+      "baseline_raw_margin_home": 4.285434798720077,
+      "raw_home_adjustment_pts": null,
+      "status": "withheld_prior_dominated_replacement_quality",
+      "conditional_scenario": null,
+      "side_notes": [
+        {
+          "team": "NO",
+          "last_game": "2026_15_NO_TB",
+          "last_starter": "Spencer Rattler",
+          "depth_chart_listed": "Tyler Shough",
+          "owning_team_roster_matches": 1,
+          "status": "conflicting or incomplete role evidence; no numerical scenario"
+        },
+        {
+          "team": "ARI",
+          "starter": "Carson Beck",
+          "season_dropbacks": 45,
+          "shrink_weight_on_data": 0.14,
+          "source_urls": [
+            "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-dec-21"
+          ],
+          "status": "withheld_prior_dominated_replacement_quality"
+        }
+      ],
+      "coverage_note": "Carson Beck: 45 current-season dropbacks; data weight 14.0%, numerical effect withheld. NO: prior start and secondary depth chart disagree; no numerical effect. Not final Week 16 game-day clearance.",
+      "source_urls": [
+        "https://lineupfield.com/starting-quarterbacks/",
+        "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+        "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-dec-21"
+      ]
+    },
+    {
+      "event_id": "401873151",
+      "game_id": "2026_16_NE_NYJ",
+      "baseline_raw_margin_home": -1.3212887270062943,
+      "raw_home_adjustment_pts": null,
+      "status": "withheld_prior_dominated_replacement_quality",
+      "conditional_scenario": null,
+      "side_notes": [
+        {
+          "team": "NE",
+          "starter": "Tommy DeVito",
+          "season_dropbacks": 167,
+          "shrink_weight_on_data": 0.377,
+          "source_urls": [
+            "https://lineupfield.com/starting-quarterbacks/",
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/ne/roster",
+            "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+          ],
+          "status": "withheld_prior_dominated_replacement_quality"
+        }
+      ],
+      "coverage_note": "Tommy DeVito: 167 current-season dropbacks; data weight 37.7%, numerical effect withheld. Not final Week 16 game-day clearance.",
+      "source_urls": [
+        "https://lineupfield.com/starting-quarterbacks/",
+        "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+        "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/ne/roster"
+      ]
+    },
+    {
+      "event_id": "401873144",
+      "game_id": "2026_16_CAR_PIT",
+      "baseline_raw_margin_home": 1.4674067222483616,
+      "raw_home_adjustment_pts": null,
+      "status": "withheld_prior_dominated_replacement_quality",
+      "conditional_scenario": null,
+      "side_notes": [
+        {
+          "team": "PIT",
+          "starter": "Will Howard",
+          "season_dropbacks": 0,
+          "shrink_weight_on_data": 0.0,
+          "source_urls": [
+            "https://www.nfl.com/news/steelers-will-howard-starting-qb-panthers-mason-rudolph-injury"
+          ],
+          "status": "withheld_prior_dominated_replacement_quality"
+        }
+      ],
+      "coverage_note": "Will Howard: 0 current-season dropbacks; data weight 0.0%, numerical effect withheld. Not final Week 16 game-day clearance.",
+      "source_urls": [
+        "https://www.nfl.com/news/steelers-will-howard-starting-qb-panthers-mason-rudolph-injury"
+      ]
+    },
+    {
+      "event_id": "401873152",
+      "game_id": "2026_16_TEN_LV",
+      "baseline_raw_margin_home": 3.4437157840979937,
+      "raw_home_adjustment_pts": null,
+      "status": "withheld_prior_dominated_replacement_quality",
+      "conditional_scenario": null,
+      "side_notes": [
+        {
+          "team": "LV",
+          "starter": "Fernando Mendoza",
+          "season_dropbacks": 173,
+          "shrink_weight_on_data": 0.386,
+          "source_urls": [
+            "https://lineupfield.com/starting-quarterbacks/",
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/lv/roster",
+            "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+          ],
+          "status": "withheld_prior_dominated_replacement_quality"
+        }
+      ],
+      "coverage_note": "Fernando Mendoza: 173 current-season dropbacks; data weight 38.6%, numerical effect withheld. Not final Week 16 game-day clearance.",
+      "source_urls": [
+        "https://lineupfield.com/starting-quarterbacks/",
+        "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+        "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/lv/roster"
+      ]
+    },
+    {
+      "event_id": "401873153",
+      "game_id": "2026_16_SF_KC",
+      "baseline_raw_margin_home": -2.487612437246801,
+      "raw_home_adjustment_pts": null,
+      "status": "unknown_QB_coverage",
+      "conditional_scenario": null,
+      "side_notes": [],
+      "coverage_note": "Week 16 availability not established. Unknown does not mean healthy or zero. No full-game or non-QB adjustment."
+    },
+    {
+      "event_id": "401873154",
+      "game_id": "2026_16_JAX_DAL",
+      "baseline_raw_margin_home": -6.786189295710069,
+      "raw_home_adjustment_pts": null,
+      "status": "unknown_QB_coverage",
+      "conditional_scenario": null,
+      "side_notes": [],
+      "coverage_note": "Week 16 availability not established. Unknown does not mean healthy or zero. No full-game or non-QB adjustment."
+    },
+    {
+      "event_id": "401873155",
+      "game_id": "2026_16_NYG_DET",
+      "baseline_raw_margin_home": 8.845605357837973,
+      "raw_home_adjustment_pts": null,
+      "status": "withheld_prior_dominated_replacement_quality",
+      "conditional_scenario": null,
+      "side_notes": [
+        {
+          "team": "NYG",
+          "starter": "J.J. McCarthy",
+          "season_dropbacks": 268,
+          "shrink_weight_on_data": 0.493,
+          "source_urls": [
+            "https://lineupfield.com/starting-quarterbacks/",
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/nyg/roster",
+            "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+          ],
+          "status": "withheld_prior_dominated_replacement_quality"
+        }
+      ],
+      "coverage_note": "J.J. McCarthy: 268 current-season dropbacks; data weight 49.3%, numerical effect withheld. Not final Week 16 game-day clearance.",
+      "source_urls": [
+        "https://lineupfield.com/starting-quarterbacks/",
+        "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+        "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/nyg/roster"
+      ]
+    }
+  ]
+}

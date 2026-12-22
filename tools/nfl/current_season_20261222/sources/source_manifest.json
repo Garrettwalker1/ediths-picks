@@ -1,0 +1,44 @@
+{
+  "pbp_2026.parquet": {
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.parquet",
+    "requested_at": "2026-12-22T13:11:45.559648+00:00",
+    "received_at": "2026-12-22T13:11:47.273351+00:00",
+    "sha256": "9e94ac4371beb8123b66271e620bdf53f880f576626ed1536362b54a943a1979",
+    "bytes": 17783646
+  },
+  "players.csv": {
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv",
+    "requested_at": "2026-12-22T13:11:45.560337+00:00",
+    "received_at": "2026-12-22T13:11:46.911273+00:00",
+    "sha256": "571b1f2035e74f907ad78789fe0e2580387493dc0e809cae0774deecb33ec201",
+    "bytes": 7701737
+  },
+  "games.csv": {
+    "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+    "requested_at": "2026-12-22T13:11:45.560590+00:00",
+    "received_at": "2026-12-22T13:11:45.947537+00:00",
+    "sha256": "2e00df240888990ede962516e1dfd80be045904c0a9170e3b27e49fb6c0ff897",
+    "bytes": 2196561
+  },
+  "week15.json": {
+    "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=100",
+    "requested_at": "2026-12-22T13:11:45.563005+00:00",
+    "received_at": "2026-12-22T13:11:45.664897+00:00",
+    "sha256": "cac22707c45ac6039193273bf20545e8a47e2d1af852b4dc902c09fa5ec4db45",
+    "bytes": 258748
+  },
+  "player_stats_2026.csv": {
+    "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
+    "requested_at": "2026-12-22T13:11:45.563286+00:00",
+    "received_at": "2026-12-22T13:11:46.772740+00:00",
+    "sha256": "74bed36e0600318e48b2f6a4216e6deb900fd6ca4d403c73ae9454792c87e246",
+    "bytes": 6906563
+  },
+  "week16.json": {
+    "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=100",
+    "requested_at": "2026-12-22T13:11:45.563814+00:00",
+    "received_at": "2026-12-22T13:11:46.335939+00:00",
+    "sha256": "f47bfcdf501feca2474bf63b2d0d835af673dfa9beee66dcbcf1313c24eb69cc",
+    "bytes": 288685
+  }
+}

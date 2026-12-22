@@ -1,0 +1,54 @@
+[
+  {
+    "conference": "CFP",
+    "url": "https://app.hdintelligence.com/api/get-publish-public",
+    "parameters": {
+      "sport": "Football",
+      "organization": "CFP",
+      "conference": "CFP"
+    },
+    "requested_at": "2026-12-22T13:22:05.566892+00:00",
+    "received_at": "2026-12-22T13:22:06.165076+00:00",
+    "original_response_sha256": "b2b56fffbdb2daedf6376a0db48840663b19cf39401cfa92571dd2c604bc110c",
+    "normalized_data_sha256": "b593413a6414aa75d9da56d97578983115191c32159c70cdd7905cdd2569d062",
+    "stored_sha256": "c06a5862107b5711c8e90623bbb5c2c5c512644acd4ff2526b06297ee0d75dd5",
+    "filename": "CFP-official-public.json.gz",
+    "normalization": "Presentation-only image/logo/font/color/style fields omitted, not raw reply archive.",
+    "league_page": "https://collegefootballplayoff.com/sports/2026/12/8/reports",
+    "scope": "Four verified future matchup entries are pending with no listed designations.",
+    "event_ids": [
+      "401874299",
+      "401874320",
+      "401874321",
+      "401874342"
+    ]
+  },
+  {
+    "event_id": "401874409",
+    "source_url": "https://miamiredhawks.com/news/2026/12/16/football-bowl-preview-miami-vs-delaware",
+    "report_date": "2026-12-16",
+    "checked_at": "2026-12-22T13:24:59.147178+00:00",
+    "readable_text_sha256": "40e7bfdf1778d1e6bd39c8d1cb35daddcf95f8ea31da5d3716c7812ead5fb8fc"
+  },
+  {
+    "event_id": "401874409",
+    "source_url": "https://www.miamistudent.net/article/2026/12/miami-and-delaware-wrap-up-the-season-with-final-battle-in-puerto-rico",
+    "report_date": "2026-12-21",
+    "checked_at": "2026-12-22T13:24:59.147178+00:00",
+    "readable_text_sha256": "1f13eb9dbc5175e4d02fbbd405534a5c064ddb24f44fa955b5469208dbcb15b2"
+  },
+  {
+    "event_id": "401874411",
+    "source_url": "https://thesundevils.com/news/2026/12/19/football-heads-to-louisiana-for-first-time-to-take-part-in-50th-independence-bowl",
+    "report_date": "2026-12-20",
+    "checked_at": "2026-12-22T13:24:59.147178+00:00",
+    "readable_text_sha256": "0b618d1ce19ba9724f3841067bcafd79409c18a5d0117c6932c54543ae55590c"
+  },
+  {
+    "event_id": "401874411",
+    "source_url": "https://www.si.com/college/arizonastate/football/arizona-state-bowl-availability-tracker-injuries-opt-outs-and-decisions-01ma9sy388wk",
+    "report_date": "2026-12-20",
+    "checked_at": "2026-12-22T13:24:59.147178+00:00",
+    "readable_text_sha256": "1dbe38991752efbb2119400fde5b2495190899daab29401462fbf751d8e41b41"
+  }
+]

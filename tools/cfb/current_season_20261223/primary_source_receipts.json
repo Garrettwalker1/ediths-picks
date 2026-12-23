@@ -1,0 +1,93 @@
+[
+  {
+    "conference": "CFP",
+    "url": "https://app.hdintelligence.com/api/get-publish-public",
+    "parameters": {
+      "sport": "Football",
+      "organization": "CFP",
+      "conference": "CFP"
+    },
+    "requested_at": "2026-12-23T13:22:13.925534+00:00",
+    "received_at": "2026-12-23T13:22:14.656410+00:00",
+    "original_response_sha256": "b2b56fffbdb2daedf6376a0db48840663b19cf39401cfa92571dd2c604bc110c",
+    "normalized_data_sha256": "b593413a6414aa75d9da56d97578983115191c32159c70cdd7905cdd2569d062",
+    "stored_sha256": "c06a5862107b5711c8e90623bbb5c2c5c512644acd4ff2526b06297ee0d75dd5",
+    "filename": "CFP-official-public.json.gz",
+    "normalization": "Presentation-only image/logo/font/color/style fields omitted, not raw reply archive.",
+    "league_page": "https://collegefootballplayoff.com/sports/2026/12/8/reports",
+    "scope": "Four verified pending matchup entries; zero formal designations.",
+    "event_ids": [
+      "401874299",
+      "401874320",
+      "401874321",
+      "401874342"
+    ]
+  },
+  {
+    "event_id": "401874413",
+    "source_url": "https://goairforcefalcons.com/news/2026/12/11/football-game-13-air-force-vs-utsa-lockheed-martin-armed-forces-bowl",
+    "report_date": "2026-12-11",
+    "processed_at": "2026-12-23T13:25:06.333566+00:00",
+    "readable_text_sha256": "797b134aa1ae637b39a3365abc4449d628789067c60d25bb66bc8848a111efc3",
+    "kind": "official matchup"
+  },
+  {
+    "event_id": "401874413",
+    "source_url": "https://gazette.com/2026/12/11/linebacker-quarterback-absent-from-depth-chart-for-air-force-bowl/",
+    "report_date": "2026-12-11",
+    "processed_at": "2026-12-23T13:25:06.333566+00:00",
+    "readable_text_sha256": "9f445dda4f5bd1987e97c9a628eddc831e7d013f26ad93774131ca10ef5f3e5f",
+    "kind": "secondary depth chart context"
+  },
+  {
+    "event_id": "401915245",
+    "source_url": "https://www.klcc.org/news-briefs/2026-12-22/beavers-mum-about-who-will-start-at-qb-in-wednesdays-poinsettia-bowl",
+    "report_date": "2026-12-22",
+    "processed_at": "2026-12-23T13:25:06.333566+00:00",
+    "readable_text_sha256": "98b6a57b2d2a25b51aa7898158bda6ac948a768c8cd216408c3a214a648b30d7",
+    "kind": "secondary role context from coach comments"
+  },
+  {
+    "event_id": "401915245",
+    "source_url": "https://osubeavers.com/news/2026/12/17/football-game-preview-sdccu-poinsettia-bowl-versus-stanford",
+    "report_date": "2026-12-17",
+    "processed_at": "2026-12-23T13:25:06.333566+00:00",
+    "readable_text_sha256": "eae1882639aa615204dfd8cc0b0599321505ce52cffde556020ec448d9e65e43",
+    "kind": "official matchup"
+  },
+  {
+    "event_id": "401915245",
+    "source_url": "https://gostanford.com/news/2026/12/20/2026-poinsettia-bowl-notebook-oregon-state",
+    "report_date": "2026-12-20",
+    "processed_at": "2026-12-23T13:25:06.333566+00:00",
+    "readable_text_sha256": "3e6a0ff55326811103042f79069a419ffc47e661e4cb1d2f0cee2c9174b60002",
+    "kind": "earlier official opponent team notebook, superseded on certainty by newer coach comments"
+  },
+  {
+    "event_id": "401874412",
+    "source_url": "https://ragincajuns.com/news/2026/12/22/football-louisiana-set-to-face-jax-state-in-awm-new-orleans-bowl",
+    "report_date": "2026-12-22",
+    "processed_at": "2026-12-23T13:25:06.333566+00:00",
+    "readable_text_sha256": "faf37b7a2e1991a8a57786cbad2ab58f3dee4d35b4e9906fe1a243bdc4bd2e6a",
+    "kind": "official matchup, no formal designations verified"
+  },
+  {
+    "event_id": "401874414",
+    "source_url": "https://libertyflames.com/news/2026/12/22/football-game-day-frisco-bowl-vs-no-25-new-mexico",
+    "report_date": "2026-12-22",
+    "processed_at": "2026-12-23T13:25:06.333566+00:00",
+    "readable_text_sha256": "334a211142a036169ad380f85ce6a4fee9bd7638a65797506caba57d9d0fe142",
+    "kind": "official matchup, no formal designations verified"
+  },
+  {
+    "event_id": "401874413",
+    "source_url": "https://goairforcefalcons.com/documents/download/2026/12/11/13._Air_Force_Bowl_Game_Notes.pdf",
+    "report_date": "2026-12-11",
+    "processed_at": "2026-12-23T13:25:06.333566+00:00",
+    "source_pdf_sha256": "0bf0da991bd657299256139145b1f6ca177335ac07a8f3545e3c277e12982be9",
+    "normalized_text_sha256": "6f0364d0a694af6965f66fe082a7f453558faa36c6e42d5e06ad59db2861014c",
+    "stored_sha256": "7366603141ee172995bd0b4b1a69e599dfbc737e1191673f7e4c1afb9363961d",
+    "storage_path": "sources/air-force-bowl-depth-chart.txt.gz",
+    "kind": "Official game notes, PDF page 6 text projection only; not an availability list."
+  }
+]

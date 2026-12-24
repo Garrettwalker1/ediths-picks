@@ -1,0 +1,74 @@
+[
+  {
+    "conference": "CFP",
+    "url": "https://app.hdintelligence.com/api/get-publish-public",
+    "parameters": {
+      "sport": "Football",
+      "organization": "CFP",
+      "conference": "CFP"
+    },
+    "requested_at": "2026-12-24T13:21:07.618520+00:00",
+    "received_at": "2026-12-24T13:21:08.505640+00:00",
+    "original_response_sha256": "b2b56fffbdb2daedf6376a0db48840663b19cf39401cfa92571dd2c604bc110c",
+    "normalized_data_sha256": "b593413a6414aa75d9da56d97578983115191c32159c70cdd7905cdd2569d062",
+    "stored_sha256": "c06a5862107b5711c8e90623bbb5c2c5c512644acd4ff2526b06297ee0d75dd5",
+    "filename": "CFP-official-public.json.gz",
+    "normalization": "Presentation-only image/logo/font/color/style fields omitted, not raw reply archive.",
+    "league_page": "https://collegefootballplayoff.com/sports/2026/12/8/reports",
+    "scope": "Four verified future matchup entries pending, zero formal designations.",
+    "event_ids": [
+      "401874299",
+      "401874320",
+      "401874321",
+      "401874342"
+    ]
+  },
+  {
+    "event_id": "401874415",
+    "source_url": "https://gowyo.com/news/2026/12/16/football-pokes-insider-resilient-tyler-hughes-ready-for-one-more-ride",
+    "report_date": "2026-12-16",
+    "processed_at": "2026-12-24T13:22:52.022503+00:00",
+    "readable_text_sha256": "6adc03e64fb6a4facbec1da093acd6b6583bf143d07daebbb7491b59e9102d25",
+    "scope": "official player return intent and practice"
+  },
+  {
+    "event_id": "401874415",
+    "source_url": "https://gowyo.com/news/2026/12/23/football-pokes-insider-opportunity-in-the-land-of-enchantment",
+    "report_date": "2026-12-23",
+    "processed_at": "2026-12-24T13:22:52.022503+00:00",
+    "readable_text_sha256": "6d4fa750204769f6ce3da1d8df4ca596f9674fd3bbbafd2e96e141c9850479a0",
+    "scope": "official exact matchup"
+  },
+  {
+    "event_id": "401874415",
+    "source_url": "https://fieldlevelmedia.com/ncaaf/wyoming-eager-to-face-tulane-in-new-mexico-bowl/",
+    "report_date": "2026-12-23",
+    "processed_at": "2026-12-24T13:22:52.022503+00:00",
+    "readable_text_sha256": "52b949c0f99128009ee55312d7802e2fc82b1373359305e6b625f0bc4a0d7002",
+    "scope": "secondary corroboration only"
+  },
+  {
+    "event_id": "401874416",
+    "source_url": "https://goaztecs.com/news/2026/12/16/san-diego-state-returns-to-sheraton-hawaii-bowl-to-face-unlv-on-christmas-eve",
+    "report_date": "2026-12-16",
+    "processed_at": "2026-12-24T13:22:52.022503+00:00",
+    "readable_text_sha256": "d9b9bd96bfd0ddb89c15bd4405fd719ade68a648e940fdca6d69970e2b587cad",
+    "scope": "official team expected absences"
+  },
+  {
+    "event_id": "401874416",
+    "source_url": "https://unlvrebels.com/news/2026/12/17/football-game-13-rebels-returning-to-islands-for-sheraton-hawai-i-bowl",
+    "report_date": "2026-12-17",
+    "processed_at": "2026-12-24T13:22:52.022503+00:00",
+    "readable_text_sha256": "144240079cb9401e9b39e8cd214b070036edfe31add485340f6736a9ffc27578",
+    "scope": "official matchup, nominal 4 PM PT; detailed program lists 4:02 PM PT"
+  },
+  {
+    "event_id": "401874416",
+    "source_url": "https://www.pressenterprise.com/2026/12/19/aztecs-football-notebook-sdsu-heads-to-honolulu-for-hawaii-bowl/",
+    "report_date": "2026-12-19",
+    "processed_at": "2026-12-24T13:22:52.022503+00:00",
+    "readable_text_sha256": "b8c76fbad3a9b3056b4dd935395191e918cc334a136f1158bad529a98aba16a2",
+    "scope": "secondary corroboration only, no additional designations adopted"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "conference": "CFP",
+    "url": "https://app.hdintelligence.com/api/get-publish-public",
+    "parameters": {
+      "sport": "Football",
+      "organization": "CFP",
+      "conference": "CFP"
+    },
+    "requested_at": "2026-12-27T13:15:01.627389+00:00",
+    "received_at": "2026-12-27T13:15:03.021515+00:00",
+    "original_response_sha256": "b2b56fffbdb2daedf6376a0db48840663b19cf39401cfa92571dd2c604bc110c",
+    "normalized_data_sha256": "b593413a6414aa75d9da56d97578983115191c32159c70cdd7905cdd2569d062",
+    "stored_sha256": "c06a5862107b5711c8e90623bbb5c2c5c512644acd4ff2526b06297ee0d75dd5",
+    "filename": "CFP-official-public.json.gz",
+    "normalization": "Presentation-only image/logo/font/color/style fields omitted, not raw reply archive."
+  },
+  {
+    "conference": "ACC",
+    "url": "https://app.hdintelligence.com/api/get-publish-public",
+    "parameters": {
+      "sport": "Football",
+      "organization": "ACC",
+      "conference": "ACC"
+    },
+    "requested_at": "2026-12-27T13:15:03.028639+00:00",
+    "received_at": "2026-12-27T13:15:03.192345+00:00",
+    "original_response_sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "normalized_data_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stored_sha256": "c14bfcf1832a180081ce0abd2061eeb1dc780074f0c2cdfd923be805f2407368",
+    "filename": "ACC-official-public.json.gz",
+    "normalization": "Presentation-only image/logo/font/color/style fields omitted, not raw reply archive."
+  },
+  {
+    "conference": "SEC",
+    "url": "https://app.hdintelligence.com/api/get-publish-public",
+    "parameters": {
+      "sport": "Football",
+      "organization": "SEC",
+      "conference": "SEC"
+    },
+    "requested_at": "2026-12-27T13:15:03.192662+00:00",
+    "received_at": "2026-12-27T13:15:03.425203+00:00",
+    "original_response_sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "normalized_data_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stored_sha256": "c14bfcf1832a180081ce0abd2061eeb1dc780074f0c2cdfd923be805f2407368",
+    "filename": "SEC-official-public.json.gz",
+    "normalization": "Presentation-only image/logo/font/color/style fields omitted, not raw reply archive."
+  },
+  {
+    "source_url": "https://oddsbay.com/college-football-bowls-injuries-line-movement-dec-28",
+    "processed_at": "2026-12-27T13:15:03.608512+00:00",
+    "readable_text_sha256": "23cb1fb5eba8ec54963abb109f93bb9e3ffe28b2a14b19afa473d1268bcc3bd8",
+    "scope": "Secondary reporting used for context rows; no official game-day designation"
+  },
+  {
+    "source_url": "https://balldurham.com/duke-vs-arizona-how-to-watch-odds-injuries-more-for-the-onion-holiday-bowl",
+    "processed_at": "2026-12-27T13:15:03.608512+00:00",
+    "readable_text_sha256": "3168c3cfe89bee975096cc42bf33e14516b8f23ede92f91a6b88d9a5243aaf8c",
+    "scope": "Secondary reporting used for context rows; no official game-day designation"
+  },
+  {
+    "source_url": "https://www.on3.com/teams/south-carolina-gamecocks/news/shane-beamer-addresses-birmingham-bowl-absences-of-mazeo-bennett-anthony-addison/",
+    "processed_at": "2026-12-27T13:15:03.608512+00:00",
+    "readable_text_sha256": "cb8d29343f21ebb37d8ce3cd370364fe291fe6de673f597ca80c8533cc45165a",
+    "scope": "Secondary reporting used for context rows; no official game-day designation"
+  },
+  {
+    "source_url": "https://sportstalksc.com/usc/south-carolina-players-in-birmingham-moving-forward-without-departing-teammates-usc-issues-updated-depth-chart-audio/",
+    "processed_at": "2026-12-27T13:15:03.608512+00:00",
+    "readable_text_sha256": "c77983b095cdffdeafa914c2aca6dabeb36934f9847845fa22612a7c4168e393",
+    "scope": "Secondary reporting used for context rows; no official game-day designation"
+  },
+  {
+    "source_url": "https://fieldlevelmedia.com/ncaaf/backup-qbs-take-helm-as-oklahoma-state-clemson-clash-in-pop-tarts-bowl/",
+    "processed_at": "2026-12-27T13:15:03.608512+00:00",
+    "readable_text_sha256": "ded938b15275a14a39d0880e0ecd18e3ee7b0c4c53e396e06cc07751e4d71e7c",
+    "scope": "Secondary reporting used for context rows; no official game-day designation"
+  }
+]

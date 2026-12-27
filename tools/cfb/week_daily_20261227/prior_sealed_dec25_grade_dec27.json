@@ -1,0 +1,66 @@
+{
+  "scope": "Descriptive original-issue outcomes only; no post-start recomputation or closing line.",
+  "original_sha256": "e6de1a44132b3084e5aeadcc0e4d6ba66b2c6a4f149f4e225727995b3d4e97a9",
+  "games": [
+    {
+      "event_id": "401874417",
+      "home": "Northwestern Wildcats",
+      "away": "Virginia Cavaliers",
+      "home_score": 20,
+      "away_score": 14,
+      "actual_home_margin": 6,
+      "original_raw_home_margin": 6.414573971622843,
+      "original_display_home_margin": 6.5,
+      "absolute_error": 0.4145739716228434,
+      "winner_correct": true
+    },
+    {
+      "event_id": "401874418",
+      "home": "Pittsburgh Panthers",
+      "away": "James Madison Dukes",
+      "home_score": 17,
+      "away_score": 31,
+      "actual_home_margin": -14,
+      "original_raw_home_margin": -9.250695801910496,
+      "original_display_home_margin": -9.5,
+      "absolute_error": 4.749304198089504,
+      "winner_correct": true
+    },
+    {
+      "event_id": "401874419",
+      "home": "North Carolina Tar Heels",
+      "away": "Illinois Fighting Illini",
+      "home_score": 14,
+      "away_score": 35,
+      "actual_home_margin": -21,
+      "original_raw_home_margin": 3.3010540666718438,
+      "original_display_home_margin": 3.5,
+      "absolute_error": 24.301054066671846,
+      "winner_correct": false
+    },
+    {
+      "event_id": "401874420",
+      "home": "Central Michigan Chippewas",
+      "away": "Marshall Thundering Herd",
+      "home_score": 24,
+      "away_score": 41,
+      "actual_home_margin": -17,
+      "original_raw_home_margin": 6.102992011751552,
+      "original_display_home_margin": 6.0,
+      "absolute_error": 23.102992011751553,
+      "winner_correct": false
+    },
+    {
+      "event_id": "401874422",
+      "home": "UCF Knights",
+      "away": "Minnesota Golden Gophers",
+      "home_score": 24,
+      "away_score": 3,
+      "actual_home_margin": 21,
+      "original_raw_home_margin": 2.4681436498873053,
+      "original_display_home_margin": 2.5,
+      "absolute_error": 18.531856350112694,
+      "winner_correct": true
+    }
+  ]
+}

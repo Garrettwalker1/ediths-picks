@@ -17,7 +17,7 @@ Daily refresh starts at 07:05-07:20 America/Chicago, separately from book compar
 
 `python tools/cfb/daily_refresh/collect_availability.py /absolute/path/to/new/forecast/directory` collects current availability pages and public primary SEC/ACC conference report data. Source dates and matchup bindings must match the new slate. Big Ten/Big12 and other secondary evidence is explicitly secondary until checked against a primary report. An unavailable report or unlisted player is not health clearance. Exclude unofficial old notes. Report times are local to the source, not UTC dates.
 
-These preparation scripts require review, not blind execution. On a new week, confirm the discovered provider week and full remaining-week slate. On a new year or changed input schema, stop for review. The November 20 contract tests contain that release's expected counts; update the new issue's checks from verified source coverage, not to make a failing assertion disappear.
+These preparation scripts require review, not blind execution. On a new week, confirm the discovered provider week and full remaining-week slate. On a new year or changed input schema, stop for review. `test_contracts.py` checks whichever release `cfb_current_release.json` points to, taking counts from that release's saved sources (`CFB_ROOT` and `CFB_RELEASE` select another one); investigate a failure instead of loosening an assertion to make it disappear.
 
 ## Before publishing
 

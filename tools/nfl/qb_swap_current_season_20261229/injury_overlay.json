@@ -1,0 +1,395 @@
+{
+  "version": "NFL-experimental-current-season-QB-input-20261229",
+  "generated_at": "2026-12-29T13:59:03.947819+00:00",
+  "core_version": "NFL-current-season-SOS-record-player-20261229-owner-requested",
+  "core_sha256": "72da429ee1cb206e4a68e332ebe47520397c4cabe822d7436976c8d065f3d869",
+  "performance_status": "Owner-directed experimental QB input. No claim of accuracy improvement.",
+  "engine_cutoff": "2026-12-29",
+  "full_game_injury_adjustments": 0,
+  "conditional_predictions": 4,
+  "games": [
+    {
+      "event_id": "401873156",
+      "game_id": "2026_17_BAL_CIN",
+      "baseline_raw_margin_home": 8.9632001693837,
+      "raw_home_adjustment_pts": null,
+      "status": "experimental_conditional_QB_input",
+      "conditional_scenario": {
+        "team": "BAL",
+        "starter": "Jacoby Brissett",
+        "season_dropbacks": 550,
+        "shrink_weight_on_data": 0.666,
+        "source_urls": [
+          "https://lineupfield.com/starting-quarterbacks/",
+          "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/bal/roster",
+          "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+          "https://www.baltimoreravens.com/news/lamar-jackson-done-for-2026-derrick-henry-still-confident-bilhal-kone-joins-53-week-17"
+        ],
+        "raw_margin_home": 9.339524105030456,
+        "display_margin_home": 9.5,
+        "team_swing_raw": -0.3763239356467558,
+        "role_status": "conditional_latest_completed_start_and_dated_secondary_depth_chart_not_week17_clearance",
+        "summary_note": "(QB injury flag) If Jacoby Brissett starts; CIN stays at baseline QB production. Not a full injury adjustment.",
+        "assumptions": "Latest completed start matches the dated secondary depth chart and current ESPN owning-team roster by stable IDs. This does not make the Week 17 starting role or availability official. Same-season performance may include another team. Ravens confirm Lamar Jackson will not play again this season. Assuming CIN stays at baseline-embedded QB production is not a statement about health or a measured zero effect. Transfer across teams or schemes is an assumption. QB passing only; do not stack.",
+        "coefficient_only_team_swing_ci95": [
+          -0.91,
+          0.16
+        ],
+        "uncertainty": "Coefficient-only bootstrap interval. Partial uncertainty: excludes uncertainty in starter quality (posterior_sd), embedded-proxy error, role/starter uncertainty and selection/confounding. Not a full predictive interval. This is an association, not a causal injury effect."
+      },
+      "side_notes": [],
+      "coverage_note": "Week 17 availability not established. Unknown does not mean healthy or zero. No full-game or non-QB adjustment."
+    },
+    {
+      "event_id": "401873160",
+      "game_id": "2026_17_WAS_JAX",
+      "baseline_raw_margin_home": 8.408640820182528,
+      "raw_home_adjustment_pts": null,
+      "status": "unknown_QB_coverage",
+      "conditional_scenario": null,
+      "side_notes": [],
+      "coverage_note": "Week 17 availability not established. Unknown does not mean healthy or zero. No full-game or non-QB adjustment."
+    },
+    {
+      "event_id": "401873158",
+      "game_id": "2026_17_KC_LAC",
+      "baseline_raw_margin_home": -10.33671186174907,
+      "raw_home_adjustment_pts": null,
+      "status": "unknown_QB_coverage",
+      "conditional_scenario": null,
+      "side_notes": [],
+      "coverage_note": "Week 17 availability not established. Unknown does not mean healthy or zero. No full-game or non-QB adjustment."
+    },
+    {
+      "event_id": "401873164",
+      "game_id": "2026_17_NO_ATL",
+      "baseline_raw_margin_home": 0.22748618672091414,
+      "raw_home_adjustment_pts": null,
+      "status": "experimental_conditional_QB_input",
+      "conditional_scenario": {
+        "team": "ATL",
+        "starter": "Daniel Jones",
+        "season_dropbacks": 413,
+        "shrink_weight_on_data": 0.6,
+        "source_urls": [
+          "https://www.atlantafalcons.com/news/daniel-jones-to-start-final-two-games-2026-season",
+          "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/atl/roster"
+        ],
+        "raw_margin_home": -0.8514590314751174,
+        "display_margin_home": -1.0,
+        "team_swing_raw": -1.0789452181960315,
+        "role_status": "named_starter_team_source",
+        "summary_note": "(QB injury flag) If Daniel Jones starts; NO stays at baseline QB production. Not a full injury adjustment.",
+        "assumptions": "Team site: head coach confirmed Jones starts (Dec 27). Practice-squad elevation still applies. Assuming NO stays at baseline-embedded QB production is not a statement about health or a measured zero effect. Transfer across teams or schemes is an assumption. QB passing only; do not stack.",
+        "coefficient_only_team_swing_ci95": [
+          -2.62,
+          0.47
+        ],
+        "uncertainty": "Coefficient-only bootstrap interval. Partial uncertainty: excludes uncertainty in starter quality (posterior_sd), embedded-proxy error, role/starter uncertainty and selection/confounding. Not a full predictive interval. This is an association, not a causal injury effect."
+      },
+      "side_notes": [
+        {
+          "team": "NO",
+          "starter": "Spencer Rattler",
+          "season_dropbacks": 136,
+          "shrink_weight_on_data": 0.33,
+          "source_urls": [
+            "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tyler-shough-will-not-return-in-week-17-not-ruled-out-for-season-finale",
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/no/roster"
+          ],
+          "status": "withheld_prior_dominated_replacement_quality"
+        }
+      ],
+      "coverage_note": "Week 17 availability not established. Unknown does not mean healthy or zero. No full-game or non-QB adjustment."
+    },
+    {
+      "event_id": "401873167",
+      "game_id": "2026_17_SEA_CAR",
+      "baseline_raw_margin_home": -2.2762545312183082,
+      "raw_home_adjustment_pts": null,
+      "status": "unknown_QB_coverage",
+      "conditional_scenario": null,
+      "side_notes": [],
+      "coverage_note": "Week 17 availability not established. Unknown does not mean healthy or zero. No full-game or non-QB adjustment."
+    },
+    {
+      "event_id": "401873162",
+      "game_id": "2026_17_IND_CLE",
+      "baseline_raw_margin_home": 9.00547840069282,
+      "raw_home_adjustment_pts": null,
+      "status": "withheld_prior_dominated_replacement_quality",
+      "conditional_scenario": null,
+      "side_notes": [
+        {
+          "team": "CLE",
+          "starter": "Shedeur Sanders",
+          "season_dropbacks": 168,
+          "shrink_weight_on_data": 0.379,
+          "source_urls": [
+            "https://lineupfield.com/starting-quarterbacks/",
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/cle/roster",
+            "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+          ],
+          "status": "withheld_prior_dominated_replacement_quality"
+        },
+        {
+          "team": "IND",
+          "starter": "Anthony Richardson",
+          "season_dropbacks": 131,
+          "shrink_weight_on_data": 0.322,
+          "source_urls": [
+            "https://www.indystar.com/story/sports/nfl/colts/2026/12/28/anthony-richardson-will-remaining-colts-starting-quarterback-vs-browns/93366755007/",
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/ind/roster"
+          ],
+          "status": "withheld_prior_dominated_replacement_quality"
+        }
+      ],
+      "coverage_note": "Shedeur Sanders: 168 current-season dropbacks; data weight 37.9%, numerical effect withheld. Anthony Richardson: 131 current-season dropbacks; data weight 32.2%, numerical effect withheld. Not final Week 17 game-day clearance.",
+      "source_urls": [
+        "https://lineupfield.com/starting-quarterbacks/",
+        "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+        "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/cle/roster",
+        "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/ind/roster",
+        "https://www.indystar.com/story/sports/nfl/colts/2026/12/28/anthony-richardson-will-remaining-colts-starting-quarterback-vs-browns/93366755007/"
+      ]
+    },
+    {
+      "event_id": "401873165",
+      "game_id": "2026_17_NYG_DAL",
+      "baseline_raw_margin_home": 1.1019263445068526,
+      "raw_home_adjustment_pts": null,
+      "status": "experimental_conditional_QB_input",
+      "conditional_scenario": {
+        "team": "NYG",
+        "starter": "J.J. McCarthy",
+        "season_dropbacks": 299,
+        "shrink_weight_on_data": 0.52,
+        "source_urls": [
+          "https://lineupfield.com/starting-quarterbacks/",
+          "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/nyg/roster",
+          "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+          "https://www.espn.com/nfl/story/_/id/50907648/giants-qb-jj-mccarthy-injures-right-thumb-loss-lions"
+        ],
+        "raw_margin_home": 0.8345121344527997,
+        "display_margin_home": 1.0,
+        "team_swing_raw": 0.26741421005405286,
+        "role_status": "conditional_latest_completed_start_and_dated_secondary_depth_chart_not_week17_clearance",
+        "summary_note": "(QB injury flag) If J.J. McCarthy starts; DAL stays at baseline QB production. Not a full injury adjustment. His start is in doubt after a Dec 28 thumb injury.",
+        "assumptions": "Latest completed start matches the dated secondary depth chart and current ESPN owning-team roster by stable IDs. This does not make the Week 17 starting role or availability official. Same-season performance may include another team. McCarthy hurt his throwing thumb late on Dec 28; testing was pending, so his Week 17 start is in doubt. Assuming DAL stays at baseline-embedded QB production is not a statement about health or a measured zero effect. Transfer across teams or schemes is an assumption. QB passing only; do not stack.",
+        "coefficient_only_team_swing_ci95": [
+          -0.12,
+          0.65
+        ],
+        "uncertainty": "Coefficient-only bootstrap interval. Partial uncertainty: excludes uncertainty in starter quality (posterior_sd), embedded-proxy error, role/starter uncertainty and selection/confounding. Not a full predictive interval. This is an association, not a causal injury effect."
+      },
+      "side_notes": [],
+      "coverage_note": "Week 17 availability not established. Unknown does not mean healthy or zero. No full-game or non-QB adjustment."
+    },
+    {
+      "event_id": "401873161",
+      "game_id": "2026_17_BUF_MIA",
+      "baseline_raw_margin_home": -14.43322960367924,
+      "raw_home_adjustment_pts": null,
+      "status": "withheld_prior_dominated_replacement_quality",
+      "conditional_scenario": null,
+      "side_notes": [
+        {
+          "team": "MIA",
+          "starter": "Kyle McCord",
+          "season_dropbacks": 190,
+          "shrink_weight_on_data": 0.408,
+          "source_urls": [
+            "https://apnews.com/article/dolphins-malik-willis-nfl-5d0fd5fda77804f6dd8c61da46f62420",
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/mia/roster"
+          ],
+          "status": "withheld_prior_dominated_replacement_quality"
+        }
+      ],
+      "coverage_note": "Kyle McCord: 190 current-season dropbacks; data weight 40.8%, numerical effect withheld. Not final Week 17 game-day clearance.",
+      "source_urls": [
+        "https://apnews.com/article/dolphins-malik-willis-nfl-5d0fd5fda77804f6dd8c61da46f62420",
+        "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/mia/roster"
+      ]
+    },
+    {
+      "event_id": "401873163",
+      "game_id": "2026_17_MIN_NYJ",
+      "baseline_raw_margin_home": -0.37320532394129335,
+      "raw_home_adjustment_pts": null,
+      "status": "experimental_conditional_QB_input",
+      "conditional_scenario": {
+        "team": "MIN",
+        "starter": "Kirk Cousins",
+        "season_dropbacks": 602,
+        "shrink_weight_on_data": 0.686,
+        "source_urls": [
+          "https://lineupfield.com/starting-quarterbacks/",
+          "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/min/roster",
+          "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+        ],
+        "raw_margin_home": -0.8121178236468818,
+        "display_margin_home": -1.0,
+        "team_swing_raw": 0.43891249970558843,
+        "role_status": "conditional_latest_completed_start_and_dated_secondary_depth_chart_not_week17_clearance",
+        "summary_note": "(QB injury flag) If Kirk Cousins starts; NYJ stays at baseline QB production. Not a full injury adjustment.",
+        "assumptions": "Latest completed start matches the dated secondary depth chart and current ESPN owning-team roster by stable IDs. This does not make the Week 17 starting role or availability official. Same-season performance may include another team. Assuming NYJ stays at baseline-embedded QB production is not a statement about health or a measured zero effect. Transfer across teams or schemes is an assumption. QB passing only; do not stack.",
+        "coefficient_only_team_swing_ci95": [
+          -0.19,
+          1.06
+        ],
+        "uncertainty": "Coefficient-only bootstrap interval. Partial uncertainty: excludes uncertainty in starter quality (posterior_sd), embedded-proxy error, role/starter uncertainty and selection/confounding. Not a full predictive interval. This is an association, not a causal injury effect."
+      },
+      "side_notes": [],
+      "coverage_note": "Week 17 availability not established. Unknown does not mean healthy or zero. No full-game or non-QB adjustment."
+    },
+    {
+      "event_id": "401873159",
+      "game_id": "2026_17_LA_TB",
+      "baseline_raw_margin_home": -1.668969207500823,
+      "raw_home_adjustment_pts": null,
+      "status": "unknown_QB_coverage",
+      "conditional_scenario": null,
+      "side_notes": [],
+      "coverage_note": "Week 17 availability not established. Unknown does not mean healthy or zero. No full-game or non-QB adjustment."
+    },
+    {
+      "event_id": "401873166",
+      "game_id": "2026_17_PIT_TEN",
+      "baseline_raw_margin_home": -4.440536963682245,
+      "raw_home_adjustment_pts": null,
+      "status": "withheld_prior_dominated_replacement_quality",
+      "conditional_scenario": null,
+      "side_notes": [
+        {
+          "team": "PIT",
+          "starter": "Drew Allar",
+          "season_dropbacks": 7,
+          "shrink_weight_on_data": 0.025,
+          "source_urls": [
+            "https://www.espn.com/nfl/story/_/id/50896428/steelers-stick-drew-allar-qb1-week-17",
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/pit/roster"
+          ],
+          "status": "withheld_prior_dominated_replacement_quality"
+        }
+      ],
+      "coverage_note": "Drew Allar: 7 current-season dropbacks; data weight 2.5%, numerical effect withheld. Not final Week 17 game-day clearance.",
+      "source_urls": [
+        "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/pit/roster",
+        "https://www.espn.com/nfl/story/_/id/50896428/steelers-stick-drew-allar-qb1-week-17"
+      ]
+    },
+    {
+      "event_id": "401873168",
+      "game_id": "2026_17_LV_ARI",
+      "baseline_raw_margin_home": -3.1006727689538103,
+      "raw_home_adjustment_pts": null,
+      "status": "withheld_prior_dominated_replacement_quality",
+      "conditional_scenario": null,
+      "side_notes": [
+        {
+          "team": "ARI",
+          "starter": "Carson Beck",
+          "season_dropbacks": 79,
+          "shrink_weight_on_data": 0.223,
+          "source_urls": [
+            "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/carson-beck-will-start-at-qb-for-cardinals-in-week-17",
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/ari/roster"
+          ],
+          "status": "withheld_prior_dominated_replacement_quality"
+        },
+        {
+          "team": "LV",
+          "starter": "Fernando Mendoza",
+          "season_dropbacks": 210,
+          "shrink_weight_on_data": 0.432,
+          "source_urls": [
+            "https://lineupfield.com/starting-quarterbacks/",
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/lv/roster",
+            "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+          ],
+          "status": "withheld_prior_dominated_replacement_quality"
+        }
+      ],
+      "coverage_note": "Carson Beck: 79 current-season dropbacks; data weight 22.3%, numerical effect withheld. Fernando Mendoza: 210 current-season dropbacks; data weight 43.2%, numerical effect withheld. Not final Week 17 game-day clearance.",
+      "source_urls": [
+        "https://lineupfield.com/starting-quarterbacks/",
+        "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+        "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/ari/roster",
+        "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/lv/roster",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/carson-beck-will-start-at-qb-for-cardinals-in-week-17"
+      ]
+    },
+    {
+      "event_id": "401873169",
+      "game_id": "2026_17_DET_CHI",
+      "baseline_raw_margin_home": 0.9769626916401332,
+      "raw_home_adjustment_pts": null,
+      "status": "unknown_QB_coverage",
+      "conditional_scenario": null,
+      "side_notes": [],
+      "coverage_note": "Week 17 availability not established. Unknown does not mean healthy or zero. No full-game or non-QB adjustment."
+    },
+    {
+      "event_id": "401873170",
+      "game_id": "2026_17_PHI_SF",
+      "baseline_raw_margin_home": 18.381219452879,
+      "raw_home_adjustment_pts": null,
+      "status": "withheld_prior_dominated_replacement_quality",
+      "conditional_scenario": null,
+      "side_notes": [
+        {
+          "team": "PHI",
+          "starter": "Tanner McKee",
+          "season_dropbacks": 168,
+          "shrink_weight_on_data": 0.379,
+          "source_urls": [
+            "https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/sirianni-confirms-mckee-as-starter-for-week-17",
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/phi/roster"
+          ],
+          "status": "withheld_prior_dominated_replacement_quality"
+        }
+      ],
+      "coverage_note": "Tanner McKee: 168 current-season dropbacks; data weight 37.9%, numerical effect withheld. Not final Week 17 game-day clearance.",
+      "source_urls": [
+        "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/phi/roster",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/sirianni-confirms-mckee-as-starter-for-week-17"
+      ]
+    },
+    {
+      "event_id": "401873157",
+      "game_id": "2026_17_DEN_NE",
+      "baseline_raw_margin_home": 1.525576471166872,
+      "raw_home_adjustment_pts": null,
+      "status": "withheld_prior_dominated_replacement_quality",
+      "conditional_scenario": null,
+      "side_notes": [
+        {
+          "team": "NE",
+          "starter": "Tommy DeVito",
+          "season_dropbacks": 183,
+          "shrink_weight_on_data": 0.399,
+          "source_urls": [
+            "https://www.nfl.com/news/mike-vrabel-drake-maye-wont-practice-week-17-patriots",
+            "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/ne/roster"
+          ],
+          "status": "withheld_prior_dominated_replacement_quality"
+        }
+      ],
+      "coverage_note": "Tommy DeVito: 183 current-season dropbacks; data weight 39.9%, numerical effect withheld. Not final Week 17 game-day clearance.",
+      "source_urls": [
+        "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/ne/roster",
+        "https://www.nfl.com/news/mike-vrabel-drake-maye-wont-practice-week-17-patriots"
+      ]
+    },
+    {
+      "event_id": "401873171",
+      "game_id": "2026_17_HOU_GB",
+      "baseline_raw_margin_home": 2.4634434376446466,
+      "raw_home_adjustment_pts": null,
+      "status": "unknown_QB_coverage",
+      "conditional_scenario": null,
+      "side_notes": [],
+      "coverage_note": "Week 17 availability not established. Unknown does not mean healthy or zero. No full-game or non-QB adjustment."
+    }
+  ]
+}

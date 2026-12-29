@@ -1,0 +1,152 @@
+{
+  "ATL": {
+    "player_id": "00-0035710",
+    "starter": "Daniel Jones",
+    "role_status": "named_starter_team_source",
+    "last_completed_game": "2026_16_TB_ATL",
+    "evidence": "Team site: head coach confirmed Jones starts (Dec 27). Practice-squad elevation still applies.",
+    "urls": [
+      "https://www.atlantafalcons.com/news/daniel-jones-to-start-final-two-games-2026-season",
+      "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/atl/roster"
+    ]
+  },
+  "BAL": {
+    "player_id": "00-0033119",
+    "starter": "Jacoby Brissett",
+    "role_status": "conditional_latest_completed_start_and_dated_secondary_depth_chart_not_week17_clearance",
+    "last_completed_game": "2026_16_CLE_BAL",
+    "evidence": "Latest completed start matches the dated secondary depth chart and current ESPN owning-team roster by stable IDs. This does not make the Week 17 starting role or availability official. Same-season performance may include another team. Ravens confirm Lamar Jackson will not play again this season.",
+    "urls": [
+      "https://lineupfield.com/starting-quarterbacks/",
+      "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/bal/roster",
+      "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+      "https://www.baltimoreravens.com/news/lamar-jackson-done-for-2026-derrick-henry-still-confident-bilhal-kone-joins-53-week-17"
+    ]
+  },
+  "CLE": {
+    "player_id": "00-0040668",
+    "starter": "Shedeur Sanders",
+    "role_status": "conditional_latest_completed_start_and_dated_secondary_depth_chart_not_week17_clearance",
+    "last_completed_game": "2026_16_CLE_BAL",
+    "evidence": "Latest completed start matches the dated secondary depth chart and current ESPN owning-team roster by stable IDs. This does not make the Week 17 starting role or availability official. Same-season performance may include another team.",
+    "urls": [
+      "https://lineupfield.com/starting-quarterbacks/",
+      "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/cle/roster",
+      "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+    ]
+  },
+  "IND": {
+    "player_id": "00-0039164",
+    "starter": "Anthony Richardson",
+    "role_status": "named_starter_team_source",
+    "last_completed_game": "2026_16_CIN_IND",
+    "evidence": "Head coach confirmed Richardson remains the starter (IndyStar, Dec 28).",
+    "urls": [
+      "https://www.indystar.com/story/sports/nfl/colts/2026/12/28/anthony-richardson-will-remaining-colts-starting-quarterback-vs-browns/93366755007/",
+      "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/ind/roster"
+    ]
+  },
+  "LV": {
+    "player_id": "00-0041562",
+    "starter": "Fernando Mendoza",
+    "role_status": "conditional_latest_completed_start_and_dated_secondary_depth_chart_not_week17_clearance",
+    "last_completed_game": "2026_16_TEN_LV",
+    "evidence": "Latest completed start matches the dated secondary depth chart and current ESPN owning-team roster by stable IDs. This does not make the Week 17 starting role or availability official. Same-season performance may include another team.",
+    "urls": [
+      "https://lineupfield.com/starting-quarterbacks/",
+      "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/lv/roster",
+      "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+    ]
+  },
+  "MIA": {
+    "player_id": "00-0040014",
+    "starter": "Kyle McCord",
+    "role_status": "conditional_reported_expected_not_confirmed",
+    "last_completed_game": "2026_16_LAC_MIA",
+    "evidence": "AP source says Willis is shut down for the season (Dec 28); McCord expected, not named by the team.",
+    "urls": [
+      "https://apnews.com/article/dolphins-malik-willis-nfl-5d0fd5fda77804f6dd8c61da46f62420",
+      "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/mia/roster"
+    ]
+  },
+  "MIN": {
+    "player_id": "00-0029604",
+    "starter": "Kirk Cousins",
+    "role_status": "conditional_latest_completed_start_and_dated_secondary_depth_chart_not_week17_clearance",
+    "last_completed_game": "2026_16_WAS_MIN",
+    "evidence": "Latest completed start matches the dated secondary depth chart and current ESPN owning-team roster by stable IDs. This does not make the Week 17 starting role or availability official. Same-season performance may include another team.",
+    "urls": [
+      "https://lineupfield.com/starting-quarterbacks/",
+      "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/min/roster",
+      "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+    ]
+  },
+  "NYG": {
+    "player_id": "00-0039923",
+    "starter": "J.J. McCarthy",
+    "role_status": "conditional_latest_completed_start_and_dated_secondary_depth_chart_not_week17_clearance",
+    "last_completed_game": "2026_16_NYG_DET",
+    "evidence": "Latest completed start matches the dated secondary depth chart and current ESPN owning-team roster by stable IDs. This does not make the Week 17 starting role or availability official. Same-season performance may include another team. McCarthy hurt his throwing thumb late on Dec 28; testing was pending, so his Week 17 start is in doubt.",
+    "urls": [
+      "https://lineupfield.com/starting-quarterbacks/",
+      "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/nyg/roster",
+      "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+      "https://www.espn.com/nfl/story/_/id/50907648/giants-qb-jj-mccarthy-injures-right-thumb-loss-lions"
+    ]
+  },
+  "ARI": {
+    "player_id": "00-0041561",
+    "starter": "Carson Beck",
+    "role_status": "named_starter_team_source",
+    "last_completed_game": "2026_16_ARI_NO",
+    "evidence": "Head coach named Beck for Week 17 (NBC Sports, Dec 28).",
+    "urls": [
+      "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/carson-beck-will-start-at-qb-for-cardinals-in-week-17",
+      "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/ari/roster"
+    ]
+  },
+  "PIT": {
+    "player_id": "00-0041565",
+    "starter": "Drew Allar",
+    "role_status": "named_starter_team_source",
+    "last_completed_game": "2026_16_CAR_PIT",
+    "evidence": "Head coach said Allar starts Week 17 (ESPN, Dec 27).",
+    "urls": [
+      "https://www.espn.com/nfl/story/_/id/50896428/steelers-stick-drew-allar-qb1-week-17",
+      "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/pit/roster"
+    ]
+  },
+  "PHI": {
+    "player_id": "00-0038400",
+    "starter": "Tanner McKee",
+    "role_status": "named_starter_team_source",
+    "last_completed_game": "2026_16_HOU_PHI",
+    "evidence": "Head coach said McKee starts Week 17 (NBC Sports, Dec 28).",
+    "urls": [
+      "https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/sirianni-confirms-mckee-as-starter-for-week-17",
+      "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/phi/roster"
+    ]
+  },
+  "NO": {
+    "player_id": "00-0039376",
+    "starter": "Spencer Rattler",
+    "role_status": "conditional_reported_expected_not_confirmed",
+    "last_completed_game": "2026_16_ARI_NO",
+    "evidence": "Coach ruled Shough out of Week 17; Rattler has been filling in (NBC Sports, Dec 28).",
+    "urls": [
+      "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tyler-shough-will-not-return-in-week-17-not-ruled-out-for-season-finale",
+      "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/no/roster"
+    ]
+  },
+  "NE": {
+    "player_id": "00-0038476",
+    "starter": "Tommy DeVito",
+    "role_status": "conditional_reported_expected_not_confirmed",
+    "last_completed_game": "2026_16_NE_NYJ",
+    "evidence": "Coach says Maye will not practice this week. DeVito expected, not named; he was pulled from the last game.",
+    "urls": [
+      "https://www.nfl.com/news/mike-vrabel-drake-maye-wont-practice-week-17-patriots",
+      "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/ne/roster"
+    ]
+  }
+}

@@ -1,0 +1,362 @@
+{
+  "version": "Dec22 seal, Week 16 original current-season core forward grade",
+  "graded_at": "2026-12-29T13:57:47.207882+00:00",
+  "issue_sha256": "b581d5ec51768153071843306d2b61842d20ecbc004fa785b6c3e475f082009e",
+  "n": 16,
+  "margin_mae": 8.793314308261623,
+  "winner_correct": 11,
+  "book_reference_count": 16,
+  "book_margin_mae": 8.125,
+  "model_ats": {
+    "win": 9,
+    "loss": 5,
+    "push": 1,
+    "no_pick": 1
+  },
+  "limits": "Archived issue-window DraftKings spread from the ESPN pregame source with checked source hash and timestamp. Not a closing line, FanDuel capture, execution record, or validation claim. No betting ticket or ledger entries added.",
+  "final_source": {
+    "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=100",
+    "requested_at": "2026-12-29T13:55:16.721095+00:00",
+    "received_at": "2026-12-29T13:55:16.819518+00:00",
+    "sha256": "604604e690997b87ecb8b62ae11668eddc2f9226233aee164af33b207cb66e6a",
+    "bytes": 232496
+  },
+  "games": [
+    {
+      "event_id": "401873140",
+      "game_id": "2026_16_HOU_PHI",
+      "issued_raw_margin_home": -6.054727283210752,
+      "issued_display_margin_home": -6.0,
+      "actual_margin_home": -4,
+      "margin_absolute_error": 2.0547272832107524,
+      "winner_correct": true,
+      "book_reference": {
+        "provider": "DraftKings via ESPN",
+        "capture_time_basis": "archived source-manifest receipt time, unsigned",
+        "captured_at": "2026-12-22T13:11:46.335939+00:00",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=100",
+        "source_sha256": "f47bfcdf501feca2474bf63b2d0d835af673dfa9beee66dcbcf1313c24eb69cc",
+        "closing_line": false,
+        "details": "HOU -7",
+        "implied_home_margin": -7.0,
+        "book_margin_absolute_error": 3.0,
+        "model_ats": "win"
+      }
+    },
+    {
+      "event_id": "401873141",
+      "game_id": "2026_16_GB_CHI",
+      "issued_raw_margin_home": 6.047552611656094,
+      "issued_display_margin_home": 6.0,
+      "actual_margin_home": 2,
+      "margin_absolute_error": 4.047552611656094,
+      "winner_correct": true,
+      "book_reference": {
+        "provider": "DraftKings via ESPN",
+        "capture_time_basis": "archived source-manifest receipt time, unsigned",
+        "captured_at": "2026-12-22T13:11:46.335939+00:00",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=100",
+        "source_sha256": "f47bfcdf501feca2474bf63b2d0d835af673dfa9beee66dcbcf1313c24eb69cc",
+        "closing_line": false,
+        "details": "CHI -3.5",
+        "implied_home_margin": 3.5,
+        "book_margin_absolute_error": 1.5,
+        "model_ats": "loss"
+      }
+    },
+    {
+      "event_id": "401873142",
+      "game_id": "2026_16_BUF_DEN",
+      "issued_raw_margin_home": -4.175150341031307,
+      "issued_display_margin_home": -4.0,
+      "actual_margin_home": -4,
+      "margin_absolute_error": 0.17515034103130667,
+      "winner_correct": true,
+      "book_reference": {
+        "provider": "DraftKings via ESPN",
+        "capture_time_basis": "archived source-manifest receipt time, unsigned",
+        "captured_at": "2026-12-22T13:11:46.335939+00:00",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=100",
+        "source_sha256": "f47bfcdf501feca2474bf63b2d0d835af673dfa9beee66dcbcf1313c24eb69cc",
+        "closing_line": false,
+        "details": "BUF -3",
+        "implied_home_margin": -3.0,
+        "book_margin_absolute_error": 1.0,
+        "model_ats": "win"
+      }
+    },
+    {
+      "event_id": "401873143",
+      "game_id": "2026_16_LA_SEA",
+      "issued_raw_margin_home": 3.6015235750326364,
+      "issued_display_margin_home": 3.5,
+      "actual_margin_home": 7,
+      "margin_absolute_error": 3.3984764249673636,
+      "winner_correct": true,
+      "book_reference": {
+        "provider": "DraftKings via ESPN",
+        "capture_time_basis": "archived source-manifest receipt time, unsigned",
+        "captured_at": "2026-12-22T13:11:46.335939+00:00",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=100",
+        "source_sha256": "f47bfcdf501feca2474bf63b2d0d835af673dfa9beee66dcbcf1313c24eb69cc",
+        "closing_line": false,
+        "details": "SEA -3.5",
+        "implied_home_margin": 3.5,
+        "book_margin_absolute_error": 3.5,
+        "model_ats": "no_pick"
+      }
+    },
+    {
+      "event_id": "401873145",
+      "game_id": "2026_16_CIN_IND",
+      "issued_raw_margin_home": -8.54166493877707,
+      "issued_display_margin_home": -8.5,
+      "actual_margin_home": -18,
+      "margin_absolute_error": 9.45833506122293,
+      "winner_correct": true,
+      "book_reference": {
+        "provider": "DraftKings via ESPN",
+        "capture_time_basis": "archived source-manifest receipt time, unsigned",
+        "captured_at": "2026-12-22T13:11:46.335939+00:00",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=100",
+        "source_sha256": "f47bfcdf501feca2474bf63b2d0d835af673dfa9beee66dcbcf1313c24eb69cc",
+        "closing_line": false,
+        "details": "CIN -7",
+        "implied_home_margin": -7.0,
+        "book_margin_absolute_error": 11.0,
+        "model_ats": "win"
+      }
+    },
+    {
+      "event_id": "401873147",
+      "game_id": "2026_16_WAS_MIN",
+      "issued_raw_margin_home": 6.721735778364325,
+      "issued_display_margin_home": 6.5,
+      "actual_margin_home": -7,
+      "margin_absolute_error": 13.721735778364325,
+      "winner_correct": false,
+      "book_reference": {
+        "provider": "DraftKings via ESPN",
+        "capture_time_basis": "archived source-manifest receipt time, unsigned",
+        "captured_at": "2026-12-22T13:11:46.335939+00:00",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=100",
+        "source_sha256": "f47bfcdf501feca2474bf63b2d0d835af673dfa9beee66dcbcf1313c24eb69cc",
+        "closing_line": false,
+        "details": "MIN -7",
+        "implied_home_margin": 7.0,
+        "book_margin_absolute_error": 14.0,
+        "model_ats": "win"
+      }
+    },
+    {
+      "event_id": "401873146",
+      "game_id": "2026_16_TB_ATL",
+      "issued_raw_margin_home": -1.2011447387319771,
+      "issued_display_margin_home": -1.0,
+      "actual_margin_home": -17,
+      "margin_absolute_error": 15.798855261268024,
+      "winner_correct": true,
+      "book_reference": {
+        "provider": "DraftKings via ESPN",
+        "capture_time_basis": "archived source-manifest receipt time, unsigned",
+        "captured_at": "2026-12-22T13:11:46.335939+00:00",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=100",
+        "source_sha256": "f47bfcdf501feca2474bf63b2d0d835af673dfa9beee66dcbcf1313c24eb69cc",
+        "closing_line": false,
+        "details": "TB -3",
+        "implied_home_margin": -3.0,
+        "book_margin_absolute_error": 14.0,
+        "model_ats": "loss"
+      }
+    },
+    {
+      "event_id": "401873149",
+      "game_id": "2026_16_CLE_BAL",
+      "issued_raw_margin_home": -1.7235884197018372,
+      "issued_display_margin_home": -1.5,
+      "actual_margin_home": 3,
+      "margin_absolute_error": 4.723588419701837,
+      "winner_correct": false,
+      "book_reference": {
+        "provider": "DraftKings via ESPN",
+        "capture_time_basis": "archived source-manifest receipt time, unsigned",
+        "captured_at": "2026-12-22T13:11:46.335939+00:00",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=100",
+        "source_sha256": "f47bfcdf501feca2474bf63b2d0d835af673dfa9beee66dcbcf1313c24eb69cc",
+        "closing_line": false,
+        "details": "BAL -3",
+        "implied_home_margin": 3.0,
+        "book_margin_absolute_error": 0.0,
+        "model_ats": "push"
+      }
+    },
+    {
+      "event_id": "401873150",
+      "game_id": "2026_16_LAC_MIA",
+      "issued_raw_margin_home": -0.8643442064680835,
+      "issued_display_margin_home": -1.0,
+      "actual_margin_home": -2,
+      "margin_absolute_error": 1.1356557935319165,
+      "winner_correct": true,
+      "book_reference": {
+        "provider": "DraftKings via ESPN",
+        "capture_time_basis": "archived source-manifest receipt time, unsigned",
+        "captured_at": "2026-12-22T13:11:46.335939+00:00",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=100",
+        "source_sha256": "f47bfcdf501feca2474bf63b2d0d835af673dfa9beee66dcbcf1313c24eb69cc",
+        "closing_line": false,
+        "details": "LAC -4.5",
+        "implied_home_margin": -4.5,
+        "book_margin_absolute_error": 2.5,
+        "model_ats": "win"
+      }
+    },
+    {
+      "event_id": "401873148",
+      "game_id": "2026_16_ARI_NO",
+      "issued_raw_margin_home": 4.285434798720077,
+      "issued_display_margin_home": 4.5,
+      "actual_margin_home": 25,
+      "margin_absolute_error": 20.714565201279925,
+      "winner_correct": true,
+      "book_reference": {
+        "provider": "DraftKings via ESPN",
+        "capture_time_basis": "archived source-manifest receipt time, unsigned",
+        "captured_at": "2026-12-22T13:11:46.335939+00:00",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=100",
+        "source_sha256": "f47bfcdf501feca2474bf63b2d0d835af673dfa9beee66dcbcf1313c24eb69cc",
+        "closing_line": false,
+        "details": "NO -6",
+        "implied_home_margin": 6.0,
+        "book_margin_absolute_error": 19.0,
+        "model_ats": "loss"
+      }
+    },
+    {
+      "event_id": "401873151",
+      "game_id": "2026_16_NE_NYJ",
+      "issued_raw_margin_home": -1.3212887270062943,
+      "issued_display_margin_home": -1.5,
+      "actual_margin_home": 34,
+      "margin_absolute_error": 35.32128872700629,
+      "winner_correct": false,
+      "book_reference": {
+        "provider": "DraftKings via ESPN",
+        "capture_time_basis": "archived source-manifest receipt time, unsigned",
+        "captured_at": "2026-12-22T13:11:46.335939+00:00",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=100",
+        "source_sha256": "f47bfcdf501feca2474bf63b2d0d835af673dfa9beee66dcbcf1313c24eb69cc",
+        "closing_line": false,
+        "details": "NYJ -1.5",
+        "implied_home_margin": 1.5,
+        "book_margin_absolute_error": 32.5,
+        "model_ats": "loss"
+      }
+    },
+    {
+      "event_id": "401873144",
+      "game_id": "2026_16_CAR_PIT",
+      "issued_raw_margin_home": 1.4674067222483616,
+      "issued_display_margin_home": 1.5,
+      "actual_margin_home": -10,
+      "margin_absolute_error": 11.467406722248361,
+      "winner_correct": false,
+      "book_reference": {
+        "provider": "DraftKings via ESPN",
+        "capture_time_basis": "archived source-manifest receipt time, unsigned",
+        "captured_at": "2026-12-22T13:11:46.335939+00:00",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=100",
+        "source_sha256": "f47bfcdf501feca2474bf63b2d0d835af673dfa9beee66dcbcf1313c24eb69cc",
+        "closing_line": false,
+        "details": "CAR -3",
+        "implied_home_margin": -3.0,
+        "book_margin_absolute_error": 7.0,
+        "model_ats": "loss"
+      }
+    },
+    {
+      "event_id": "401873152",
+      "game_id": "2026_16_TEN_LV",
+      "issued_raw_margin_home": 3.4437157840979937,
+      "issued_display_margin_home": 3.5,
+      "actual_margin_home": 6,
+      "margin_absolute_error": 2.5562842159020063,
+      "winner_correct": true,
+      "book_reference": {
+        "provider": "DraftKings via ESPN",
+        "capture_time_basis": "archived source-manifest receipt time, unsigned",
+        "captured_at": "2026-12-22T13:11:46.335939+00:00",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=100",
+        "source_sha256": "f47bfcdf501feca2474bf63b2d0d835af673dfa9beee66dcbcf1313c24eb69cc",
+        "closing_line": false,
+        "details": "LV -2.5",
+        "implied_home_margin": 2.5,
+        "book_margin_absolute_error": 3.5,
+        "model_ats": "win"
+      }
+    },
+    {
+      "event_id": "401873153",
+      "game_id": "2026_16_SF_KC",
+      "issued_raw_margin_home": -2.487612437246801,
+      "issued_display_margin_home": -2.5,
+      "actual_margin_home": 11,
+      "margin_absolute_error": 13.487612437246801,
+      "winner_correct": false,
+      "book_reference": {
+        "provider": "DraftKings via ESPN",
+        "capture_time_basis": "archived source-manifest receipt time, unsigned",
+        "captured_at": "2026-12-22T13:11:46.335939+00:00",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=100",
+        "source_sha256": "f47bfcdf501feca2474bf63b2d0d835af673dfa9beee66dcbcf1313c24eb69cc",
+        "closing_line": false,
+        "details": "SF -3",
+        "implied_home_margin": -3.0,
+        "book_margin_absolute_error": 14.0,
+        "model_ats": "win"
+      }
+    },
+    {
+      "event_id": "401873154",
+      "game_id": "2026_16_JAX_DAL",
+      "issued_raw_margin_home": -6.786189295710069,
+      "issued_display_margin_home": -7.0,
+      "actual_margin_home": -6,
+      "margin_absolute_error": 0.7861892957100691,
+      "winner_correct": true,
+      "book_reference": {
+        "provider": "DraftKings via ESPN",
+        "capture_time_basis": "archived source-manifest receipt time, unsigned",
+        "captured_at": "2026-12-22T13:11:46.335939+00:00",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=100",
+        "source_sha256": "f47bfcdf501feca2474bf63b2d0d835af673dfa9beee66dcbcf1313c24eb69cc",
+        "closing_line": false,
+        "details": "JAX -3.5",
+        "implied_home_margin": -3.5,
+        "book_margin_absolute_error": 2.5,
+        "model_ats": "win"
+      }
+    },
+    {
+      "event_id": "401873155",
+      "game_id": "2026_16_NYG_DET",
+      "issued_raw_margin_home": 8.845605357837973,
+      "issued_display_margin_home": 9.0,
+      "actual_margin_home": 7,
+      "margin_absolute_error": 1.8456053578379734,
+      "winner_correct": true,
+      "book_reference": {
+        "provider": "DraftKings via ESPN",
+        "capture_time_basis": "archived source-manifest receipt time, unsigned",
+        "captured_at": "2026-12-22T13:11:46.335939+00:00",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=16&limit=100",
+        "source_sha256": "f47bfcdf501feca2474bf63b2d0d835af673dfa9beee66dcbcf1313c24eb69cc",
+        "closing_line": false,
+        "details": "DET -6",
+        "implied_home_margin": 6.0,
+        "book_margin_absolute_error": 1.0,
+        "model_ats": "win"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1508 @@
+{
+ "version": "NFL-QB-swap-currentseason-v1-REVIEW-DRAFT",
+ "cutoff": "2026-12-29",
+ "spec": {
+  "quality": "same-season prior passing EPA/dropback (dropbacks=attempts+sacks, all passers with epa, incl 0.47% non-QB-position dropbacks) shrunk to same-season league mean before cutoff",
+  "k_dropbacks": 275.7025921693572,
+  "s2": 2.823423192356507,
+  "tau2": 0.010240829330404513,
+  "k_source": "variance components from 2020..2025 within-season data (seasons < 2026)",
+  "beta_pts_per_epa_db": 13.25,
+  "beta_coefficient_ci95": [
+   -5.74,
+   32.14
+  ],
+  "ci_caveat": "Coefficient-only bootstrap interval. Partial uncertainty: excludes uncertainty in starter quality (posterior_sd), embedded-proxy error, role/starter uncertainty and selection/confounding. Not a full predictive interval.",
+  "beta_basis": "all eligible rows 2021 through the dated cutoff with date<cutoff, chronological core residuals, bootstrap 2000 draws seed per-index",
+  "prior_dominated_rule": "shrink weight on data <0.5 (prior outweighs data), structural not tuned"
+ },
+ "limits": [
+  "QB passing only",
+  "association not causal",
+  "embedded QB is EPA proxy not core conventional-rate input",
+  "non-QB, CFB null",
+  "recheck roles at deployment"
+ ],
+ "games": [
+  {
+   "game_id": "2026_17_BAL_CIN",
+   "home": "CIN",
+   "away": "BAL",
+   "core_raw_margin_home": 8.9632001693837,
+   "home_side": {
+    "team": "CIN",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "away_side": {
+    "team": "BAL",
+    "status": "conditional_scenario_unilateral",
+    "starter": "Jacoby Brissett",
+    "role_status": "conditional_latest_completed_start_and_dated_secondary_depth_chart_not_week17_clearance",
+    "role_evidence": "Latest completed start matches the dated secondary depth chart and current ESPN owning-team roster by stable IDs. This does not make the Week 17 starting role or availability official. Same-season performance may include another team. Ravens confirm Lamar Jackson will not play again this season.",
+    "role_urls": [
+     "https://lineupfield.com/starting-quarterbacks/",
+     "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/bal/roster",
+     "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+     "https://www.baltimoreravens.com/news/lamar-jackson-done-for-2026-derrick-henry-still-confident-bilhal-kone-joins-53-week-17"
+    ],
+    "season_dropbacks": 550,
+    "shrink_weight_on_data": 0.666,
+    "prior_dominated": false,
+    "posterior_sd_epa_per_db": 0.0585,
+    "starter_q": -0.0027,
+    "embedded_proxy_q": 0.0257,
+    "embedded_qbs_per_history_game_name_dropbacks": [
+     [
+      "Jacoby Brissett",
+      51
+     ],
+     [
+      "Jacoby Brissett",
+      40
+     ],
+     [
+      "Jacoby Brissett",
+      39
+     ],
+     [
+      "Tyler Huntley",
+      38
+     ],
+     [
+      "Tyler Huntley",
+      35
+     ],
+     [
+      "Tyler Huntley",
+      34
+     ],
+     [
+      "Lamar Jackson",
+      34
+     ],
+     [
+      "Jacoby Brissett",
+      29
+     ],
+     [
+      "Lamar Jackson",
+      27
+     ],
+     [
+      "Jacoby Brissett",
+      27
+     ],
+     [
+      "Joe Fagnano",
+      24
+     ],
+     [
+      "Lamar Jackson",
+      22
+     ],
+     [
+      "Lamar Jackson",
+      20
+     ],
+     [
+      "Joe Fagnano",
+      19
+     ],
+     [
+      "Tyler Huntley",
+      9
+     ],
+     [
+      "Tyler Huntley",
+      5
+     ],
+     [
+      "Derrick Henry",
+      1
+     ],
+     [
+      "Lamar Jackson",
+      1
+     ],
+     [
+      "Gage Larvadain",
+      1
+     ],
+     [
+      "Zay Flowers",
+      1
+     ]
+    ],
+    "delta_epa_per_db": -0.0284,
+    "unilateral_team_swing_pts": -0.38,
+    "unilateral_team_swing_pts_raw": -0.3763239356467558,
+    "unilateral_swing_coefficient_only_ci95": [
+     -0.91,
+     0.16
+    ]
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_17_WAS_JAX",
+   "home": "JAX",
+   "away": "WAS",
+   "core_raw_margin_home": 8.408640820182528,
+   "home_side": {
+    "team": "JAX",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "away_side": {
+    "team": "WAS",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_17_KC_LAC",
+   "home": "LAC",
+   "away": "KC",
+   "core_raw_margin_home": -10.33671186174907,
+   "home_side": {
+    "team": "LAC",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "away_side": {
+    "team": "KC",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_17_NO_ATL",
+   "home": "ATL",
+   "away": "NO",
+   "core_raw_margin_home": 0.22748618672091414,
+   "home_side": {
+    "team": "ATL",
+    "status": "eligible_source_confirmed_unilateral",
+    "starter": "Daniel Jones",
+    "role_status": "named_starter_team_source",
+    "role_evidence": "Team site: head coach confirmed Jones starts (Dec 27). Practice-squad elevation still applies.",
+    "role_urls": [
+     "https://www.atlantafalcons.com/news/daniel-jones-to-start-final-two-games-2026-season",
+     "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/atl/roster"
+    ],
+    "season_dropbacks": 413,
+    "shrink_weight_on_data": 0.6,
+    "prior_dominated": false,
+    "posterior_sd_epa_per_db": 0.064,
+    "starter_q": -0.0988,
+    "embedded_proxy_q": -0.0174,
+    "embedded_qbs_per_history_game_name_dropbacks": [
+     [
+      "Michael Penix Jr.",
+      46
+     ],
+     [
+      "Andy Dalton",
+      42
+     ],
+     [
+      "Andy Dalton",
+      40
+     ],
+     [
+      "Andy Dalton",
+      39
+     ],
+     [
+      "Michael Penix Jr.",
+      38
+     ],
+     [
+      "Michael Penix Jr.",
+      35
+     ],
+     [
+      "Daniel Jones",
+      35
+     ],
+     [
+      "Michael Penix Jr.",
+      34
+     ],
+     [
+      "Michael Penix Jr.",
+      31
+     ],
+     [
+      "Cooper Rush",
+      26
+     ],
+     [
+      "Michael Penix Jr.",
+      25
+     ],
+     [
+      "Michael Penix Jr.",
+      24
+     ],
+     [
+      "Michael Penix Jr.",
+      21
+     ],
+     [
+      "Cooper Rush",
+      18
+     ],
+     [
+      "Jack Strand",
+      17
+     ],
+     [
+      "Tua Tagovailoa",
+      3
+     ],
+     [
+      "Michael Penix Jr.",
+      2
+     ]
+    ],
+    "delta_epa_per_db": -0.0814,
+    "unilateral_team_swing_pts": -1.08,
+    "unilateral_team_swing_pts_raw": -1.0789452181960315,
+    "unilateral_swing_coefficient_only_ci95": [
+     -2.62,
+     0.47
+    ]
+   },
+   "away_side": {
+    "team": "NO",
+    "status": "informational_prior_dominated_no_adjustment",
+    "starter": "Spencer Rattler",
+    "role_status": "conditional_reported_expected_not_confirmed",
+    "role_evidence": "Coach ruled Shough out of Week 17; Rattler has been filling in (NBC Sports, Dec 28).",
+    "role_urls": [
+     "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tyler-shough-will-not-return-in-week-17-not-ruled-out-for-season-finale",
+     "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/no/roster"
+    ],
+    "season_dropbacks": 136,
+    "shrink_weight_on_data": 0.33,
+    "prior_dominated": true,
+    "posterior_sd_epa_per_db": 0.0828,
+    "starter_q": 0.0496,
+    "embedded_proxy_q": 0.0233,
+    "embedded_qbs_per_history_game_name_dropbacks": [
+     [
+      "Tyler Shough",
+      61
+     ],
+     [
+      "Tyler Shough",
+      50
+     ],
+     [
+      "Tyler Shough",
+      48
+     ],
+     [
+      "Tyler Shough",
+      44
+     ],
+     [
+      "Tyler Shough",
+      40
+     ],
+     [
+      "Spencer Rattler",
+      39
+     ],
+     [
+      "Tyler Shough",
+      38
+     ],
+     [
+      "Spencer Rattler",
+      38
+     ],
+     [
+      "Tyler Shough",
+      37
+     ],
+     [
+      "Tyler Shough",
+      30
+     ],
+     [
+      "Spencer Rattler",
+      30
+     ],
+     [
+      "Spencer Rattler",
+      28
+     ],
+     [
+      "Tyler Shough",
+      26
+     ],
+     [
+      "Spencer Rattler",
+      1
+     ],
+     [
+      "Jordyn Tyson",
+      1
+     ]
+    ],
+    "delta_epa_per_db": 0.0264,
+    "unilateral_team_swing_pts": 0.35,
+    "unilateral_team_swing_pts_raw": 0.3496641336769499,
+    "unilateral_swing_coefficient_only_ci95": [
+     -0.15,
+     0.85
+    ]
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_17_SEA_CAR",
+   "home": "CAR",
+   "away": "SEA",
+   "core_raw_margin_home": -2.2762545312183082,
+   "home_side": {
+    "team": "CAR",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "away_side": {
+    "team": "SEA",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_17_IND_CLE",
+   "home": "CLE",
+   "away": "IND",
+   "core_raw_margin_home": 9.00547840069282,
+   "home_side": {
+    "team": "CLE",
+    "status": "informational_prior_dominated_no_adjustment",
+    "starter": "Shedeur Sanders",
+    "role_status": "conditional_latest_completed_start_and_dated_secondary_depth_chart_not_week17_clearance",
+    "role_evidence": "Latest completed start matches the dated secondary depth chart and current ESPN owning-team roster by stable IDs. This does not make the Week 17 starting role or availability official. Same-season performance may include another team.",
+    "role_urls": [
+     "https://lineupfield.com/starting-quarterbacks/",
+     "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/cle/roster",
+     "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+    ],
+    "season_dropbacks": 168,
+    "shrink_weight_on_data": 0.379,
+    "prior_dominated": true,
+    "posterior_sd_epa_per_db": 0.0798,
+    "starter_q": 0.0401,
+    "embedded_proxy_q": 0.0234,
+    "embedded_qbs_per_history_game_name_dropbacks": [
+     [
+      "Deshaun Watson",
+      47
+     ],
+     [
+      "Deshaun Watson",
+      44
+     ],
+     [
+      "Shedeur Sanders",
+      44
+     ],
+     [
+      "Deshaun Watson",
+      41
+     ],
+     [
+      "Deshaun Watson",
+      40
+     ],
+     [
+      "Deshaun Watson",
+      37
+     ],
+     [
+      "Shedeur Sanders",
+      36
+     ],
+     [
+      "Deshaun Watson",
+      35
+     ],
+     [
+      "Shedeur Sanders",
+      34
+     ],
+     [
+      "Deshaun Watson",
+      32
+     ],
+     [
+      "Deshaun Watson",
+      31
+     ],
+     [
+      "Deshaun Watson",
+      27
+     ],
+     [
+      "Shedeur Sanders",
+      27
+     ],
+     [
+      "Shedeur Sanders",
+      23
+     ],
+     [
+      "Shedeur Sanders",
+      2
+     ],
+     [
+      "Shedeur Sanders",
+      1
+     ]
+    ],
+    "delta_epa_per_db": 0.0167,
+    "unilateral_team_swing_pts": 0.22,
+    "unilateral_team_swing_pts_raw": 0.22096549059600945,
+    "unilateral_swing_coefficient_only_ci95": [
+     -0.1,
+     0.54
+    ]
+   },
+   "away_side": {
+    "team": "IND",
+    "status": "informational_prior_dominated_no_adjustment",
+    "starter": "Anthony Richardson",
+    "role_status": "named_starter_team_source",
+    "role_evidence": "Head coach confirmed Richardson remains the starter (IndyStar, Dec 28).",
+    "role_urls": [
+     "https://www.indystar.com/story/sports/nfl/colts/2026/12/28/anthony-richardson-will-remaining-colts-starting-quarterback-vs-browns/93366755007/",
+     "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/ind/roster"
+    ],
+    "season_dropbacks": 131,
+    "shrink_weight_on_data": 0.322,
+    "prior_dominated": true,
+    "posterior_sd_epa_per_db": 0.0833,
+    "starter_q": 0.0004,
+    "embedded_proxy_q": -0.0728,
+    "embedded_qbs_per_history_game_name_dropbacks": [
+     [
+      "Daniel Jones",
+      48
+     ],
+     [
+      "Daniel Jones",
+      45
+     ],
+     [
+      "Daniel Jones",
+      40
+     ],
+     [
+      "Daniel Jones",
+      36
+     ],
+     [
+      "Anthony Richardson",
+      34
+     ],
+     [
+      "Anthony Richardson",
+      33
+     ],
+     [
+      "Daniel Jones",
+      33
+     ],
+     [
+      "Daniel Jones",
+      31
+     ],
+     [
+      "Daniel Jones",
+      29
+     ],
+     [
+      "Daniel Jones",
+      26
+     ],
+     [
+      "Anthony Richardson",
+      25
+     ],
+     [
+      "Daniel Jones",
+      23
+     ],
+     [
+      "Anthony Richardson",
+      3
+     ],
+     [
+      "Anthony Richardson",
+      2
+     ],
+     [
+      "Riley Leonard",
+      2
+     ]
+    ],
+    "delta_epa_per_db": 0.0732,
+    "unilateral_team_swing_pts": 0.97,
+    "unilateral_team_swing_pts_raw": 0.9702047440468767,
+    "unilateral_swing_coefficient_only_ci95": [
+     -0.42,
+     2.35
+    ]
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_17_NYG_DAL",
+   "home": "DAL",
+   "away": "NYG",
+   "core_raw_margin_home": 1.1019263445068526,
+   "home_side": {
+    "team": "DAL",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "away_side": {
+    "team": "NYG",
+    "status": "conditional_scenario_unilateral",
+    "starter": "J.J. McCarthy",
+    "role_status": "conditional_latest_completed_start_and_dated_secondary_depth_chart_not_week17_clearance",
+    "role_evidence": "Latest completed start matches the dated secondary depth chart and current ESPN owning-team roster by stable IDs. This does not make the Week 17 starting role or availability official. Same-season performance may include another team. McCarthy hurt his throwing thumb late on Dec 28; testing was pending, so his Week 17 start is in doubt.",
+    "role_urls": [
+     "https://lineupfield.com/starting-quarterbacks/",
+     "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/nyg/roster",
+     "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
+     "https://www.espn.com/nfl/story/_/id/50907648/giants-qb-jj-mccarthy-injures-right-thumb-loss-lions"
+    ],
+    "season_dropbacks": 299,
+    "shrink_weight_on_data": 0.52,
+    "prior_dominated": false,
+    "posterior_sd_epa_per_db": 0.0701,
+    "starter_q": 0.0437,
+    "embedded_proxy_q": 0.0235,
+    "embedded_qbs_per_history_game_name_dropbacks": [
+     [
+      "Jameis Winston",
+      56
+     ],
+     [
+      "J.J. McCarthy",
+      39
+     ],
+     [
+      "J.J. McCarthy",
+      37
+     ],
+     [
+      "J.J. McCarthy",
+      36
+     ],
+     [
+      "J.J. McCarthy",
+      35
+     ],
+     [
+      "Jameis Winston",
+      33
+     ],
+     [
+      "J.J. McCarthy",
+      31
+     ],
+     [
+      "Jaxson Dart",
+      31
+     ],
+     [
+      "Jameis Winston",
+      30
+     ],
+     [
+      "Jameis Winston",
+      29
+     ],
+     [
+      "Jameis Winston",
+      25
+     ],
+     [
+      "J.J. McCarthy",
+      25
+     ],
+     [
+      "J.J. McCarthy",
+      24
+     ],
+     [
+      "J.J. McCarthy",
+      22
+     ],
+     [
+      "J.J. McCarthy",
+      19
+     ],
+     [
+      "Jameis Winston",
+      9
+     ],
+     [
+      "Jaxson Dart",
+      5
+     ],
+     [
+      "Jameis Winston",
+      3
+     ],
+     [
+      "Jameis Winston",
+      1
+     ]
+    ],
+    "delta_epa_per_db": 0.0202,
+    "unilateral_team_swing_pts": 0.27,
+    "unilateral_team_swing_pts_raw": 0.26741421005405286,
+    "unilateral_swing_coefficient_only_ci95": [
+     -0.12,
+     0.65
+    ]
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_17_BUF_MIA",
+   "home": "MIA",
+   "away": "BUF",
+   "core_raw_margin_home": -14.43322960367924,
+   "home_side": {
+    "team": "MIA",
+    "status": "informational_prior_dominated_no_adjustment",
+    "starter": "Kyle McCord",
+    "role_status": "conditional_reported_expected_not_confirmed",
+    "role_evidence": "AP source says Willis is shut down for the season (Dec 28); McCord expected, not named by the team.",
+    "role_urls": [
+     "https://apnews.com/article/dolphins-malik-willis-nfl-5d0fd5fda77804f6dd8c61da46f62420",
+     "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/mia/roster"
+    ],
+    "season_dropbacks": 190,
+    "shrink_weight_on_data": 0.408,
+    "prior_dominated": true,
+    "posterior_sd_epa_per_db": 0.0779,
+    "starter_q": -0.0691,
+    "embedded_proxy_q": -0.0471,
+    "embedded_qbs_per_history_game_name_dropbacks": [
+     [
+      "Kyle McCord",
+      46
+     ],
+     [
+      "Kyle McCord",
+      45
+     ],
+     [
+      "Malik Willis",
+      37
+     ],
+     [
+      "Malik Willis",
+      36
+     ],
+     [
+      "Kyle McCord",
+      35
+     ],
+     [
+      "Malik Willis",
+      34
+     ],
+     [
+      "Malik Willis",
+      32
+     ],
+     [
+      "Malik Willis",
+      30
+     ],
+     [
+      "Kyle McCord",
+      29
+     ],
+     [
+      "Malik Willis",
+      28
+     ],
+     [
+      "Malik Willis",
+      27
+     ],
+     [
+      "Malik Willis",
+      23
+     ],
+     [
+      "Malik Willis",
+      19
+     ],
+     [
+      "Malik Washington",
+      1
+     ],
+     [
+      "Bradley Pinion",
+      1
+     ]
+    ],
+    "delta_epa_per_db": -0.022,
+    "unilateral_team_swing_pts": -0.29,
+    "unilateral_team_swing_pts_raw": -0.29162042187781767,
+    "unilateral_swing_coefficient_only_ci95": [
+     -0.71,
+     0.13
+    ]
+   },
+   "away_side": {
+    "team": "BUF",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_17_MIN_NYJ",
+   "home": "NYJ",
+   "away": "MIN",
+   "core_raw_margin_home": -0.37320532394129335,
+   "home_side": {
+    "team": "NYJ",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "away_side": {
+    "team": "MIN",
+    "status": "conditional_scenario_unilateral",
+    "starter": "Kirk Cousins",
+    "role_status": "conditional_latest_completed_start_and_dated_secondary_depth_chart_not_week17_clearance",
+    "role_evidence": "Latest completed start matches the dated secondary depth chart and current ESPN owning-team roster by stable IDs. This does not make the Week 17 starting role or availability official. Same-season performance may include another team.",
+    "role_urls": [
+     "https://lineupfield.com/starting-quarterbacks/",
+     "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/min/roster",
+     "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+    ],
+    "season_dropbacks": 602,
+    "shrink_weight_on_data": 0.686,
+    "prior_dominated": false,
+    "posterior_sd_epa_per_db": 0.0567,
+    "starter_q": 0.0694,
+    "embedded_proxy_q": 0.0363,
+    "embedded_qbs_per_history_game_name_dropbacks": [
+     [
+      "Kirk Cousins",
+      51
+     ],
+     [
+      "Kirk Cousins",
+      44
+     ],
+     [
+      "Kyler Murray",
+      41
+     ],
+     [
+      "Kirk Cousins",
+      40
+     ],
+     [
+      "Kirk Cousins",
+      39
+     ],
+     [
+      "Kirk Cousins",
+      38
+     ],
+     [
+      "Kirk Cousins",
+      34
+     ],
+     [
+      "Kyler Murray",
+      32
+     ],
+     [
+      "Kirk Cousins",
+      30
+     ],
+     [
+      "Kyler Murray",
+      27
+     ],
+     [
+      "Carson Wentz",
+      26
+     ],
+     [
+      "Carson Wentz",
+      23
+     ],
+     [
+      "Carson Wentz",
+      22
+     ],
+     [
+      "Max Brosmer",
+      8
+     ],
+     [
+      "Kyler Murray",
+      5
+     ],
+     [
+      "Carson Wentz",
+      5
+     ]
+    ],
+    "delta_epa_per_db": 0.0331,
+    "unilateral_team_swing_pts": 0.44,
+    "unilateral_team_swing_pts_raw": 0.43891249970558843,
+    "unilateral_swing_coefficient_only_ci95": [
+     -0.19,
+     1.06
+    ]
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_17_LA_TB",
+   "home": "TB",
+   "away": "LA",
+   "core_raw_margin_home": -1.668969207500823,
+   "home_side": {
+    "team": "TB",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "away_side": {
+    "team": "LA",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_17_PIT_TEN",
+   "home": "TEN",
+   "away": "PIT",
+   "core_raw_margin_home": -4.440536963682245,
+   "home_side": {
+    "team": "TEN",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "away_side": {
+    "team": "PIT",
+    "status": "informational_prior_dominated_no_adjustment",
+    "starter": "Drew Allar",
+    "role_status": "named_starter_team_source",
+    "role_evidence": "Head coach said Allar starts Week 17 (ESPN, Dec 27).",
+    "role_urls": [
+     "https://www.espn.com/nfl/story/_/id/50896428/steelers-stick-drew-allar-qb1-week-17",
+     "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/pit/roster"
+    ],
+    "season_dropbacks": 7,
+    "shrink_weight_on_data": 0.025,
+    "prior_dominated": true,
+    "posterior_sd_epa_per_db": 0.0999,
+    "starter_q": 0.037,
+    "embedded_proxy_q": -0.0145,
+    "embedded_qbs_per_history_game_name_dropbacks": [
+     [
+      "Aaron Rodgers",
+      54
+     ],
+     [
+      "Aaron Rodgers",
+      49
+     ],
+     [
+      "Aaron Rodgers",
+      45
+     ],
+     [
+      "Mason Rudolph",
+      44
+     ],
+     [
+      "Aaron Rodgers",
+      43
+     ],
+     [
+      "Aaron Rodgers",
+      42
+     ],
+     [
+      "Aaron Rodgers",
+      36
+     ],
+     [
+      "Aaron Rodgers",
+      33
+     ],
+     [
+      "Mason Rudolph",
+      33
+     ],
+     [
+      "Aaron Rodgers",
+      32
+     ],
+     [
+      "Mason Rudolph",
+      29
+     ],
+     [
+      "Will Howard",
+      27
+     ],
+     [
+      "Aaron Rodgers",
+      26
+     ],
+     [
+      "Mason Rudolph",
+      16
+     ],
+     [
+      "Drew Allar",
+      7
+     ],
+     [
+      "Mason Rudolph",
+      3
+     ],
+     [
+      "Cameron Johnston",
+      1
+     ],
+     [
+      "Mason Rudolph",
+      1
+     ]
+    ],
+    "delta_epa_per_db": 0.0515,
+    "unilateral_team_swing_pts": 0.68,
+    "unilateral_team_swing_pts_raw": 0.6829334171844343,
+    "unilateral_swing_coefficient_only_ci95": [
+     -0.3,
+     1.66
+    ]
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_17_LV_ARI",
+   "home": "ARI",
+   "away": "LV",
+   "core_raw_margin_home": -3.1006727689538103,
+   "home_side": {
+    "team": "ARI",
+    "status": "informational_prior_dominated_no_adjustment",
+    "starter": "Carson Beck",
+    "role_status": "named_starter_team_source",
+    "role_evidence": "Head coach named Beck for Week 17 (NBC Sports, Dec 28).",
+    "role_urls": [
+     "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/carson-beck-will-start-at-qb-for-cardinals-in-week-17",
+     "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/ari/roster"
+    ],
+    "season_dropbacks": 79,
+    "shrink_weight_on_data": 0.223,
+    "prior_dominated": true,
+    "posterior_sd_epa_per_db": 0.0892,
+    "starter_q": -0.0473,
+    "embedded_proxy_q": -0.0027,
+    "embedded_qbs_per_history_game_name_dropbacks": [
+     [
+      "Jacoby Brissett",
+      54
+     ],
+     [
+      "Jacoby Brissett",
+      52
+     ],
+     [
+      "Jacoby Brissett",
+      51
+     ],
+     [
+      "Jacoby Brissett",
+      38
+     ],
+     [
+      "Jacoby Brissett",
+      37
+     ],
+     [
+      "Jacoby Brissett",
+      35
+     ],
+     [
+      "Carson Beck",
+      34
+     ],
+     [
+      "Josh Johnson",
+      34
+     ],
+     [
+      "Gardner Minshew",
+      33
+     ],
+     [
+      "Jacoby Brissett",
+      30
+     ],
+     [
+      "Jacoby Brissett",
+      27
+     ],
+     [
+      "Kedon Slovis",
+      27
+     ],
+     [
+      "Gardner Minshew",
+      24
+     ],
+     [
+      "Carson Beck",
+      23
+     ],
+     [
+      "Carson Beck",
+      22
+     ],
+     [
+      "Kedon Slovis",
+      19
+     ],
+     [
+      "Josh Johnson",
+      16
+     ],
+     [
+      "Kedon Slovis",
+      12
+     ],
+     [
+      "Blake Gillikin",
+      1
+     ],
+     [
+      "Josh Johnson",
+      1
+     ],
+     [
+      "Michael Wilson",
+      1
+     ]
+    ],
+    "delta_epa_per_db": -0.0446,
+    "unilateral_team_swing_pts": -0.59,
+    "unilateral_team_swing_pts_raw": -0.5909013982365433,
+    "unilateral_swing_coefficient_only_ci95": [
+     -1.43,
+     0.26
+    ]
+   },
+   "away_side": {
+    "team": "LV",
+    "status": "informational_prior_dominated_no_adjustment",
+    "starter": "Fernando Mendoza",
+    "role_status": "conditional_latest_completed_start_and_dated_secondary_depth_chart_not_week17_clearance",
+    "role_evidence": "Latest completed start matches the dated secondary depth chart and current ESPN owning-team roster by stable IDs. This does not make the Week 17 starting role or availability official. Same-season performance may include another team.",
+    "role_urls": [
+     "https://lineupfield.com/starting-quarterbacks/",
+     "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/lv/roster",
+     "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
+    ],
+    "season_dropbacks": 210,
+    "shrink_weight_on_data": 0.432,
+    "prior_dominated": true,
+    "posterior_sd_epa_per_db": 0.0762,
+    "starter_q": 0.0042,
+    "embedded_proxy_q": 0.0437,
+    "embedded_qbs_per_history_game_name_dropbacks": [
+     [
+      "Kirk Cousins",
+      52
+     ],
+     [
+      "Kirk Cousins",
+      46
+     ],
+     [
+      "Fernando Mendoza",
+      42
+     ],
+     [
+      "Kirk Cousins",
+      41
+     ],
+     [
+      "Fernando Mendoza",
+      38
+     ],
+     [
+      "Fernando Mendoza",
+      37
+     ],
+     [
+      "Kirk Cousins",
+      36
+     ],
+     [
+      "Fernando Mendoza",
+      35
+     ],
+     [
+      "Kirk Cousins",
+      32
+     ],
+     [
+      "Kirk Cousins",
+      31
+     ],
+     [
+      "Kirk Cousins",
+      30
+     ],
+     [
+      "Fernando Mendoza",
+      29
+     ],
+     [
+      "Kirk Cousins",
+      27
+     ],
+     [
+      "Fernando Mendoza",
+      21
+     ],
+     [
+      "Aidan O'Connell",
+      14
+     ],
+     [
+      "Fernando Mendoza",
+      8
+     ],
+     [
+      "AJ Cole",
+      1
+     ],
+     [
+      "Ashton Jeanty",
+      1
+     ]
+    ],
+    "delta_epa_per_db": -0.0396,
+    "unilateral_team_swing_pts": -0.52,
+    "unilateral_team_swing_pts_raw": -0.5241448508459045,
+    "unilateral_swing_coefficient_only_ci95": [
+     -1.27,
+     0.23
+    ]
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_17_DET_CHI",
+   "home": "CHI",
+   "away": "DET",
+   "core_raw_margin_home": 0.9769626916401332,
+   "home_side": {
+    "team": "CHI",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "away_side": {
+    "team": "DET",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_17_PHI_SF",
+   "home": "SF",
+   "away": "PHI",
+   "core_raw_margin_home": 18.381219452879,
+   "home_side": {
+    "team": "SF",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "away_side": {
+    "team": "PHI",
+    "status": "informational_prior_dominated_no_adjustment",
+    "starter": "Tanner McKee",
+    "role_status": "named_starter_team_source",
+    "role_evidence": "Head coach said McKee starts Week 17 (NBC Sports, Dec 28).",
+    "role_urls": [
+     "https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/sirianni-confirms-mckee-as-starter-for-week-17",
+     "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/phi/roster"
+    ],
+    "season_dropbacks": 168,
+    "shrink_weight_on_data": 0.379,
+    "prior_dominated": true,
+    "posterior_sd_epa_per_db": 0.0798,
+    "starter_q": -0.0479,
+    "embedded_proxy_q": -0.0185,
+    "embedded_qbs_per_history_game_name_dropbacks": [
+     [
+      "Tanner McKee",
+      48
+     ],
+     [
+      "Joe Milton III",
+      41
+     ],
+     [
+      "Jalen Hurts",
+      41
+     ],
+     [
+      "Jalen Hurts",
+      40
+     ],
+     [
+      "Tanner McKee",
+      39
+     ],
+     [
+      "Tanner McKee",
+      37
+     ],
+     [
+      "Joe Milton III",
+      36
+     ],
+     [
+      "Jalen Hurts",
+      31
+     ],
+     [
+      "Joe Milton III",
+      29
+     ],
+     [
+      "Tanner McKee",
+      29
+     ],
+     [
+      "Joe Milton III",
+      28
+     ],
+     [
+      "Jalen Hurts",
+      28
+     ],
+     [
+      "Jalen Hurts",
+      27
+     ],
+     [
+      "Joe Milton III",
+      24
+     ],
+     [
+      "Joe Milton III",
+      21
+     ],
+     [
+      "Tanner McKee",
+      9
+     ],
+     [
+      "Tanner McKee",
+      6
+     ],
+     [
+      "Andy Dalton",
+      1
+     ]
+    ],
+    "delta_epa_per_db": -0.0293,
+    "unilateral_team_swing_pts": -0.39,
+    "unilateral_team_swing_pts_raw": -0.3887826601058008,
+    "unilateral_swing_coefficient_only_ci95": [
+     -0.94,
+     0.17
+    ]
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_17_DEN_NE",
+   "home": "NE",
+   "away": "DEN",
+   "core_raw_margin_home": 1.525576471166872,
+   "home_side": {
+    "team": "NE",
+    "status": "informational_prior_dominated_no_adjustment",
+    "starter": "Tommy DeVito",
+    "role_status": "conditional_reported_expected_not_confirmed",
+    "role_evidence": "Coach says Maye will not practice this week. DeVito expected, not named; he was pulled from the last game.",
+    "role_urls": [
+     "https://www.nfl.com/news/mike-vrabel-drake-maye-wont-practice-week-17-patriots",
+     "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/ne/roster"
+    ],
+    "season_dropbacks": 183,
+    "shrink_weight_on_data": 0.399,
+    "prior_dominated": true,
+    "posterior_sd_epa_per_db": 0.0785,
+    "starter_q": -0.0143,
+    "embedded_proxy_q": 0.0475,
+    "embedded_qbs_per_history_game_name_dropbacks": [
+     [
+      "Drake Maye",
+      42
+     ],
+     [
+      "Tommy DeVito",
+      40
+     ],
+     [
+      "Drake Maye",
+      38
+     ],
+     [
+      "Drake Maye",
+      36
+     ],
+     [
+      "Tommy DeVito",
+      36
+     ],
+     [
+      "Drake Maye",
+      35
+     ],
+     [
+      "Drake Maye",
+      33
+     ],
+     [
+      "Drake Maye",
+      32
+     ],
+     [
+      "Tommy DeVito",
+      31
+     ],
+     [
+      "Tommy DeVito",
+      28
+     ],
+     [
+      "Drake Maye",
+      28
+     ],
+     [
+      "Drake Maye",
+      25
+     ],
+     [
+      "Tommy DeVito",
+      24
+     ],
+     [
+      "Drake Maye",
+      23
+     ],
+     [
+      "Tommy DeVito",
+      16
+     ],
+     [
+      "Drake Maye",
+      5
+     ],
+     [
+      "Tommy DeVito",
+      5
+     ],
+     [
+      "Tommy DeVito",
+      3
+     ],
+     [
+      "Behren Morton",
+      1
+     ],
+     [
+      "Efton Chism III",
+      1
+     ]
+    ],
+    "delta_epa_per_db": -0.0618,
+    "unilateral_team_swing_pts": -0.82,
+    "unilateral_team_swing_pts_raw": -0.8195558035433799,
+    "unilateral_swing_coefficient_only_ci95": [
+     -1.99,
+     0.36
+    ]
+   },
+   "away_side": {
+    "team": "DEN",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  },
+  {
+   "game_id": "2026_17_HOU_GB",
+   "home": "GB",
+   "away": "HOU",
+   "core_raw_margin_home": 2.4634434376446466,
+   "home_side": {
+    "team": "GB",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "away_side": {
+    "team": "HOU",
+    "status": "unknown_no_confirmed_change_not_verified",
+    "swing_pts": null
+   },
+   "raw_home_adjustment_pts": null,
+   "game_adjustment_note": "Not computed: a full-game adjustment would need a verified role status for BOTH sides; unknown other side is not zero. Unilateral per-team scenarios only."
+  }
+ ]
+}

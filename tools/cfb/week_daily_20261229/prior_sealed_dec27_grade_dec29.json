@@ -1,0 +1,33 @@
+{
+  "scope": "Descriptive original-issue outcomes only; no post-start recomputation or closing line.",
+  "original_sha256": "7aedebd9aa6e9ac9d73f378595afe230be23ed3025d337c500c6e88d7edbf660",
+  "games": [
+    {
+      "event_id": "401874423",
+      "home": "Virginia Tech Hokies",
+      "away": "Army Black Knights",
+      "home_score": 18,
+      "away_score": 34,
+      "actual_home_margin": -16,
+      "original_raw_home_margin": -2.2802643401803127,
+      "original_display_home_margin": -2.5,
+      "absolute_error": 13.719735659819687,
+      "winner_correct": true
+    },
+    {
+      "event_id": "401915453",
+      "home": "Arizona Wildcats",
+      "away": "Duke Blue Devils",
+      "home_score": 24,
+      "away_score": 14,
+      "actual_home_margin": 10,
+      "original_raw_home_margin": 2.2559049319678373,
+      "original_display_home_margin": 2.5,
+      "absolute_error": 7.744095068032163,
+      "winner_correct": true
+    }
+  ],
+  "winners": 2,
+  "mae": 10.731915363925925,
+  "graded_at": "2026-12-29T13:22:48.913534+00:00"
+}

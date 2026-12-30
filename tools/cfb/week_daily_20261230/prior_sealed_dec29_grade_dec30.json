@@ -1,0 +1,45 @@
+{
+  "scope": "Descriptive original-issue outcomes only; no post-start recomputation or closing line.",
+  "original_sha256": "c86271db0386271938f22e276c5fbfd5c645b4ea4186fa08c123682ce640bea5",
+  "games": [
+    {
+      "event_id": "401874424",
+      "home": "South Carolina Gamecocks",
+      "away": "East Carolina Pirates",
+      "home_score": 35,
+      "away_score": 27,
+      "actual_home_margin": 8,
+      "original_raw_home_margin": 10.541024455368614,
+      "original_display_home_margin": 10.5,
+      "absolute_error": 2.541024455368614,
+      "winner_correct": true
+    },
+    {
+      "event_id": "401874425",
+      "home": "Clemson Tigers",
+      "away": "Oklahoma State Cowboys",
+      "home_score": 21,
+      "away_score": 44,
+      "actual_home_margin": -23,
+      "original_raw_home_margin": -9.1599936031023,
+      "original_display_home_margin": -9.0,
+      "absolute_error": 13.8400063968977,
+      "winner_correct": true
+    },
+    {
+      "event_id": "401874426",
+      "home": "Oregon Ducks",
+      "away": "Houston Cougars",
+      "home_score": 38,
+      "away_score": 16,
+      "actual_home_margin": 22,
+      "original_raw_home_margin": 2.3604017969986857,
+      "original_display_home_margin": 2.5,
+      "absolute_error": 19.639598203001313,
+      "winner_correct": true
+    }
+  ],
+  "winners": 3,
+  "mae": 12.006876351755876,
+  "graded_at": "2026-12-30T13:18:56.458721+00:00"
+}

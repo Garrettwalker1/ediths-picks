@@ -1,0 +1,45 @@
+{
+  "scope": "Descriptive original-issue outcomes only; no post-start recomputation or closing line.",
+  "original_sha256": "ee270c0cf11b893e8f667f692ef8fc0009f197c854a28d792631f2a3981bf45f",
+  "games": [
+    {
+      "event_id": "401874427",
+      "home": "Auburn Tigers",
+      "away": "Louisville Cardinals",
+      "home_score": 61,
+      "away_score": 17,
+      "actual_home_margin": 44,
+      "original_raw_home_margin": -5.923552326086961,
+      "original_display_home_margin": -6.0,
+      "absolute_error": 49.92355232608696,
+      "winner_correct": false
+    },
+    {
+      "event_id": "401874428",
+      "home": "Kentucky Wildcats",
+      "away": "Penn State Nittany Lions",
+      "home_score": 20,
+      "away_score": 27,
+      "actual_home_margin": -7,
+      "original_raw_home_margin": -4.529882992501836,
+      "original_display_home_margin": -4.5,
+      "absolute_error": 2.470117007498164,
+      "winner_correct": true
+    },
+    {
+      "event_id": "401874299",
+      "home": "Utah Utes",
+      "away": "Miami Hurricanes",
+      "home_score": 35,
+      "away_score": 18,
+      "actual_home_margin": 17,
+      "original_raw_home_margin": -2.62342776631266,
+      "original_display_home_margin": -2.5,
+      "absolute_error": 19.62342776631266,
+      "winner_correct": false
+    }
+  ],
+  "winners": 1,
+  "mae": 24.005699033299262,
+  "graded_at": "2026-12-31T13:08:22.915608+00:00"
+}

@@ -1,0 +1,57 @@
+{
+  "scope": "Descriptive original-issue outcomes only; no post-start recomputation or closing line.",
+  "original_sha256": "c79e3de5f3e88c77a1348d2ce1fbafbe75bf4bed5cc8192c5a9b17196172f3d8",
+  "games": [
+    {
+      "event_id": "401874429",
+      "home": "Nebraska Cornhuskers",
+      "away": "Florida Gators",
+      "home_score": 22,
+      "away_score": 18,
+      "actual_home_margin": 4,
+      "original_raw_home_margin": 2.886023765560378,
+      "original_display_home_margin": 3.0,
+      "absolute_error": 1.113976234439622,
+      "winner_correct": true
+    },
+    {
+      "event_id": "401874396",
+      "home": "UCLA Bruins",
+      "away": "SMU Mustangs",
+      "home_score": 30,
+      "away_score": 0,
+      "actual_home_margin": 30,
+      "original_raw_home_margin": 10.29911035892292,
+      "original_display_home_margin": 10.5,
+      "absolute_error": 19.70088964107708,
+      "winner_correct": true
+    },
+    {
+      "event_id": "401874430",
+      "home": "Ole Miss Rebels",
+      "away": "USC Trojans",
+      "home_score": 35,
+      "away_score": 24,
+      "actual_home_margin": 11,
+      "original_raw_home_margin": -2.2624398706284534,
+      "original_display_home_margin": -2.5,
+      "absolute_error": 13.262439870628453,
+      "winner_correct": false
+    },
+    {
+      "event_id": "401874431",
+      "home": "Missouri Tigers",
+      "away": "Baylor Bears",
+      "home_score": 31,
+      "away_score": 28,
+      "actual_home_margin": 3,
+      "original_raw_home_margin": 1.432449067954957,
+      "original_display_home_margin": 1.5,
+      "absolute_error": 1.567550932045043,
+      "winner_correct": true
+    }
+  ],
+  "winners": 3,
+  "mae": 8.91121416954755,
+  "graded_at": "2027-01-01T13:16:22.687962+00:00"
+}
